@@ -3,4 +3,4 @@
 
  [SODA](SODA)
 
- [Download and Open the Application](Download and Open the Application)	
+ [Download](Download)	
