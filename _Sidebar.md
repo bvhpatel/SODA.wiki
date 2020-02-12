@@ -13,6 +13,12 @@
 
  [Connect to your Blackfynn account](Manage-Datasets)
 
- [Connect to your Blackfynn account](Manage-Datasets)
+ [Create new empty dataset](Manage-Datasets)
 
- [Connect to your Blackfynn account](Manage-Datasets)
+ [Add metadata to datasets on Blackfynn](Manage-Datasets)
+
+ [Manage dataset permissionst](Manage-Datasets)
+
+ [Annotate dataset](Manage-Datasets)
+
+ Upload local dataset](Manage-Datasets)
