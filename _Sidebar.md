@@ -1,11 +1,11 @@
 # Overview
 ### [Quick start](Quick-start)	
 
- [SODA](SODA)
+ [What is SODA?](Home)
 
- [Download](Download)
+ [Download and open SODA](Download)
 
- [Interface](Interface)	
+ [Main interface](Interface)	
 
  [Tutorial](Tutorial)
 
