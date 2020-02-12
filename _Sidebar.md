@@ -5,4 +5,4 @@
 
  [Download](Download)
 
- [Main Interface](Main Interface)	
+ [Interface](Interface)	
