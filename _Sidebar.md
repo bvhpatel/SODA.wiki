@@ -22,3 +22,7 @@
  [Annotate dataset](Manage-Datasets)
 
  [Upload local dataset](Manage-Datasets)
+
+### [Prepare Metadata](Prepare-Metadata)
+
+ [Download Templates](Prepare-Metadata)
