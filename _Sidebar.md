@@ -26,3 +26,15 @@
 ### [Prepare Metadata](Prepare-Metadata)
 
  [Download Templates](Prepare-Metadata)
+
+### [Prepare Dataset](Prepare-Dataset)
+
+ [Specify dataset files](Prepare-Dataset)
+
+ [Handle file format conversion](Prepare-Dataset)
+
+ [Specify metadata files](Prepare-Dataset)
+
+ [Validate dataset before generating](Prepare-Dataset)
+
+ [Generate dataset](Prepare-Dataset)
