@@ -56,7 +56,7 @@ You can conveniently preview file organization to ensure it’s organized as des
 Then you can click on next step to move to handle file format conversion.
 
 ## Handle file format conversion
-## Specify dataset files
+## Specify metadata files
 During this step, you can specify the metadata files you wish to include in your dataset:
 
 * manifest files
