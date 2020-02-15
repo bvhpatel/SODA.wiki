@@ -11,7 +11,7 @@
 
 ### [Manage Datasets](Manage-Datasets)
 
- [Connect to your Blackfynn account](Manage-Datasets)
+ [Connect to your Blackfynn account](Connect to your Blackfynn account)
 
  [Create new empty dataset](Manage-Datasets)
 
