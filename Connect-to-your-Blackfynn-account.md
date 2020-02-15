@@ -1,5 +1,7 @@
+Click below to see tutorial video for this feature:
+<p align="center">
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zEFcyeeNxDI/0.jpg)](https://www.youtube.com/watch?v=zEFcyeeNxDI)
-
+</p>
 When using SODA for the first time, you will have to connect your Blackfynn account with SODA to use Blackfynn related functionalities of SODA:
 * Follow the instruction on the Blackfynn help page or the SODA tutorial video above to get a key name, API key, and secret.
 * Enter them in the corresponding fields under "Add new account".
