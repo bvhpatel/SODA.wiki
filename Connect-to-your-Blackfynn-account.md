@@ -9,4 +9,4 @@ When using SODA for the first time, you will have to connect your Blackfynn acco
 During subsequent use, SODA will automatically connect to the account you were connected to last time. If you have multiple Blackfynn accounts registered in SODA (e.g., one for the SPARC consortium organization and one for your lab's organization) you can switch between them under "Select existing account". Click on "Switch Account" to see all available accounts then select the desired one in the dropdown list.
 
 #### Note:
-Selecting an account under "Select existing account" is necessary to use any feature of SODA related to Blackfynn.
+* Selecting an account under "Select existing account" is necessary to use any feature of SODA related to Blackfynn.
