@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zEFcyeeNxDI&list=PLdiKeT_mXQSrrn22LSf4nnA5wwxmllsQw/0.jpg)](https://www.youtube.com/watch?v=zEFcyeeNxDI&list=PLdiKeT_mXQSrrn22LSf4nnA5wwxmllsQw)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zEFcyeeNxDI/0.jpg)](https://www.youtube.com/watch?v=zEFcyeeNxDI)
 
 [![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
 
