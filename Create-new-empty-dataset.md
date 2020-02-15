@@ -1,4 +1,12 @@
+## Click on the image below to see the tutorial video for this feature
 
+<p align="center">
+<a href="https://www.youtube.com/watch?v=PCdqRozomTw" target="_blank">
+<img src="https://img.youtube.com/vi/PCdqRozomTw/0.jpg" />
+</a>
+</p>
+
+## About this feature
 
 To create a new dataset on Blackfynn:
 * Enter the desired name for the dataset.
