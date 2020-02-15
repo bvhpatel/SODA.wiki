@@ -8,8 +8,8 @@
 
 ## About this feature
 
-When using SODA for the first time, you will have to connect your Blackfynn account with SODA to use Blackfynn related functionalities of SODA:
-* Follow the instruction on the Blackfynn help page or the SODA tutorial video above to get a key name, API key, and secret.
+When using SODA for the first time, you will have to connect your Blackfynn account with SODA to use Blackfynn related functionalities:
+* Follow the instructions in the SODA tutorial video above or on the [Blackfynn help page](https://help.blackfynn.com/en/articles/1488536-creating-an-api-key-for-the-blackfynn-clients) to get a key name, API key, and API secret.
 * Enter them in the corresponding fields under "Add new account".
 * Click on "Add account". 
 * If successful, the account key name will appear in the drop down list under "Select existing account".
