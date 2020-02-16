@@ -3,7 +3,7 @@
 
  [Download and open SODA](Download)
 
- [Main interface](Interface)	
+ [User interface](Interface)	
 
  [Prepare and submit SPARC datasets with SODA](Tutorial)
 
