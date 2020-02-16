@@ -1,8 +1,6 @@
 # Overview
 ### [Getting started](Quick-start)	
 
- [What is SODA?](Home)
-
  [Download and open SODA](Download)
 
  [Main interface](Interface)	
