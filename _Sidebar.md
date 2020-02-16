@@ -21,7 +21,7 @@
 
  [Annotate dataset](Annotate-dataset)
 
- [Upload local dataset](Manage-Datasets)
+ [Upload local dataset](Upload-local-dataset)
 
 ### Prepare Metadata
 
