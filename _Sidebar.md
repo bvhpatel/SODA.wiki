@@ -38,5 +38,3 @@
  [Validate dataset before generating](Prepare-Dataset)
 
  [Generate dataset](Prepare-Dataset)
-
-### [Help](Help)
