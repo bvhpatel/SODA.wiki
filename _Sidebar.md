@@ -9,7 +9,7 @@
 
  [Tutorial](Tutorial)
 
-### [Manage Datasets]
+### Manage Datasets
 
  [Connect to your Blackfynn account](Connect-to-your-Blackfynn-account)
 
@@ -23,7 +23,7 @@
 
  [Upload local dataset](Manage-Datasets)
 
-### [Prepare Metadata]
+### Prepare Metadata
 
  [Download Templates](Prepare-Metadata)
 
