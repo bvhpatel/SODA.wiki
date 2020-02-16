@@ -33,7 +33,7 @@
 
  [Handle file format conversion](Handle-file-format-conversion)
 
- [Specify metadata files](Prepare-Dataset)
+ [Specify metadata files](Specify-metadata-files)
 
  [Validate dataset before generating](Prepare-Dataset)
 
