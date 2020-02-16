@@ -1,5 +1,5 @@
 # Overview
-### [Getting started](Quick-start)	
+### [Getting started]
 
  [Download and open SODA](Download)
 
