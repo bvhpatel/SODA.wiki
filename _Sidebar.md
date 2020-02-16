@@ -27,9 +27,9 @@
 
  [Download templates](Download-templates)
 
-### [Prepare Dataset](Prepare-Dataset)
+### [Prepare Dataset]
 
- [Specify dataset files](Prepare-Dataset)
+ [Specify dataset files](Specify-dataset-files)
 
  [Handle file format conversion](Prepare-Dataset)
 
