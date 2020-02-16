@@ -31,7 +31,7 @@
 
  [Specify dataset files](Specify-dataset-files)
 
- [Handle file format conversion](Prepare-Dataset)
+ [Handle file format conversion](Handle-file-format-conversion)
 
  [Specify metadata files](Prepare-Dataset)
 
