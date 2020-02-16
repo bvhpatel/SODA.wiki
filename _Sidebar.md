@@ -19,7 +19,7 @@
 
  [Manage dataset permissions](Manage-dataset-permissions)
 
- [Annotate dataset](Manage-Datasets)
+ [Annotate dataset](Annotate-dataset)
 
  [Upload local dataset](Manage-Datasets)
 
