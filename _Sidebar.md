@@ -35,6 +35,6 @@
 
  [Specify metadata files](Specify-metadata-files)
 
- [Validate dataset before generating](Prepare-Dataset)
+ [Validate dataset before generating](Validate-dataset-before-generating)
 
  [Generate dataset](Prepare-Dataset)
