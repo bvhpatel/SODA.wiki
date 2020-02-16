@@ -25,7 +25,7 @@
 
 ### Prepare Metadata
 
- [Download Templates](Download-templates)
+ [Download templates](Download-templates)
 
 ### [Prepare Dataset](Prepare-Dataset)
 
