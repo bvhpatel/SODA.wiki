@@ -13,7 +13,7 @@
 
  [Connect to your Blackfynn account](Connect-to-your-Blackfynn-account)
 
- [Create new empty dataset](Manage-Datasets)
+ [Create new empty dataset](Create-new-empty-dataset)
 
  [Add metadata to datasets on Blackfynn](Manage-Datasets)
 
