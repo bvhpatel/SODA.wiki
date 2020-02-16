@@ -37,4 +37,4 @@
 
  [Validate dataset before generating](Validate-dataset-before-generating)
 
- [Generate dataset](Prepare-Dataset)
+ [Generate dataset](Generate-dataset)
