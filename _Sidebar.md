@@ -15,7 +15,7 @@
 
  [Create new empty dataset](Create-new-empty-dataset)
 
- [Add metadata to datasets on Blackfynn](Add-metadata-to-datasets-on-Blackfynn)
+ [Add metadata to dataset](Add-metadata-to-dataset)
 
  [Manage dataset permissions](Manage-dataset-permissions)
 
