@@ -1,2 +1,8 @@
-# Getting Started
-This section shows you a tutorial video to easily prepare and submit your SPARC dataset with SODA in 7 steps.
+## Click on the image below and watch follow our video to prepare and submit SPARC dataset with SODA easily in 8 steps
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=CKI6KMI4fPQ" target="_blank">
+<img src="https://img.youtube.com/vi/CKI6KMI4fPQ/0.jpg" />
+</a>
+</p>
+
