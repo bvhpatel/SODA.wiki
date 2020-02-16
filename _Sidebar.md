@@ -17,7 +17,7 @@
 
  [Add metadata to datasets on Blackfynn](Add-metadata-to-datasets-on-Blackfynn)
 
- [Manage dataset permissionst](Manage-Datasets)
+ [Manage dataset permissions](Manage-dataset-permissions)
 
  [Annotate dataset](Manage-Datasets)
 
