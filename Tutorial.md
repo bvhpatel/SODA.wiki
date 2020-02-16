@@ -1,4 +1,4 @@
-## Click on the image below and watch follow our video to prepare and submit SPARC dataset with SODA easily in 8 steps
+## Click on the image below and follow our video to prepare and submit SPARC dataset with SODA easily in 8 steps
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=CKI6KMI4fPQ" target="_blank">
