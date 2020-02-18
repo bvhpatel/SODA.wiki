@@ -1,2 +1,2 @@
 ## About this feature
-You can download Metadata template files (as provided by the SPARC Dataset Curation Team) from this section.
+You can download Metadata template files (as provided by the SPARC Dataset Curation Team) from this section. Simply click on the name of the file and select the folder were you wish to download it.
