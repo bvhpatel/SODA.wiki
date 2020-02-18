@@ -17,6 +17,8 @@
 
  [Manage dataset permissions](Manage-dataset-permissions)
 
+ [Change dataset status](Change-dataset-status)
+
  [Annotate dataset](Annotate-dataset)
 
  [Upload local dataset](Upload-local-dataset)
