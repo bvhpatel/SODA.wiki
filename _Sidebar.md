@@ -38,3 +38,11 @@
  [Validate dataset before generating](Validate-dataset-before-generating)
 
  [Generate dataset](Generate-dataset)
+
+### Developer guidelines
+
+ [Using the Source Code](Using-the-Source-Code)
+
+ [Packaging](Packaging)
+
+ [Distributing](Distributing)
