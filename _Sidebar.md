@@ -41,7 +41,7 @@
 
 ### Developer guidelines
 
- [Using the source Code](Using-the-source-Code)
+ [Using the source code](Using-the-source-code)
 
  [Packaging](Packaging)
 
