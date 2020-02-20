@@ -5,7 +5,7 @@
 
  [User interface](Interface)	
 
- [Prepare and submit SPARC datasets with SODA](Tutorial)
+ [Organize and submit SPARC datasets with SODA](Tutorial)
 
 ### Manage Datasets
 
