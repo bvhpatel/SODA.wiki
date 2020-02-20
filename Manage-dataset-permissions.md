@@ -7,7 +7,7 @@
 </p>
 
 ## About this feature
-When you create a dataset, it is private and accessible only to you (you have 'owner' permissions on the dataset). You can change who can access some or all features of your dataset my editing its permissions. Briefly, there are 4 roles available for a dataset: owner, manager, editor, and viewer. Each of them provide different permissions for making changes to a dataset. These permissions are summarized in the table below. You can find out more about permissions on the associated [Blackfynn help page](https://help.blackfynn.com/en/articles/2614125-dataset-permissions).
+When you create a dataset, it is private and accessible only to you (you have 'owner' permissions on the dataset). You can change who can access some or all features of your dataset by editing its permissions. Briefly, there are 4 roles available for a dataset: owner, manager, editor, and viewer. Each of them provides different permissions for making changes to a dataset. These permissions are summarized in the table below. You can find out more about permissions on the associated [Blackfynn help page](https://help.blackfynn.com/en/articles/2614125-dataset-permissions).
 
 <p align="center">
 <table class="tableizer-table">
