@@ -10,7 +10,7 @@
 Once you have selected all desired actions from the previous steps, you can apply them here through one of the two options explained below.
 
 ### Create new dataset on computer
-If this option is selected, the requested actions will be applied to a new folder created at a desired location. No modifications will be made to the original files/folders specified in the tables.
+If this option is selected, the requested actions will be applied to a new folder created at the desired location. No modifications will be made to the original files/folders specified in the tables.
 * Click on "Select destination" to navigate to the desired location of the new dataset or enter the path directly in the textbox. Only a folder can be selected.
 * Enter the name of the new dataset (a folder with this name will be created at the selected destination)
 * Click "Generate" to apply requested actions.
