@@ -1,7 +1,7 @@
 ## Click on the image below and watch our short video to familiarize rapidly with the user interface of SODA
 <p align="center">
-<a href="https://www.youtube.com/watch?v=DRh4dlu0P9Q" target="_blank">
-<img src="https://img.youtube.com/vi/DRh4dlu0P9Q/0.jpg" />
+<a href="https://www.youtube.com/watch?v=zpR37m8hjm4" target="_blank">
+<img src="https://img.youtube.com/vi/zpR37m8hjm4/0.jpg" />
 </a>
 </p>
 
