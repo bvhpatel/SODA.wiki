@@ -1,8 +1,8 @@
 ## Click on the image below to see the tutorial video for this feature
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=PCdqRozomTw" target="_blank">
-<img src="https://img.youtube.com/vi/PCdqRozomTw/0.jpg" />
+<a href="https://www.youtube.com/watch?v=6GtOQntg-nk" target="_blank">
+<img src="https://img.youtube.com/vi/6GtOQntg-nk/0.jpg" />
 </a>
 </p>
 
