@@ -12,7 +12,7 @@ When using SODA for the first time, you will have to connect your Blackfynn acco
 * Follow the instructions in the SODA tutorial video above or on the [Blackfynn help page](https://help.blackfynn.com/en/articles/1488536-creating-an-api-key-for-the-blackfynn-clients) to get a key name, API key, and API secret.
 * Enter them in the corresponding fields under "Add new account".
 * Click on "Add account". 
-* If successful, the account key name will appear in the drop down list under "Select existing account".
+* If added successfully, the account key name will appear in the drop down list under "Select existing account".
 
 During subsequent use, SODA will automatically connect to the account you were connected to last time. If you have multiple Blackfynn accounts registered in SODA (e.g., one for the SPARC consortium organization and one for your lab's organization) you can switch between them under "Select existing account". Click on "Switch Account" to see all available accounts then select the desired one in the dropdown list.
 
