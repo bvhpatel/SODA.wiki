@@ -13,7 +13,7 @@ To use SODA, follow the instructions below for your specific platform:
 
 * MAC-OS (developed and tested on Mojave 10.14)
 1. Download MAC installer from the [main Github page](https://github.com/bvhpatel/SODA#Downloading-soda).
-2. Unzip the downloaded file, double-click on the installer and, in the installation window, drag the SODA icon into the "Applications"folder. Security preferences may need to be changed (System Preferences>Security & Privacy>General Tab>"Open anyway").
+2. Unzip the downloaded file, double-click on the installer and, in the installation window, drag the SODA icon into the "Applications" folder. Security preferences may need to be changed (System Preferences>Security & Privacy>General Tab>"Open anyway").
 3. To stop the application, click on the red circle/button in the top left corner.
 4. The downloaded installer could be deleted since it is not necessary to run SODA. To uninstall the SODA app, simply delete it from your computer’s "Applications" folder.
 
