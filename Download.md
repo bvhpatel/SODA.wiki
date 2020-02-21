@@ -1,7 +1,7 @@
 # Download and Open the Application
 To use SODA, follow the instructions below for your specific platform:
 
-* Windows (developed on Windows 10, tested on Windows 10 and 7)
+* Windows (developed and tested on Windows 10)
 1. Download Windows installer from the [main Github page](https://github.com/bvhpatel/SODA#Downloading-soda).
 2. Unzip the downloaded file and double click on the installer (.exe), it will start the installation process (if there is a permission issue try 
  right click and select "Run as administrator").
