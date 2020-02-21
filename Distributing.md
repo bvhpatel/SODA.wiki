@@ -7,7 +7,7 @@ The previous packaging step would generate folder for the program which contains
 #### MAC:<br>
 - Creating DMG Installer – https://github.com/LinusU/node-appdmg<br>
 - `$ npm install -g appdmg`<br>
-- `$ appdmg path/to/spec.json path/to/output.dmg`<br>
+- `$ appdmg spec.json SODA.dmg`<br>
 - Specification of JSON file (spec.json) –
 ```json
 {
