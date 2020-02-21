@@ -26,4 +26,4 @@ To use SODA, follow the instructions below for your specific platform:
 6. To stop the application click on the red circle/button in the top left corner.
 7. The downloaded installer could be deleted since it is not necessary to run SODA. To remove the SODA app, run ’Ubuntu Software’, search for ’SODA’ and click on ’Remove’.
 
-#### Note: [Blackfynn agent](https://developer.blackfynn.io/agent/index.html) must be installed to use Blackfynn related functionalities.
+#### Note: [Blackfynn agent](https://developer.blackfynn.io/agent/index.html) must be installed to upload datasets to Blackfynn through SODA
