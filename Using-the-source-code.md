@@ -37,4 +37,6 @@ $ npm install
 $ "./node_modules/.bin/"electron-rebuild .
 $ npm start
 ```
+Note: if electron-rebuild . gives an error, try deleting the .electron-gyp folder from your user profile and try again.
+
 *   This should launch the application. You can now edit the code files in 'src' folder and run `npm start` to see / test your changes
