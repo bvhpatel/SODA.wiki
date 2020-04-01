@@ -14,6 +14,7 @@ When you create a dataset, it is private and accessible only to you (you have 'o
 <thead><tr class="tableizer-firstrow"><th>Permissions</th><th>Owner</th><th>Manager</th><th>Editor</th><th>Viewer</th></tr></thead>
 <tbody>
  <tr><td>View/download files</td><td> &#9989;</td><td> &#9989;</td><td> &#9989;</td><td> &#9989;</td></tr>
+ <tr><td>Edit name of a dataset</td><td> &#9989;</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td></tr>
  <tr><td>Upload/delete files</td><td> &#9989;</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td></tr>
  <tr><td>Add metadata</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td></tr>
  <tr><td>Manage permissions</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td></tr>
