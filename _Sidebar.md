@@ -25,7 +25,7 @@
 
 ### Prepare Metadata
 
- [Download templates]()
+ [Download templates](Download-templates)
 
  [Provide grant information] (Provide-grant-information)
 
