@@ -27,6 +27,12 @@
 
  [Download templates](Download-templates)
 
+ [Provide grant information] (Provide milestone information)
+
+ [Prepare submission file] (Prepare submission file)
+
+ [Prepare dataset description file] (Prepare dataset description file)
+
 ### Prepare Dataset
 
  [Specify dataset files](Specify-dataset-files)
