@@ -1,1 +1,0 @@
-This is a section about Connect to Airtable 
