@@ -20,7 +20,7 @@ The dataset_description file is divided into 4 sections to complete for your con
   2. Protocol URL or DOI: URLs (if still private) / DOIs (if public) of protocols from protocols.io related to this dataset
   3. Additional links: URLs of additional resources used by this dataset (e.g., a link to a code repository)
 
-* Optional Info: Optional information to include in your dataset_description
+* Completeness Info:
   1. Completeness of dataset: Is the data set as uploaded complete or is it part of an ongoing study? 
   2. Parent dataset ID: If this is a part of a larger data set, or references subjects or samples from a parent dataset, what was the accession number of the prior batch.
   3. Title for complete dataset: Give a provisional title for the entire dataset.
@@ -29,6 +29,6 @@ The dataset_description file is divided into 4 sections to complete for your con
 Tips:
 
 * Hover to the tooltips - (i) symbol - next to each field for more information about how to fill it in.  
-* For such fields as Keywords, Contributor Roles, Originating DOI, and Protocol URL or DOI where multiple entries can be entered, hit Enter or "," after each entry to make it a SODA-readable entry.
-* If there are multiple contributors to the dataset, click "Add" to add contributors to SODA's contributor table for easy control and convenience. Each contributor added to the table will be added to the dataset_description file. 
-* Similarly, if there are multiple additional links associated with the dataset, specify a link and a link description to add to SODA's Additional Link table. All links and descriptions added to the table will be used to populate your dataset_description file. 
+* For fields such as Keywords, Contributor Roles, Originating DOI, and Protocol URL or DOI where multiple entries can be entered, hit Enter or "," after each entry to make it a SODA-readable entry.
+* For "Contributors information", click "Add" to add contributors to SODA's contributor table for easy control. Each contributor added to the table will be added your dataset_description file. 
+* For "additional links", click on "Add" to register specified link and a link description to SODA's Additional Link table. All links and descriptions added to the table will be included in your dataset_description file. 
