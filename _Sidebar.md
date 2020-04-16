@@ -17,11 +17,13 @@
 
  [Manage dataset permissions](Manage-dataset-permissions)
 
- [Change dataset status](Change-dataset-status)
+ [Upload local dataset](Upload-local-dataset)
 
  [Annotate dataset](Annotate-dataset)
 
- [Upload local dataset](Upload-local-dataset)
+ [Complete post-curation steps](Annotate-dataset)
+
+ [View and change dataset status](Change-dataset-status)
 
 ### Prepare Metadata
 
