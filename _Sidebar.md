@@ -19,7 +19,7 @@
 
  [Upload local dataset](Upload-local-dataset)
 
- [Annotate dataset](Annotate-dataset)
+ [Complete post-curation steps](Complete-post-curation-steps)
 
  [View and change dataset status](Change-dataset-status)
 
