@@ -21,8 +21,6 @@
 
  [Annotate dataset](Annotate-dataset)
 
- [Complete post-curation steps](Annotate-dataset)
-
  [View and change dataset status](Change-dataset-status)
 
 ### Prepare Metadata
@@ -38,8 +36,6 @@
 ### Prepare Dataset
 
  [Specify dataset files](Specify-dataset-files)
-
- [Handle file format conversion](Handle-file-format-conversion)
 
  [Specify metadata files](Specify-metadata-files)
 
