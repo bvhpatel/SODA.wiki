@@ -1,3 +1,11 @@
+## Click on the image below to see the tutorial video for this feature
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=waFcxx5Q3Ms" target="_blank">
+<img src="https://img.youtube.com/vi/waFcxx5Q3Ms/0.jpg" />
+</a>
+</p>
+
 ## About this feature
 
 Under this feature, SODA lets you quickly and accurately prepare the dataset_description.xlsx file to include in your dataset. SODA will lead you through the sections and generate the file based on the information you provide in the previous feature "Provide award information". 
