@@ -25,13 +25,13 @@
 
 ### Prepare Metadata
 
- [Download templates](Download-templates)
-
  [Provide grant information](Provide-grant-information)
 
  [Prepare submission file](Prepare-submission-file)
 
  [Prepare dataset description file](Prepare-dataset-description-file)
+
+ [Download templates](Download-templates)
 
 ### Prepare Dataset
 
