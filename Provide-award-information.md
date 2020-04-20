@@ -8,13 +8,17 @@
 
 ## About this feature
 
-In this section, you can provide SODA with your award information which will be used to help you prepare submission.xlsx and dataset_description.xlsx metadata files in the subsequent features. It will only be necessary to do this once and will be then remembered in SODA. 
+In this section, you can provide SODA with resources which will be used to help you prepare submission.xlsx and dataset_description.xlsx metadata files in the subsequent features. Specifically, SODA requires two resources:
+* The <a href="https://airtable.com/tblFGEvUoTbbG6tJy/viwWBpydzfYQsvNFz?blocks=hide"> SPARC Airtable sheet</a>, which contains information about all the SPARC teams and their members.
+* The Data Deliverables document, which is the document summarizing the milestones and associated datasets as agreed between your team and SPARC.
 
-1. Under "Connect to Airtable", connect your Airtable account to SODA. SODA will use information from the <a href="https://airtable.com/tblFGEvUoTbbG6tJy/viwWBpydzfYQsvNFz?blocks=hide"> SPARC Airtable sheet</a> to help you prepare your metadata files easily.
+It will only be necessary to connect these resources with SODA once and they will then be remembered by the program. 
 
-2. Under "Select SPARC Award(s), search for your award and add it to SODA. 
+1. Under "Connect to Airtable", connect your Airtable account to SODA.
 
-3. The milestones and associated datasets as agreed between awardees and SPARC are summarized in a document called Data Deliverables document. Import the Data Deliverables document associated with your selected award(s). Relevant information from this document will be extracted and saved. 
+2. Under "Select SPARC Award(s)", search for your award and add it to SODA. The list of awards is generated automatically from the SPARC Airtable sheet once your connect your Airtable account.
+
+3. Import the Data Deliverables document associated with your selected award(s). Relevant information from this document will be extracted and saved. 
 
 _Make sure you have an Airtable account and have access to the SPARC Airtable sheet (contact Dr. Charles Horn at <a href="mailto:chorn@pitt.edu"> chorn@pitt.edu</a>)_
 
