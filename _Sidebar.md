@@ -25,7 +25,7 @@
 
 ### Prepare Metadata
 
- [Provide grant information](Provide-grant-information)
+ [Provide award information](Provide-award-information)
 
  [Prepare submission file](Prepare-submission-file)
 
