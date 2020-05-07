@@ -1,4 +1,4 @@
-## Welcome to the SODA wiki! 
+## Welcome to the SODA User Manual! 
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/blob/master/docs/logo-soda-keep-calm-1280.png" width="70%">
