@@ -39,7 +39,7 @@
 
  [Specify metadata files](Specify-metadata-files)
 
- [Validate dataset before generating](Validate-dataset-before-generating)
+ [Validate dataset before generating](Validate-dataset)
 
  [Generate dataset](Generate-dataset)
 
