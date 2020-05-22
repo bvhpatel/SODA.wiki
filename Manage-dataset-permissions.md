@@ -19,6 +19,7 @@ When you create a dataset, it is private and accessible only to you (you have 'o
  <tr><td>Add metadata</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td></tr>
  <tr><td>Manage permissions</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td></tr>
  <tr><td>Change dataset status</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td></tr>
+<tr><td>Share dataset with SPARC consortium (embargo)</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td></tr>
  <tr><td>Reserve DOI</td><td> &#9989;</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td></tr>
  <tr><td>Publish dataset</td><td> &#9989; (+ORCID linked) </td><td>&#10060;</td><td>&#10060;</td><td>&#10060;</td></tr>
  <tr><td>Delete dataset</td><td> &#9989;</td><td>&#10060;</td><td>&#10060;</td><td>&#10060;</td></tr>
