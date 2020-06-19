@@ -25,6 +25,8 @@
 
 ### Prepare Metadata
 
+ [Connect to Airtable](Connect-to-Airtable)
+
  [Provide award information](Provide-award-information)
 
  [Prepare submission file](Prepare-submission-file)
