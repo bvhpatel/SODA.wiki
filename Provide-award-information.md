@@ -1,5 +1,3 @@
-## Click on the image below to see the tutorial video for this feature
-
 ## About this feature
 
 In this section, to prepare submission.xlsx and dataset_description.xlsx metadata files in the subsequent features with SODA, you can provide us with the Data Deliverables document, which is the document summarizing the milestones and associated datasets as agreed between your team and SPARC.
