@@ -4,6 +4,7 @@ Under this feature, SODA lets you quickly and accurately prepare the dataset_des
 
 The dataset_description file is divided into 4 sections to complete for your convenience:
 * Dataset Info: Information about your dataset such as:
+
   1. Name: Descriptive title for the data set.
   2. Description: Brief description of the study and the data set.
   3. Keywords: A set of 3-5 keywords other than the above that will aid in search
@@ -15,6 +16,7 @@ The dataset_description file is divided into 4 sections to complete for your con
 </p>
 
 * Contributor Info: Information about the contributors to your dataset
+
   1. Award Information: Funding sources
   2. Acknowledgments: Acknowledgments beyond funding and contributors
   3. Contributor Information: Any contributors to the dataset. Information includes: Contributor, ORCID ID, Contributor Affiliation, Contributor Role, Contact Person. 
@@ -24,6 +26,7 @@ The dataset_description file is divided into 4 sections to complete for your con
 </p>
 
 * Article(s) and protocol(s): Information about related articles and protocols.
+
   1. Originating Article DOI: DOIs of published articles that were generated from this dataset
   2. Protocol URL or DOI: URLs (if still private) / DOIs (if public) of protocols from protocols.io related to this dataset
   3. Additional links: URLs of additional resources used by this dataset (e.g., a link to a code repository)
@@ -33,6 +36,7 @@ The dataset_description file is divided into 4 sections to complete for your con
 </p>
 
 * Completeness Info:
+
   1. Completeness of dataset: Is the data set as uploaded complete or is it part of an ongoing study? 
   2. Parent dataset ID: If this is a part of a larger data set, or references subjects or samples from a parent dataset, what was the accession number of the prior batch.
   3. Title for complete dataset: Give a provisional title for the entire dataset.
