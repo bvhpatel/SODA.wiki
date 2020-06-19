@@ -8,7 +8,7 @@ In this section, to prepare submission.xlsx and dataset_description.xlsx metadat
 <img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/add-awards.gif" width="650">
 </p>
 
-2. Import the Data Deliverables document associated with your selected award(s). Relevant information from this document will be extracted and saved. 
+2. Under "View your SPARC Award(s)", you can view and edit award and milestone information. Import the Data Deliverables document associated with your selected award(s). Relevant information from this document will be extracted and saved. 
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/view-awards.gif" width="650">
