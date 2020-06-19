@@ -2,7 +2,7 @@
 
 ## About this feature
 
-In this section, the second resource you can provide SODA with which will be used to help you prepare submission.xlsx and dataset_description.xlsx metadata files in the subsequent features is the Data Deliverables document, which is the document summarizing the milestones and associated datasets as agreed between your team and SPARC.
+In this section, to prepare submission.xlsx and dataset_description.xlsx metadata files in the subsequent features with SODA, you can provide us with the Data Deliverables document, which is the document summarizing the milestones and associated datasets as agreed between your team and SPARC.
 
 1. Under "Select SPARC Award(s)", search for your award and add it to SODA. The list of awards is generated automatically from the SPARC Airtable sheet once your connect your Airtable account.
 
