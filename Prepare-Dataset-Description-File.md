@@ -1,11 +1,5 @@
 ## Click on the image below to see the tutorial video for this feature
 
-<p align="center">
-<a href="https://www.youtube.com/watch?v=s6aR9i0r4Cc" target="_blank">
-<img src="https://img.youtube.com/vi/s6aR9i0r4Cc/0.jpg" />
-</a>
-</p>
-
 ## About this feature
 
 Under this feature, SODA lets you quickly and accurately prepare the dataset_description.xlsx file to include in your dataset. SODA will lead you through the sections and generate the file based on the information you provide in the previous feature "Provide award information". 
@@ -17,6 +11,10 @@ The dataset_description file is divided into 4 sections to complete for your con
   3. Keywords: A set of 3-5 keywords other than the above that will aid in search
   4. Number of samples: Number of unique samples in this dataset, should match samples metadata file. Set to zero if there are no samples.
   5. Number of subjects: Number of unique subjects in this dataset, should match subjects metadata file.
+
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/dataset-info.gif" width="650">
+</p>
 
 * Contributor Info: Information about the contributors to your dataset
   1. Award Information: Funding sources
