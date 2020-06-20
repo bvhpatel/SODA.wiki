@@ -1,12 +1,13 @@
-## Click on the image below to see the tutorial video for this feature
+## Background
 
-## About this feature
+Under this feature, SODA lets you rapidly prepare the submission metadata file for your dataset using information provided under the "Provide award information" feature.
 
-Under this feature, SODA lets you quickly and accurately prepare the submission.xlsx file for your dataset. 
+## How to
 
-1. Specify an award number from the drop-down list, which is obtained from the Data Deliverables document imported to SODA in the previous feature "Provide award information".
-2. Choose a milestone (milestones supplied to the NIH) and the description of data from subsequent drop-downs. The completion date for such milestone will be auto-populated for your convenience.   
-3. After you complete all steps, click on "Generate" to will generate your submission.xlsx. The generated file will be ready to be included in your dataset for submission.
+1. Select an award number from the drop-down list
+2. Choose a milestone from the list compiled from  the Data Deliverables document imported to SODA in the feature "Provide award information". Choose "Not specified in the Data Deliverables document" if this dataset isn't associated with any milestone initially planned. 
+3. Select the description corresponding to your dataset and SODA will automatically populate the associated completion date. Choose "Not specified in the Data Deliverables document" if this dataset isn't associated with any description initially planned.  
+3. After you complete all steps, click on "Generate" to will generate your submission file. The generated file will be ready to be included in your dataset for submission.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/submission.gif" width="650">
