@@ -29,7 +29,7 @@
 
  [Provide award information](Provide-award-information)
 
- [Prepare submission file](Prepare-your-submission-file)
+ [Prepare your submission file](Prepare-your-submission-file)
 
  [Prepare dataset description file](Prepare-dataset-description-file)
 
