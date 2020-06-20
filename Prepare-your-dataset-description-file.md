@@ -58,8 +58,7 @@ The interface divides the dataset decription in four convenient sections to faci
 
 ## Notes
 
-* Hover to the tooltips - (i) symbol - next to each field for more information about how to fill it in.  
-* In the contributors talbe, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove one with the delete button.
+* In the contributors table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove one with the delete button.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/contributor-info-2.gif" width="650">
