@@ -1,14 +1,20 @@
-## About this section
+# Background
 
-In this section, you can connect SODA with your Airtable account that has access to the <a href="https://airtable.com/tblFGEvUoTbbG6tJy/viwWBpydzfYQsvNFz?blocks=hide"> SPARC Airtable sheet</a>. This spreadsheet contains information about the SPARC teams and their members.
+SODA make use of the <a href="https://airtable.com/tblFGEvUoTbbG6tJy/viwWBpydzfYQsvNFz?blocks=hide"> SPARC Airtable sheet</a> to automatically get award numbers and contributors information such that you don't have to enter them manually in your metadata file. To enable this, you have to connect your Airtable account with SODA, which is achieved through this interface. You will only have to do that one time, SODA will then automatically connect to your Airtable account during subsequent uses.
 
-It will only be necessary to connect your Airtable account with SODA once and it will then be remembered by the program.
+We suggest to keep your group information up to date in the Airtable sheet, especially contributors' name, email, affiliation, and ORCID to help SODA help you!
 
-Create a name for your Airtable Key, and it will be stored under this name. 
+# How to
+
+1. Create an Airtable account and request access to the <a href="https://airtable.com/tblFGEvUoTbbG6tJy/viwWBpydzfYQsvNFz?blocks=hide">SPARC Airtable sheet </a> (contact Dr. Charles Horn at <a href="mailto:chorn@pitt.edu" style='color: white'> chorn@pitt.edu</a>)
+             
+2. Provide a key name of your choice and enter your Airtable API key in the dedicated SODA interface. Checkout the <a href="https://support.airtable.com/hc/en-us/articles/219046777-How-do-I-get-my-API-key" style="color:white;"> Airtable Help page</a> to learn how to obtain or re-generate your API key.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/connect-to-airtable.gif" width="650">
 </p>
+
+
 
 
 
