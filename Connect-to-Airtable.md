@@ -10,6 +10,8 @@ We suggest to keep your group information up to date in the Airtable sheet, espe
              
 2. Provide a key name of your choice and enter your Airtable API key in the dedicated SODA interface. Checkout the <a href="https://support.airtable.com/hc/en-us/articles/219046777-How-do-I-get-my-API-key" style="color:white;"> Airtable Help page</a> to learn how to obtain or re-generate your API key. Note that the key will be stored locally on your computer and the SODA Team will not have access to it.
 
+3. Click on "Connect".
+
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/connect-to-airtable.gif" width="650">
 </p>
