@@ -13,7 +13,7 @@ We suggest to keep your group information up to date in the Airtable sheet, espe
 3. Click on "Connect".
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/connect-to-airtable.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Connect-to-Airtable/connect-to-airtable.gif" width="650">
 </p>
 
 
