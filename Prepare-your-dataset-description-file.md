@@ -13,7 +13,7 @@ The interface divides the dataset decription in four convenient sections to faci
   5. Number of samples: Number of unique samples in this dataset, should match samples metadata file. Set to zero if there are no samples.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/dataset-info.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/dataset-info.gif" width="650">
 </p>
 
 * Contributor Info (information about the contributors to your dataset):
@@ -27,7 +27,7 @@ The interface divides the dataset decription in four convenient sections to faci
      * Click "Add" to add the contributor to SODA's contributor table. Each contributor added to the table will be added to the dataset description file when it is generated.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/contributor-info-1.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/contributor-info-1.gif" width="650">
 </p>
 
 * Article(s) and protocol(s) (information about article(s) and protocol(s) related to this dataset):
@@ -41,7 +41,7 @@ The interface divides the dataset decription in four convenient sections to faci
   4. Click on "Add" to register specified link to SODA's link table. All links and descriptions added to the table will be included in your dataset description file when it is generated.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/link-info.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/link-info.gif" width="650">
 </p>
 
 * Completeness Info (information about potential relation with other dataset(s)):
@@ -51,7 +51,7 @@ The interface divides the dataset decription in four convenient sections to faci
   3. Title for complete dataset: Give a provisional title for the entire dataset. Leave empty if not applicable.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/completeness-info.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/completeness-info.gif" width="650">
 </p>
 
 * After you complete all steps, click on "Generate" to generate your dataset description file. A warning message may show up if any mandatory fields are missing. You may decide to go back and address the issues or generate the file anyway (and address the issues later). 
@@ -61,5 +61,5 @@ The interface divides the dataset decription in four convenient sections to faci
 * In the contributors table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove one with the delete button.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/contributor-info-2.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/contributor-info-2.gif" width="650">
 </p>
