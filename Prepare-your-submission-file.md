@@ -10,5 +10,5 @@ Under this feature, SODA lets you rapidly prepare the submission metadata file f
 3. After you complete all steps, click on "Generate" to generate your submission file. The generated file will be ready to be included in your dataset.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/tree/master/docs/documentation/Prepare-metadata/Submission/submission.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Submission/submission.gif" width="650">
 </p>
