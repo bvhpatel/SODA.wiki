@@ -7,13 +7,13 @@ The milestones and associated datasets as agreed between awardees and SPARC are 
 1. Under "Add SPARC award(s)", search for your award and add it to SODA. The list of active SPARC awards is generated automatically from the SPARC Airtable sheet once SODA is connected with your Airtable account.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/add-awards.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Provide-award-info/add-awards.gif" width="650">
 </p>
 
 2. Under "View your SPARC Award(s)", you can view and edit your award and milestone information. Import the Data Deliverables document associated with your selected award. Relevant information from this document will be extracted, saved, and displayed in a table in the interface. 
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/src/assets/documentation/view-awards.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Provide-award-info/view-awards.gif" width="650">
 </p>
 
 ## Notes
