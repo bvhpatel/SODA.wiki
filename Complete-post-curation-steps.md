@@ -4,7 +4,7 @@ This feature of SODA enables you to Share your datasets with SPARC Consortium, R
 
 ## How to
 
-* ***Share with SPARC Consortium***: Once your dataset is approved by the Curation Team, it is ready to be shared with the SPARC Consortium as embargoed dataset. Sharing will give "viewer" permissions to any SPARC investigator who has signed the SPARC Non-disclosure form and will allow them to see your data.
+* ***Share with SPARC Consortium***: Click on "Share with Consortium" to share your dataset with SPARC Consortium. Once your dataset is approved by the Curation Team, it is ready to be shared with the SPARC Consortium as embargoed dataset. Sharing will give "viewer" permissions to any SPARC investigator who has signed the SPARC Non-disclosure form and will allow them to see your data.
 
 * ***Reserve a DOI***: Click on "Reserve DataCite DOI" to reserve DOI for your dataset. The Blackfynn platform uses DataCite to help locate, identify, manage, and cite your research data. A DOI can optionally be reserved prior to publication. Otherwise, it will be reserved automatically when you publish the dataset.
 
