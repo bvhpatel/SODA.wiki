@@ -1,5 +1,7 @@
 ## Background
 
+With this feature, you can upload a dataset locally stored on your computer onto Blackfynn. 
+
 ## How to 
 
 1. Click on "Select a Folder" and navigate to the folder you wish to submit and click "Import".
