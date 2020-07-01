@@ -1,15 +1,12 @@
-## Click on the image below to see the tutorial video for this feature
+## Background
 
-<p align="center">
-<a href="https://www.youtube.com/watch?v=FYItXw_P91M" target="_blank">
-<img src="https://img.youtube.com/vi/FYItXw_P91M/0.jpg" />
-</a>
-</p>
+## How to 
 
-## About this feature
+1. Click on "Select a Folder" and navigate to the folder you wish to submit and click "Import".
+2. In the drop-down list, select the Blackfynn dataset to which your local dataset will be uploaded.
+3. Click on "Submit dataset" to upload. The content of your local dataset will be uploaded to the dataset on Blackfynn with folder structure preserved.
 
-To upload a locally stored dataset to Blackfynn:
-* Click on "Select Folder" and navigate to the folder you wish to submit or type the path directly in the adjacent textbox.
-* In the drop-down list, select the Blackfynn dataset to which your local dataset will be uploaded.
-* Click on "Submit dataset" to upload. The content of your local dataset will be uploaded to the dataset on Blackfynn with folder structure preserved.
-* The progress bar will indicate the uploading progress.
+## Notes
+
+* The progress bar will indicate the uploading progress
+* You must have "owner", "manager" or "editor" permissions on the dataset to upload
