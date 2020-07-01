@@ -21,7 +21,7 @@
 
  [Complete post-curation steps](Complete-post-curation-steps)
 
- [View and change dataset status](Change-dataset-status)
+ [View and change dataset status](View-and-change-dataset-status)
 
 ### Prepare Metadata
 
