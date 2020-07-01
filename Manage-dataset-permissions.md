@@ -23,7 +23,7 @@ When you create a dataset, it is private and accessible only to you (you have 'o
 
 ## How to 
 
-You can easily manage/view the permissions of your datasets. Start by selecting a dataset from the drop-down list. The following options are available:
+Start by selecting a dataset from the drop-down list. The following options are available:
 
 * **Make PI owner of dataset**- select PI name in the drop-down menu and click on ’Make PI owner’ to make them the owner of dataset (you will automatically be assigned 'manager' permissions).
 * **Add/edit member permissions** - change permission of any user by selecting the user from the drop-down menu and then selecting one of the roles. Click on ’Add permission for user’ to add the permission.
