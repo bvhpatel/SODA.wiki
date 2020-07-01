@@ -6,6 +6,7 @@ When using SODA for the first time, you will have to connect your Blackfynn acco
 
 * Enter your key name, API key, and API secret in the corresponding fields under "Add new account".
 * Click on "Add account". If added successfully, the account key name will appear in the drop down list under "Select existing account".
+* You can filter visible datasets in the SODA interface based on your permission: All, owner, manager, editor, or viewer. By default, all datasets where you have some permission will be loaded on SODA. 
 
 ## Note
 
