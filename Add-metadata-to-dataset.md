@@ -20,3 +20,5 @@ Start by selecting a dataset from the drop-down list. Then, the following metada
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Add-metadata/add-metadata-2.gif" width="650">
 </p>
+
+## How to 
