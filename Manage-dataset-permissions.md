@@ -27,5 +27,14 @@ Start by selecting a dataset from the drop-down list. The following options are 
 
 * **Make PI owner of dataset**- select PI name in the drop-down menu and click on ’Make PI owner’ to make them the owner of dataset (you will automatically be assigned 'manager' permissions).
 * **Add/edit member permissions** - change permission of any user by selecting the user from the drop-down menu and then selecting one of the roles. Click on ’Add permission for user’ to add the permission.
+
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/manage-permissions-1.gif" width="650">
+</p>
+
 * **Add/edit/remove team permissions** - similarly, permission can be changed for a team as a whole.
 * **Share with Curation Team** - click on ’Share with Curation Team’ to give, in one click, manager permission to the Curation Team so they can access your dataset during review.
+
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/manage-permissions-2.gif" width="650">
+</p>
