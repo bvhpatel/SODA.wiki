@@ -33,8 +33,9 @@ Start by selecting a dataset from the drop-down list. The following options are 
 </p>
 
 * **Add/edit/remove team permissions** - similarly, permission can be changed for a team as a whole.
-* **Share with Curation Team** - click on ’Share with Curation Team’ to give, in one click, manager permission to the Curation Team so they can access your dataset during review.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/manage-permission-2.gif" width="650">
 </p>
+
+* **Share with Curation Team** - click on ’Share with Curation Team’ to give, in one click, manager permission to the Curation Team so they can access your dataset during review.
