@@ -16,7 +16,11 @@ This feature enables you to specify the metadata files you wish to include in yo
 
 ## Notes 
 
-Only the following high-level metadata files are allowed:
+1. Buttons to save and preview the structure of your dataset with specified metadata included:
+* Save Table: save the tables from "Specify dataset files" and "Specify metadata files" in a CSV format file for continuing later.
+* Preview: get a preview of the dataset to see what it will look like once generated with your specified metadata in the high-level folder. 
+
+2. Only the following high-level metadata files are allowed:
 * Either submission.xlsx or submission.csv
 * Either dataset_description.xlsx or dataset_description.csv
 * Either subjects.xlsx or subjects.csv
