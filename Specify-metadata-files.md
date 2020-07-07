@@ -10,6 +10,10 @@ This feature enables you to specify the metadata files you wish to include in yo
 
 * High-level metadata files: Add them to the table by dragging and dropping on the header or using the file browser.
 
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Specify-metadata/specify-metadata.gif" width="650">
+</p>
+
 ## Notes 
 
 Only the following high-level metadata files are allowed:
