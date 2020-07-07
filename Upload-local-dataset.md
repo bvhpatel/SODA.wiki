@@ -9,9 +9,7 @@ With this feature, you can upload on Blackfynn a dataset locally stored on your 
 3. Click on "Upload dataset" to upload. The content of your local dataset will be uploaded to the dataset on Blackfynn with folder structure preserved.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Upload-local-ds/upload-interface.PNG" width="650">
-<br/> 
-  <i> A screenshot of our interface for uploading a local dataset on Blackfynn. </i>
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Upload-local-ds/upload-local-ds.gif" width="650">
 </p>
 
 
