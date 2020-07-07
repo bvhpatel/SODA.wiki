@@ -31,7 +31,7 @@
 
  [Prepare your submission file](Prepare-your-submission-file)
 
- [Prepare dataset description file](Prepare-dataset-description-file)
+ [Prepare dataset description file](Prepare-your-dataset-description-file)
 
  [Download templates](Download-templates)
 
