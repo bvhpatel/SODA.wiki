@@ -14,6 +14,8 @@ The status of a dataset is used to allow easy communication between SPARC invest
 
 ## Notes
 
+You must have owner or manager permissions to change dataset status
+
 Typically, SPARC investigators should only have to change dataset status to one of the following options:
 * "2. Work in Progress (Investigator)": Select to indicate that you are working on your dataset
 * "3. Ready for Curation (Investigator)": Select to inform the SPARC Dataset Curation Team that your dataset is ready to be reviewed. You dataset will be added to the curation queue. Please note that the SPARC Dataset Curation Team will not look into your dataset until you change the status to this option.
