@@ -18,4 +18,4 @@ With this feature, you can upload on Blackfynn a dataset locally stored on your 
 ## Notes
 
 * The progress bar will indicate the uploading progress
-* You must have "owner", "manager" or "editor" permissions on the dataset to upload
+* You must have "owner", "manager" or "editor" permissions on the Blackfynn dataset to upload
