@@ -6,7 +6,7 @@ With this feature, you can create the dataset based on information specified dur
 
 You can generate it through one of the two options explained below.
 
-**1. Create new dataset on computer**
+**1. Create new dataset on computer:**
 If this option is selected, the requested actions will be applied to a new folder created at the desired location. No modifications will be made to the original files/folders specified in the tables.
 * Click on "Select destination" to navigate to the desired location of the new dataset or enter the path directly in the textbox. Only a folder can be selected.
 * Enter the name of the new dataset (a folder with this name will be created at the selected destination)
@@ -16,7 +16,7 @@ If this option is selected, the requested actions will be applied to a new folde
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Generate-datasets/generate-dataset-1.gif" width="650">
 </p>
 
-**2. Create new dataset directly on Blackfynn**
+**2. Create new dataset directly on Blackfynn:**
 If this option is selected, files and folders specified in the table will be uploaded following the SPARC Dataset Structure to the corresponding Blackfynn dataset along with the requested metadata files. No modifications will be made to the original files/folders.
 * Select desired Blackfynn account from the drop-down list.
 * Select a Blackfynn dataset from the drop-down list.
