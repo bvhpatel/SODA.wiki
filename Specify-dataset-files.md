@@ -6,6 +6,11 @@ All SPARC datasets must follow the SPARC Dataset Structure. You can accomplish t
 
 1. Specify the files/folders that you want to include in each SPARC folder by dragging and dropping them on the desired row or simply use the file/folder browsing buttons. Checkout the tooptip located in each row to learn what files are expected to be added in each of the SPARC folders. The paths of the files/folders you decide to include will be shown in a table. SODA will then use this table to generate your dataset when you reach the "Generate dataset" step.
 
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Specify-files/specify-files.gif" width="650">
+</p>
+
+
 2. Buttons located below the table allow users to complete actions quickly:
 * **Save Table:** save the tables from "Specify dataset files" and "Specify metadata files" in a CSV format file for continuing later. 
 * **Import Table:** import progress file you saved previously and continue organizing your dataset.
