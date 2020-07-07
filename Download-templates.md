@@ -1,5 +1,5 @@
 ## Background
-The Curation Team has release templates for all the metadata files required in SPARC datasets. They are used in SODA when generating these files. These templates are available in the You can download templates in this feature in case you wish to fill them out manually. 
+The Curation Team has release templates for all the metadata files required in SPARC datasets. These templates are available in SPARC Dataset Structure which may be [downloaded as a zip file](https://github.com/SciCrunch/sparc-curation/releases/tag/dataset-template-1.2.3). They are used in SODA when generating the metadata files. You can also download them conveniently in this SODA feature in case you wish to fill them out manually. 
 
 ## How to
 
