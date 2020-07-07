@@ -4,14 +4,18 @@ The status of a dataset is used to allow easy communication between SPARC invest
 
 ## How to
 
-To view the status of a dataset, select the dataset in the dropdown list. The current status of the dataset will be shown in the dropdown list located below. You can change the status simply by selecting the desired option (typically the next one) in that dropdown list.
+1. Select a dataset in the dropdown list. The current status of the dataset will be shown in the dropdown list located below. 
+
+2. You can change the status simply by selecting the desired option in that dropdown list.
+
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/View-change-status/change-ds-status.gif" width="650">
+</p>
 
 ## Notes
 
-Investigators should only have to change dataset status to one of the following options:
+Typically, SPARC investigators should only have to change dataset status to one of the following options:
 * "2. Work in Progress (Investigator)": Select to indicate that you are working on your dataset
 * "3. Ready for Curation (Investigator)": Select to inform the SPARC Dataset Curation Team that your dataset is ready to be reviewed. You dataset will be added to the curation queue. Please note that the SPARC Dataset Curation Team will not look into your dataset until you change the status to this option.
 * "11. Complete, Under Embargo (Investigator)": Select to share your dataset with the SPARC Consortium. This will give viewer permissions to the SPARC Embargoed Data Sharing Group and will therefore allow any SPARC investigator who has signed the SPARC Non-disclosure form to see your data.
 * "12. Published (Investigator)": Select this option once you have published your dataset. One year after the initial upload of your dataset, you must publish your dataset to Blackfynn Discover, which populates the SPARC Portal. To do this, open the dataset of interest on the Blackfynn webpage, click on the Settings tab on the left, and select Publish Dataset.
-
-_To find out more about dataset status, please visit the [docs.sparc.science](https://docs.sparc.science/submit_data.html)._
