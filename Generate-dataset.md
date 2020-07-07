@@ -12,11 +12,20 @@ If this option is selected, the requested actions will be applied to a new folde
 * Enter the name of the new dataset (a folder with this name will be created at the selected destination)
 * Click "Generate" to apply requested actions.
 
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Generate-datasets/generate-dataset-1.gif" width="650">
+</p>
+
 **2. Create new dataset directly on Blackfynn**
 If this option is selected, files and folders specified in the table will be uploaded following the SPARC Dataset Structure to the corresponding Blackfynn dataset along with the requested metadata files. No modifications will be made to the original files/folders.
 * Select desired Blackfynn account from the drop-down list.
 * Select a Blackfynn dataset from the drop-down list.
 * Click on "Generate" to start uploading the files and folders on to your Blackfynn dataset.
+
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Generate-datasets/generate-dataset-2.gif" width="650">
+</p>
+
 
 ## Notes 
 
