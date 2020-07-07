@@ -1,6 +1,6 @@
 ## Background
 
-With this feature, you can upload a dataset locally stored on your computer onto Blackfynn. 
+With this feature, you can upload on Blackfynn a dataset locally stored on your computer with folder structure preserved.
 
 ## How to 
 
