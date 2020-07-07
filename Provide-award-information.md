@@ -1,6 +1,6 @@
 ## Background
 
-The milestones and associated datasets as agreed between awardees and SPARC are summarized in a document called Data Deliverables document (usually kept by the PI of the SPARC award or the award manager). In the submission metadata files, mandatory for all SPARC datasets, it is necessary to provide milestone and milestone completion date associated with your dataset exactly as specified in the Data Deliverables document. Import that document in SODA to automatically extract milestones and associated information which will be used to help you prepare the submission metadata file. You will have to do this only once and it will be then remembered by SODA during subsequent uses. 
+The milestones and associated datasets as agreed between awardees and SPARC are summarized in a document called Data Deliverables document (usually kept by the PI of the SPARC award or the award manager). In the submission metadata files, mandatory for all SPARC datasets, it is necessary to provide milestone and milestone completion date associated with your dataset exactly as specified in the Data Deliverables document. Import that document in SODA to automatically extract milestones and associated information which will be used to help you prepare the submission metadata file. You will have to do this only once and it will be then remembered by SODA during subsequent uses. Note that the information from your Data Deliverables document will be saved locally on your computer so only visible to you.
 
 ## How to
 
