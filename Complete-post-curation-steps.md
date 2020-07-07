@@ -1,4 +1,6 @@
-## Background
+Coming soon
+
+<!--- ## Background
 
 This feature of SODA enables you to Share your datasets with SPARC Consortium, Reserve DOI, and publish your datasets
 
@@ -16,4 +18,4 @@ This feature of SODA enables you to Share your datasets with SPARC Consortium, R
 * To Share your dataset with SPARC Consortium, you must have "owner" or "manager" permissions on the dataset to .
 * A Digital Object Identifier (DOI), is a string of numbers, letters and symbols used to permanently identify your dataset on the web.
 * To reserve DOI for your dataset, you must have "owner" or "manager" permissions on the dataset to view/reserve a DOI.
-* To publish your dataset, you must be dataset "owner" and have your ORCID linked on Blackfynn.
+* To publish your dataset, you must be dataset "owner" and have your ORCID linked on Blackfynn. --->
