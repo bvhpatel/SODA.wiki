@@ -1,6 +1,6 @@
 ## Checklist: prepare and submit SPARC datasets with SODA
 
-This is the suggested workflow for preparing and submitting your SPARC datasets with SODA (it may differ if you are completing some of the steps without SODA). All steps are mandatory (unless marked otherwise) if you wish to satisfy all SPARC requirements. 
+This is the suggested workflow for preparing and submitting your SPARC datasets with SODA. It may differ if you are completing some of the steps without SODA for any reasons (SODA has required flexibility to accommodate that). All steps are mandatory (unless marked otherwise) if you wish to satisfy all SPARC requirements. 
 
 ### A. Prepare Dataset on Blackfynn
 
