@@ -24,23 +24,27 @@ When you create a dataset, it is private and accessible only to you (you have 'o
 
 ## How to 
 
-Start by selecting a dataset from the drop-down list. The following options are available:
+Start by selecting a dataset from the drop-down list. The following actions can then be performed:
 
-1. **Make PI owner of dataset**: Select PI name in the drop-down menu and click on ’Make PI owner’ to make them the owner of dataset (you will automatically be assigned 'manager' permissions).
+### Make PI owner of dataset 
+
+Select PI name in the drop-down menu and click on ’Make PI owner’ to make them the owner of dataset (you will automatically be assigned 'manager' permissions).
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/manage-permission-1.gif" width="650">
 </p>
 
-2. **Add/edit member permissions**: Give/change permission of any user (including yourself) by selecting the user from the drop-down menu and then selecting one of the roles. Click on ’Add permission for user’ to add the permission.
+### Add/edit permissions for members or teams
+
+Give/change permission of any user (including yourself) by selecting the user from the drop-down menu and then selecting one of the roles. Click on ’Add permission for user’ to add the permission. Similarly, permission can be given/changed for a whole team.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/manage-permission-2.gif" width="650">
 </p>
 
-3. **Add/edit/remove team permissions**: Similarly, permission can be given/changed for a whole team.
+### Share with Curation Team
 
-4. **Share with Curation Team**: This must be done only when your dataset is ready to be reviewed. Click on ’Share with Curation Team’ to give the access to your dataset for review in one-click. Sharing with the SPARC Curation Team will assign them "manager" role, which is necessary for them to review your dataset, and set the dataset status to "03. Ready for Curation" (see our [documentation on dataset status](https://github.com/bvhpatel/SODA/wiki/View-and-change-dataset-status) thus adding the dataset to the Curation Team's queue for review. It is then highly recommended to not make any changes to your dataset.
+This must be done only when your dataset is ready to be reviewed. Click on ’Share with Curation Team’ to give the access to your dataset for review in one-click. Sharing with the SPARC Curation Team will assign them "manager" role, which is necessary for them to review your dataset, and set the dataset status to "03. Ready for Curation" (see our [documentation on dataset status](https://github.com/bvhpatel/SODA/wiki/View-and-change-dataset-status) thus adding the dataset to the Curation Team's queue for review. It is then highly recommended to not make any changes to your dataset.
 
 ## Note
 * You must have "owner" or "manager" permissions on the dataset to manage permissions
