@@ -14,9 +14,13 @@ In this feature of SODA, you can specify the high-level metadata files to be inc
 
 ## How to
 
-1. Manifest files: To generate and include manifest files automatically, simply toggle the "Include auto-generated manifest files" option. Then, when you generate the dataset, a "manifest.xlsx" file will be added to each high-level SPARC folder with the "filename", "timestamp", and "file type" fields automatically populated while the "description" field will be filled with the descriptions provided (if any) in the table during the "Specify dataset files" step. Any existing manifest files (from the user) will be replaced.
+### Auto generate manifest files
 
-2. High-level metadata files: Add them to the table by dragging and dropping on the header or using the file browser.
+To generate and include manifest files automatically, simply toggle the "Include auto-generated manifest files" option. Then, when you generate the dataset, a "manifest.xlsx" file will be added to each high-level SPARC folder with the "filename", "timestamp", and "file type" fields automatically populated while the "description" field will be filled with the descriptions provided (if any) in the table during the "Specify dataset files" step. Any existing manifest files (from the user) will be replaced.
+
+### Specify high-level metadata files to be included
+
+Add desired high-level metadata files to be included to the table by dragging and dropping on the header or using the file browser.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Specify-metadata/specify-metadata.gif" width="650">
