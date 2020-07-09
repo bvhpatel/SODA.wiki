@@ -1,14 +1,22 @@
 ## Background
 
-This feature enables you to specify the metadata files you wish to include in your dataset: 
-* Manifest files
-* High-level metadata files
+All SPARC datasets must include several metadata files as defines by the [SPARC Dataset Structure](https://docs.google.com/presentation/d/1EQPn1FmANpPsFt3CguU-JOQVMMlJsNXluQAK_gb2qVg/edit#slide=id.p1). Especially, the following metadata files are typically expected in the high-level dataset folder:
+* submission (mandatory, format: xlsx, csv, or json)
+* dataset_description (mandatory, format: xlsx, csv, or json)
+* subjects (mandatory, format: xlsx, csv, or json)
+* samples (dataset dependent, format: xlsx, csv, or json)
+* README.txt (optional currently but discussions are on-going to make it mandatory)
+* CHANGES.txt (optional)
+
+Moreover, manifest files (mandatory, format: xlsx, csv, or json) are required either in all high-level SPARC folders or in all folders with at least one file (both formats are accepted by the Curation Team).
+
+In this feature of SODA, you can specify the high-level metadata files to be included in your dataset when generated. You can also request SODA to prepare manifest files automatically and include then when generating your dataset.
 
 ## How to
 
-* Manifest files: To generate and include manifest files automatically, simply toggle the "Include auto-generated manifest files" option. Then, when you generate the dataset, a "manifest.xlsx" file will be added to each SPARC folder with the "filename", "timestamp", and "file type" fields automatically populated while the "description" field will be filled with the descriptions provided (if any) in the table during the "Specify dataset files" step. Any existing manifest files (from the user) will be ignored.
+1. Manifest files: To generate and include manifest files automatically, simply toggle the "Include auto-generated manifest files" option. Then, when you generate the dataset, a "manifest.xlsx" file will be added to each high-level SPARC folder with the "filename", "timestamp", and "file type" fields automatically populated while the "description" field will be filled with the descriptions provided (if any) in the table during the "Specify dataset files" step. Any existing manifest files (from the user) will be replaced.
 
-* High-level metadata files: Add them to the table by dragging and dropping on the header or using the file browser.
+2. High-level metadata files: Add them to the table by dragging and dropping on the header or using the file browser.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Specify-metadata/specify-metadata.gif" width="650">
@@ -16,14 +24,5 @@ This feature enables you to specify the metadata files you wish to include in yo
 
 ## Notes 
 
-1. Buttons to save and preview the structure of your dataset with specified metadata included:
-* Save Table: save the tables from "Specify dataset files" and "Specify metadata files" in a CSV format file for continuing later.
-* Preview: get a preview of the dataset to see what it will look like once generated with your specified metadata in the high-level folder. 
-
-2. Only the following high-level metadata files are allowed:
-* Either submission.xlsx or submission.csv
-* Either dataset_description.xlsx or dataset_description.csv
-* Either subjects.xlsx or subjects.csv
-* Either samples.xlsx or samples.csv
-* README
-* CHANGES
+* Save Table button: Save the tables from "Specify dataset files" and "Specify metadata files" in a CSV format progress file for continuing later.
+* Preview button: Get a preview of the dataset to see what it will look like once generated with your specified metadata files. 
