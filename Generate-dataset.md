@@ -1,16 +1,16 @@
 ## Background
 
-With this feature, you can create the dataset based on information specified during the previous steps (Specify dataset files and Specify metadata files). 
+With this feature, you can generate your dataset based on information specified during the previous steps ([Specify dataset files](https://github.com/bvhpatel/SODA/wiki/Specify-dataset-files) and [Specify metadata files](https://github.com/bvhpatel/SODA/wiki/Specify-metadata-files)). The dataset could be generated locally on your computer or directly on Blackfynn (to avoid duplicating files locally, save local storage space, etc.)
 
 ## How to 
 
-You can generate it through one of the two options explained below.
+You can generate your dataset through one of the two options explained below.
 
 #### 1. Create new dataset on computer
-If this option is selected, the requested actions will be applied to a new folder created at the desired location. No modifications will be made to the original files/folders specified in the tables.<br><br>
-i. Click on "Select destination" to navigate to the desired location of the new dataset or enter the path directly in the textbox. Only a folder can be selected. <br>
+If this option is selected, your dataset will be generated locally at the desired location on your computer. No modifications will be made to the original files/folders specified in the tables.<br><br>
+i. Click on "Select destination" to navigate to the desired location of the new dataset. Only a folder can be selected. <br>
 ii. Enter the name of the new dataset (a folder with this name will be created at the selected destination) <br>
-iii. Click "Generate" to apply requested actions.
+iii. Click "Generate" to create your dataset.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Generate-datasets/generate-dataset-1.gif" width="650">
