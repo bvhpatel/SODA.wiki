@@ -20,7 +20,7 @@ The Curation Team reviews each SPARC dataset to ensure it adheres with the SPARC
 
 ## Notes
 
-You can save the validator report as a PDF file by clicking on "Generate report" so you can conveniently access it while working on the issues without having to keep SODA running. 
+You can save the validator report as a PDF file by clicking on "Generate report" so you can conveniently access it while working on the issues without having to keep SODA running on your computer. 
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Validate-datasets/save-validator-report.gif" width="650">
