@@ -1,8 +1,8 @@
-## Click on the image below and follow our video to organize and submit SPARC dataset with SODA easily in 8 steps
+## Checklist: prepare and submit SPARC datasets with SODA
 
-<p align="center">
-<a href="https://www.youtube.com/watch?v=9ZC9yyrJhZM" target="_blank">
-<img src="https://img.youtube.com/vi/9ZC9yyrJhZM/0.jpg" />
-</a>
-</p>
+This is the suggested process for preparing and submitting your SPARC datasets with SODA. 
 
+### A. Prepare dataset on Blackfynn
+
+- [ ] A1. [Connect your Blackfynn account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Blackfynn-account#how-to) (note: this is onl required once)
+- [ ] A2. [Create dataset on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Blackfynn-account#how-to) 
