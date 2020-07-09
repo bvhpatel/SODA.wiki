@@ -5,7 +5,7 @@
 </a>
 </p>
 
-#### Note:
+## Notes
 * The window size of the application frame can be easily adjusted to fit your screen by dragging the borders.
 * Closing the interface will stop any on-going process (dataset organization, uploading, etc).
 * Tooltips (i) are used throughout the interface to provide users with additional information.
