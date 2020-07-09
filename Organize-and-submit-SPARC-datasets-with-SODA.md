@@ -1,6 +1,6 @@
 ## Checklist: prepare and submit SPARC datasets with SODA
 
-This is the suggested workflow for preparing and submitting your SPARC datasets with SODA. All steps are mandatory unless marked otherwise.
+This is the suggested workflow for preparing and submitting your SPARC datasets with SODA (it may differ if you are completing some of the steps without SODA). All steps are mandatory (unless marked otherwise) if you wish to satisfy all SPARC requirements. 
 
 ### A. Prepare Dataset on Blackfynn
 
@@ -16,7 +16,7 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
      - [ ] [Give access to other members/teams who may need to contribute to the dataset](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#addedit-permissions-for-members-or-teams) (note: optional)
 
 ### B. Prepare Metadata Files
-- [ ] B1. [Connect your Airtable account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-Airtable#how-to)
+- [ ] B1. [Connect your Airtable account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-Airtable#how-to) (note: this is only required once)
 - [ ] B2. [Provide information about your award](https://github.com/bvhpatel/SODA/wiki/Provide-award-information#how-to) 
 - [ ] B3. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-submission-file#how-to)
 - [ ] B4. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-dataset-description-file#how-to)
@@ -24,8 +24,11 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 - [ ] B6. Prepare samples file (available in SODA soon, note: required only if your study includes samples)
 
 ### C. Prepare Dataset
-- [ ] C1. [Specify files to be included in your dataset](https://github.com/bvhpatel/SODA/wiki/Specify-dataset-files#how-to)
+- [ ] C1. [Specify files to be included in your dataset](https://github.com/bvhpatel/SODA/wiki/Specify-dataset-files#how-to) 
 - [ ] C2. [Request manifest files to be auto-generated](https://github.com/bvhpatel/SODA/wiki/Specify-metadata-files#auto-generate-manifest-files) 
 - [ ] C3. [Specify metadata files to be included](https://github.com/bvhpatel/SODA/wiki/Specify-metadata-files#specify-high-level-metadata-files-to-be-included)
 - [ ] C4. Review and validate that your dataset meets SPARC requirements (available in SODA soon)
 - [ ] C5. [Generate dataset directly on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Generate-dataset#create-new-dataset-directly-on-blackfynn)
+
+### D. Share with Curation Team
+- [ ] [Share with the Curation Team to add your dataset to their queue for review](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#share-with-curation-team) (it is highly suggested to not make any changes after this step)
