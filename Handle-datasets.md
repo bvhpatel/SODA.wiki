@@ -4,7 +4,7 @@ You can create a new dataset or rename an existing dataset on Blackfynn through 
 
 ## How to
 
-**To create a new, empty dataset on Blackfynn:**
+### To create a new, empty dataset on Blackfynn:
 
 1. Enter the desired name for the dataset.
 2. Click "Create".
@@ -14,7 +14,7 @@ You can create a new dataset or rename an existing dataset on Blackfynn through 
 </p>
 
 
-**To rename an existing dataset:**
+### To rename an existing dataset:
 
 1. Select a dataset that you wish to rename 
 2. Enter a new name and click "Rename" 
