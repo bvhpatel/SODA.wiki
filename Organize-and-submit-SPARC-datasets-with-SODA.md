@@ -30,7 +30,7 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 - [ ] C4. Review and validate that your dataset meets SPARC requirements (available in SODA soon)
 - [ ] C5. [Generate dataset directly on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Generate-dataset#create-new-dataset-directly-on-blackfynn)
 
-### D. Share with Curation Team
+### D. Submit Dataset for Review
 - [ ] [Share with the Curation Team to add your dataset to their queue for review](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#share-with-curation-team) (it is highly suggested to not make any changes after this step until you are contacted by the Curation Team)
 
 ### E. Post-curation steps (after dataset is approved by the Curation Team and the Investigators)
