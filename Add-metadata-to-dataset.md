@@ -11,7 +11,7 @@ Start by selecting a dataset from the drop-down list. Then, the following metada
 Use the text box to add a subtitle to your dataset. Add two or three sentences (limit of 256 characters) that describe the content of your dataset such that it is possible to differentiate it from other datasets. This field will become the short description visible immediately under the title of your dataset once it is published.
 
 ### Add/edit description
-Provide a detailed description of your dataset using rich text via help from the integrated text editor. This description will be highly visible on the SPARC data portal once your dataset is published.
+Provide a detailed description of your dataset using rich text via help from the integrated text editor so you don't need to use markdown syntax. This description will be highly visible on the SPARC data portal once your dataset is published.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Add-metadata/add-metadata-1.gif" width="650">
