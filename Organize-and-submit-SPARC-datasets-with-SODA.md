@@ -34,5 +34,5 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 - [ ] [Share with the Curation Team to add your dataset to their queue for review](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#share-with-curation-team) (it is highly suggested to not make any changes after this step)
 
 ### E. Post-curation steps (after dataset is approved by the Curation Team and the Investigators)
-- [ ] Share dataset with the SPARC Consortium as Embargoed dataset (available in SODA soon)
-- [ ] Send pre-publishing review (available in SODA soon)
+- [ ] E1. Share dataset with the SPARC Consortium as Embargoed dataset (available in SODA soon)
+- [ ] E2. Send pre-publishing review (available in SODA soon)
