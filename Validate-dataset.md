@@ -25,3 +25,6 @@ You can save the validator report as a PDF file by clicking on "Generate report"
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Validate-datasets/save-validator-report.gif" width="650">
 </p>
+
+## About the SODA validator
+
