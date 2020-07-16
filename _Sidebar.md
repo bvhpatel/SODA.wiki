@@ -51,7 +51,7 @@
 
  [Share with SPARC Consortium](Share-SPARC-Consortium)
 
- [Submit for pre-publishing review](Submit-publish-review)
+ [Submit for pre-publishing review](Submit-for-pre-publishing-review)
 
 ### Developer guidelines
 
