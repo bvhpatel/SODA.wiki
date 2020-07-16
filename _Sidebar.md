@@ -45,6 +45,14 @@
 
  [Generate dataset](Generate-dataset)
 
+### Disseminate Dataset
+
+ [Share with Curation Team](Share-curation-team)
+
+ [Share with SPARC Consortium](Share-SPARC-Consortium)
+
+ [Submit for pre-publishing review](Submit-publish-review)
+
 ### Developer guidelines
 
  [Using the source code](Using-the-source-code)
