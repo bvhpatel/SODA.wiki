@@ -63,8 +63,8 @@
 
 ### "How to" SPARC series
 
- [How to prepare the submission metadata file](how-to-submission-file)
+ [How to structure the submission metadata file](how-to-submission-file)
 
- [How to prepare the dataset_description metadata file](how-to-dataset-description-file)
+ [How to structure the dataset_description metadata file](how-to-dataset-description-file)
 
- [How to prepare the manifest metadata file](how-to-manifest-file)
+ [How to structure the manifest metadata file](how-to-manifest-file)
