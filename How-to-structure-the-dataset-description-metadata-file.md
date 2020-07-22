@@ -6,6 +6,8 @@ SODA helps you prepare the [dataset description metadata file](https://github.co
 
 * Format: The dataset description file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team. 
 
+* Location in the dataset: The dataset_description file must be included in the high-level dataset folder.
+
 * Content: The "Metadata element" and "Value" columns are mandatory (the "Definition" and "Example" column could be kept or removed). Some of the "Metadata element" are mandatory (highlighted in bold below) for all datasets and must be provided at least one "Value". If more that one "Value" is to be provided (for instance multiple "Contributors") for a "Metadata Item", each subsequent value column must be named "Value 2", "Value 3", "Value 4", and so forth.
 
   * **Name**: Descriptive title for the dataset. This field should match exactly with your dataset name on Blackfynn. 
