@@ -1,6 +1,6 @@
 ## Background
 
-Under this feature, SODA lets you quickly and accurately prepare the dataset_description metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Blackfynn and the SPARC Airtable sheet to help you populate some of the fields easily.
+Under this feature, SODA lets you quickly and accurately prepare the dataset_description metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Blackfynn and the SPARC Airtable sheet to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-dataset-description-metadata-file) if you would like to learn about it.
 
 ## How to
 The interface divides the dataset decription in four convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated:
