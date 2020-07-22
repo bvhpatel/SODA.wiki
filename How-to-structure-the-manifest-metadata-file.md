@@ -4,7 +4,7 @@ SODA helps you generate the [manifest metadata files](https://github.com/bvhpate
 
 ## How to
 
-* Format: the manifest file is accepted in either xlsx, csv, or json format. SODA generates it xlsx format based on the template provided by the Curation Team. Note: a manifest file is required in each of the high-level SPARC folder. 
+* Format: the manifest file is accepted in either xlsx, csv, or json format. SODA generates its xlsx format based on the template provided by the Curation Team. Note: a manifest file is required in each of the high-level SPARC folder. 
 
 * Content: The "filename", "timestamp", and "file type" fields are mandatory. 
 
