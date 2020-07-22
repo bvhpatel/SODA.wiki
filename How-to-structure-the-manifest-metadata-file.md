@@ -4,7 +4,11 @@ SODA helps you generate the [manifest metadata files](https://github.com/bvhpate
 
 ## How to
 
-* Format: the manifest file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team. 
+* Format: the manifest file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team. A screenshot of the file is provided below.
+
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/How%20to/manifest/manifest-example.PNG" width="650">
+</p>
 
 * Location in the dataset: a manifest file is required in either 1) each of the high-level SPARC folders or 2) in each of the dataset folders with at least one file. SODA follows the structure #1 when generating the manifest files automatically for you.
 
