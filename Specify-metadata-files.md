@@ -8,7 +8,7 @@ All SPARC datasets must include several metadata files as defines by the [SPARC 
 * README.txt (optional currently but discussions are on-going to make it mandatory)
 * CHANGES.txt (optional)
 
-Moreover, manifest files (mandatory, format: xlsx, csv, or json) are required either in all high-level SPARC folders or in all folders with at least one file (both formats are accepted by the Curation Team).
+Moreover, manifest files (mandatory, format: xlsx, csv, or json) are required either in all high-level SPARC folders or in all folders with at least one file (both formats are accepted by the Curation Team). The expected structure of the manifest files, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-manifest-metadata-file) if you would like to learn about it.
 
 In this feature of SODA, you can specify the high-level metadata files to be included in your dataset when generated. You can also request SODA to prepare manifest files automatically and include then when generating your dataset. Note that the submission and dataset_description files could be prepared with SODA easily from the "Prepare Metadata" section.
 
