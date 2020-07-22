@@ -4,7 +4,7 @@ SODA helps you prepare the [dataset description metadata file](https://github.co
 
 ## How to
 
-* Format: The dataset description file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team. 
+* Format: The dataset description file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team.
 
 * Location in the dataset: The dataset_description file must be included in the high-level dataset folder.
 
