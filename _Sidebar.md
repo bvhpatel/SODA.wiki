@@ -19,8 +19,6 @@
 
  [Upload local dataset](Upload-local-dataset)
 
- [Complete post-curation steps](Complete-post-curation-steps)
-
  [View and change dataset status](View-and-change-dataset-status)
 
 ### Prepare Metadata
