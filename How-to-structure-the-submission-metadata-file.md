@@ -4,7 +4,7 @@ SODA helps you prepare the [submission metadata file](https://github.com/bvhpate
 
 ## How to
 
-* Format: the submission file is accepted in either xlsx, csv, or json format. SODA generates it xlsx format based on the template provided by the Curation Team. A screenshot is provided below. 
+* Format: the submission file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team. A screenshot is provided below. 
 
 * Content: The "Submission Item" and "Value" columns are mandatory (the "Definition" column could be kept or removed). Each of the three "Submission Item" element must be provided a "Value".
 
