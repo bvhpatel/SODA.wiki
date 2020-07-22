@@ -1,5 +1,3 @@
-# Manage Datasets
-
 ## About
 This section provides a convenient way to accomplish all required curation steps on your Blackfynn datasets.
 
