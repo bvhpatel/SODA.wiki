@@ -1,6 +1,6 @@
 ## Background
 
-Under this feature, SODA lets you rapidly prepare the submission metadata file for your dataset using information provided under the "Provide award information" feature.
+Under this feature, SODA lets you rapidly prepare the submission metadata file for your dataset using information provided under the "Provide award information" feature. This feature is designed to avoid commonly found errors when preparing this file. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-submission-metadata-file) if you would like to learn about it.
 
 ## How to
 
