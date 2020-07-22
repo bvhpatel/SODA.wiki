@@ -1,5 +1,5 @@
 ## About
-This is the overview of how to utilize SODA. SODA's technical documentation is separated into 4 sections:
+This is the overview of how to utilize SODA. SODA's technical documentation is separated into 5 sections:
 
 ## Table of contents
 ### Manage Datasets
