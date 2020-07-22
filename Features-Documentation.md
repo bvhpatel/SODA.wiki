@@ -1,5 +1,5 @@
 ## About
-This is the overview of how to utilize SODA. SODA's technical documentation is separated into 5 sections:
+Each of the features of SODA are meticulously documented to assist you during the curation process.
 
 ## Table of contents
 ### Manage Datasets
@@ -30,8 +30,3 @@ This is the overview of how to utilize SODA. SODA's technical documentation is s
 * [Share curation team](https://github.com/bvhpatel/SODA/wiki/Share-curation-team)
 * [Share with SPARC Consortium](https://github.com/bvhpatel/SODA/wiki/Share-SPARC-Consortium)
 * [Submit for pre publishing review](https://github.com/bvhpatel/SODA/wiki/Submit-for-pre-publishing-review)
-
-### "How to" SPARC series
-* [How to structure the submission metadata file](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-submission-metadata-file)
-* [How to structure the dataset_description metadata file](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-dataset-description-metadata-file)
-* [How to structure the manifest metadata file](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-manifest-metadata-file)
