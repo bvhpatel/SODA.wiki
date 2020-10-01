@@ -7,6 +7,9 @@
 
  [Organize and submit SPARC datasets with SODA](Organize-and-submit-SPARC-datasets-with-SODA)
 
+ [Beta testing](beta-testing)
+
+
 ### Manage Datasets
 
  [Connect to your Blackfynn account](Connect-to-your-Blackfynn-account)
