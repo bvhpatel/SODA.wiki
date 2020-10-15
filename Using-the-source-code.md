@@ -24,7 +24,7 @@ git clone https://github.com/bvhpatel/SODA.git
 *   [Install GCC](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/) on Ubuntu
 
 ### Setting up the development environment
-*   Create conda environment from YAML file – [Managing conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)<br>
+*   Create conda environment from YML file – [Managing conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)<br>
 (If “pip returned an error”, then activate the half-completed conda environment and manually install libraries using --user argument in pip (eg.- “pip install zerorpc –user”)
 *   Activate the conda environment (If you're on Windows, use 'Anaconda Prompt') and navigate to the 'src' folder
 *   Delete 'node_modules' folder and package-lock.json (if present)
