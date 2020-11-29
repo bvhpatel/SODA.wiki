@@ -38,11 +38,7 @@
 
 ### Prepare Dataset
 
- [Specify dataset files](Specify-dataset-files)
-
- [Specify metadata files](Specify-metadata-files)
-
- [Validate dataset before generating](Validate-dataset)
+ [Organize dataset](Organize-dataset)
 
  [Generate dataset](Generate-dataset)
 
