@@ -12,12 +12,12 @@ _In Short:  Some information — User interactions within the app, errors and/or
 
 We automatically collect certain information when you launch, use, or navigate the App. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, operating system, language preferences, information about how you use our App, and other technical information. This information is primarily needed to maintain the operation of our App, and for our internal analytics and reporting purposes.
 
-We employ the use of Google Analytics to track and log user events within the app. To learn more, please visit their [Terms of service](https://marketingplatform.google.com/about/analytics/terms/us/)
+We employ the use of Google Analytics to track and log user events within the app. To learn more, please visit their [Terms of service](https://marketingplatform.google.com/about/analytics/terms/us/).
 
 The information we collect includes:
 * _Log and Usage Data_. Log and usage data, service-related, diagnostic, usage, and performance information are automatically collected when you access or use our App and which we record in log files. Depending on how you interact with us, this log data may include operating system version and settings and information about your activity in the App (such as actions you take such as which features you use), device event information (such as system activity, and error reports (sometimes called 'crash dumps')).
 
-For detailed information regarding what information is tracked within SODA please refer to [What do we track?](what-do-we-track?)
+For detailed information regarding what information is tracked within SODA please refer to [What do we track?](https://github.com/bvhpatel/SODA/wiki/Privacy-Policy#what-do-we-track).
 
 ## 2. How do we use your information?
 
