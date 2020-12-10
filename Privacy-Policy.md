@@ -72,3 +72,6 @@ We may update this privacy notice from time to time. The updated version will be
 Based on the applicable laws of your country, you may have the right to request access to the information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please submit a request to [bPatel@calmi2.org](mailto:bPatel@calmi2.org). Alternatively, you can also use [our feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfyUw2_NI1-2tlAr8oB5_JcJ_yjTB-zUDt9skfGjNU9qjITwg/viewform?ts=5e433bea). We will respond to your request within 30 days.
 
 ## What do we track?
+
+* When the app is launched
+* 
