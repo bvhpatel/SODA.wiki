@@ -73,5 +73,12 @@ Based on the applicable laws of your country, you may have the right to request 
 
 ## What do we track?
 
+All the information that is tracked within SODA is anonymized with privacy in mind. We do not track any passwords, personal details or other identifying information. We use Google Analytics to better understand the usage of our program and to allow us to make your experience with SODA better. The list below details all the items tracked within SODA. 
+
 * The following items are tracked when SODA is opened:
   * Operating System and App version
+  * Success/Errors when connecting to back-end system
+* The following items are tracked when you connect to your Blackfynn account:
+  * Success/Errors with the connection
+* The following items are tracked when you create an empty dataset:
+  * Success/Errors with the creation and the name of the dataset
