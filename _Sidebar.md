@@ -9,7 +9,7 @@
 
  [Beta testing](beta-testing)
 
- [Privacy Policy](Privacy-Notice)
+ [Privacy Policy](Privacy-Policy)
 
 
 ### Manage Datasets
