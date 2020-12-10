@@ -76,7 +76,7 @@ Based on the applicable laws of your country, you may have the right to request 
 All the information that is tracked within SODA is anonymized with privacy in mind. We do not track any passwords, personal details or other identifying information. We use Google Analytics to better understand the usage of our program and to allow us to make your experience with SODA better. The following items are tracked within SODA. 
 
 * When SODA is opened:
-  * Operating System
+  * Operating system version
   * App version
   * Success/Errors when connecting to the back-end system
 * When you connect to your Blackfynn account:
