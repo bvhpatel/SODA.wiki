@@ -8,8 +8,6 @@ Please read this privacy notice carefully as it will help you understand what we
 
 ## 1. What information do we collect?
 
-### Information automatically collected
-
 _In Short:  Some information — User interactions within the app, errors and/or system information — is collected automatically when you use our App._
 
 We automatically collect certain information when you launch, use, or navigate the App. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, operating system, language preferences, information about how you use our App, and other technical information. This information is primarily needed to maintain the operation of our App, and for our internal analytics and reporting purposes.
@@ -33,9 +31,40 @@ We do not share user information with anyone and only used it within our interna
 
 ## 4. Do we use cookies and other tracking technologies?
 
-Within SODA, we use Google's Universal Analytics program to track anonymized user interactions within the app. To learn more about the technologies used within this application please refer to [Security and privacy in Universal Analytics](https://support.google.com/analytics/answer/2838718?hl=en)
+Within SODA, we use Google's Universal Analytics program to track anonymized user interactions within the app. To learn more about the technologies used within this application please refer to [Security and privacy in Universal Analytics](https://support.google.com/analytics/answer/2838718?hl=en).
 
-## 5. Is your information transferred internationally?
+## 5. How long do we keep your information?
 
+We will only keep your user interaction for as long as it is necessary for the purposes set out in this privacy notice unless a longer retention period is required or permitted by law.
 
+When we have no ongoing legitimate business need to process your information, we will either delete or anonymize such information or, if this is not possible, then we will securely store your information and isolate it from any further processing until deletion is possible.
 
+## 6. How do we keep your information safe?
+
+We have implemented appropriate technical and organizational security measures designed to protect the security of any information we process. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security, and improperly collect, access, steal, or modify your information. Although we will do our best to protect your information, the transmission of personal information to and from our App is always a possible risk. You should only access the App within a secure environment.
+
+## 7. What are your privacy rights?
+
+If you are a resident in the European Economic Area and you believe we are unlawfully processing your personal information, you also have the right to complain to your local data protection supervisory authority. You can find their contact details here: http://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm.
+
+If you are a resident in Switzerland, the contact details for the data protection authorities are available here: https://www.edoeb.admin.ch/edoeb/en/home.html.
+
+## 8. Controls for do-not-track features
+
+Most operating systems include a Do-Not-Track ("DNT") feature or setting you can activate to signal your privacy preference not to have data about your activities monitored and collected. At this stage, no uniform technology standard for recognizing and implementing DNT signals has been finalized. As such, we do not currently respond to DNT signals or any other mechanism that automatically communicates your choice not to be tracked online. If a standard for online tracking is adopted that we must follow in the future, we will inform you about that practice in a revised version of this privacy notice.
+
+## 9. Do California residents have specific privacy rights?
+
+_In Short:  Yes, if you are a resident of California, you are granted specific rights regarding access to your personal information._
+
+California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us using the contact information provided below.
+
+If you are under 18 years of age, reside in California, and have a registered account with the App, you have the right to request the removal of unwanted data. To request removal of such data, please contact us using the contact information provided below, and include a statement that you reside in California. We will make sure the data is not tracked on the App, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
+
+## 10. Do we make updates to this notice?     
+
+We may update this privacy notice from time to time. The updated version will be indicated by an updated "Revised" date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.
+
+## 11. How can you review, update, or delete the data we collect from you?     
+
+Based on the applicable laws of your country, you may have the right to request access to the information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please submit a request to email@server.com. Alternatively, you can also use [our feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfyUw2_NI1-2tlAr8oB5_JcJ_yjTB-zUDt9skfGjNU9qjITwg/viewform?ts=5e433bea). We will respond to your request within 30 days.
