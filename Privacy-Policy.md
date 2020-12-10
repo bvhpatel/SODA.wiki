@@ -17,6 +17,8 @@ We employ the use of Google Analytics to track and log user events within the ap
 The information we collect includes:
 * _Log and Usage Data_. Log and usage data, service-related, diagnostic, usage, and performance information are automatically collected when you access or use our App and which we record in log files. Depending on how you interact with us, this log data may include operating system version and settings and information about your activity in the App (such as actions you take such as which features you use), device event information (such as system activity, and error reports (sometimes called 'crash dumps')).
 
+For detailed information regarding what information is tracked within SODA please refer to [What is tracked?](what-is-tracked)
+
 ## 2. How do we use your information?
 
 We use information collected via our App for a variety of business purposes described below. We process this information for these purposes in reliance on our legitimate business interests, in order to enter into or perform a contract with you, with your consent, and/or for compliance with our legal obligations. We indicate the specific processing grounds we rely on next to each purpose listed below.
