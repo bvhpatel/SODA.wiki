@@ -73,12 +73,36 @@ Based on the applicable laws of your country, you may have the right to request 
 
 ## What do we track?
 
-All the information that is tracked within SODA is anonymized with privacy in mind. We do not track any passwords, personal details or other identifying information. We use Google Analytics to better understand the usage of our program and to allow us to make your experience with SODA better. The list below details all the items tracked within SODA. 
+All the information that is tracked within SODA is anonymized with privacy in mind. We do not track any passwords, personal details or other identifying information. We use Google Analytics to better understand the usage of our program and to allow us to make your experience with SODA better. The following items are tracked within SODA. 
 
-* The following items are tracked when SODA is opened:
-  * Operating System and App version
-  * Success/Errors when connecting to back-end system
-* The following items are tracked when you connect to your Blackfynn account:
+* When SODA is opened:
+  * Operating System
+  * App version
+  * Success/Errors when connecting to the back-end system
+* When you connect to your Blackfynn account:
   * Success/Errors with the connection
-* The following items are tracked when you create an empty dataset:
-  * Success/Errors with the creation and the name of the dataset
+* When you create an empty dataset:
+  * Success/Errors with the creation
+  * The name of the dataset
+* When you rename an existing dataset:
+  * Success/Errors with the renaming
+  * The old and new names of the dataset
+* When you upload a local dataset:
+  * Success/Errors with the upload
+  * The name of the dataset
+  * The size of the dataset
+* When you add/edit a dataset's subtitle:
+  * Success/Errors with the change in the subtitle
+  * The name of the dataset
+* When you add/edit a dataset's description:
+  * Success/Errors with the change in the description
+  * The name of the dataset
+* When you upload a banner image for the dataset:
+  * Success/Errors with the upload
+  * The name of the dataset
+* When you assign a license to the dataset:
+  * Success/Errors with the assignment
+  * The name of the dataset
+* When you share a dataset with the Curation Team:
+  * Success/Errors with the submission
+  * The name of the dataset
