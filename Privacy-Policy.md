@@ -73,5 +73,5 @@ Based on the applicable laws of your country, you may have the right to request 
 
 ## What do we track?
 
-* When the app is launched
-* 
+* The following items are tracked when SODA is opened:
+  * Operating System and App version
