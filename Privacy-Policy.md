@@ -17,7 +17,7 @@ We employ the use of Google Analytics to track and log user events within the ap
 The information we collect includes:
 * _Log and Usage Data_. Log and usage data, service-related, diagnostic, usage, and performance information are automatically collected when you access or use our App and which we record in log files. Depending on how you interact with us, this log data may include operating system version and settings and information about your activity in the App (such as actions you take such as which features you use), device event information (such as system activity, and error reports (sometimes called 'crash dumps')).
 
-For detailed information regarding what information is tracked within SODA please refer to [What is tracked?](what-is-tracked)
+For detailed information regarding what information is tracked within SODA please refer to [What do we track?](what-do-we-track?)
 
 ## 2. How do we use your information?
 
@@ -70,3 +70,5 @@ We may update this privacy notice from time to time. The updated version will be
 ## 11. How can you review, update, or delete the data we collect from you?     
 
 Based on the applicable laws of your country, you may have the right to request access to the information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please submit a request to [bPatel@calmi2.org](mailto:bPatel@calmi2.org). Alternatively, you can also use [our feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfyUw2_NI1-2tlAr8oB5_JcJ_yjTB-zUDt9skfGjNU9qjITwg/viewform?ts=5e433bea). We will respond to your request within 30 days.
+
+## What do we track?
