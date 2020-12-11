@@ -14,23 +14,23 @@ For a detailed list regarding what information is tracked within the App please 
 
 We employ the use of Google Analytics to track and log user events within the App. To learn more, please visit their [Terms of service](https://marketingplatform.google.com/about/analytics/terms/us/).
 
-## 3. How do we use collected information?
+## 3. How do we use the collected information?
 
 This information is to generate usage analytics (number of users, features being used, etc.) for our reporting purposes.
 
-## 4. Will your information be shared with anyone?
+## 4. Will the collected information be shared with anyone?
 
-This information will be shared with the SPARC management team. It may also be shared with other SPARC funded grouped as well as displayed on our publicly accessible GitHub page.
+Collected information will be shared with the SPARC management team. It may also be shared with other SPARC funded groups as well as displayed on our publicly accessible GitHub page.
 
 ## 5. Do we use cookies and other tracking technologies?
 
 We use Google's Universal Analytics program to track anonymized user interactions within the App. To learn more about the technologies used please refer to [Security and privacy in Universal Analytics](https://support.google.com/analytics/answer/2838718?hl=en).
 
-## 6. How long do we keep collected information?
+## 6. How long do we keep the collected information?
 
 We will only keep collected usage data for as long as it is necessary for the purposes set out in this privacy notice unless a longer retention period is required or permitted by law.
 
-## 7. How do we keep collected data safe?
+## 7. How do we keep the collected data safe?
 
 Collected information is completely anonymized. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security, and improperly collect, access, steal, or modify your information. Although we will do our best to protect your information, the transmission of personal information to and from our App is always a possible risk. You should only access the App within a secure environment.
 
@@ -62,7 +62,7 @@ Based on the applicable laws of your country, you may have the right to request 
 
 ## What do we track?
 
-All the information that is tracked within SODA is anonymized with privacy in mind. We do not track any passwords, personal details or other identifying information. The following items are tracked within SODA: 
+All the information that is tracked within SODA is anonymized with privacy in mind. We do not track any passwords, personal details, or other identifying information. The following items are tracked within SODA: 
 
 * When SODA is opened:
   * Operating system version
