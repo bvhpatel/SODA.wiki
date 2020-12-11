@@ -1,5 +1,7 @@
 In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it, and what rights you have in relation to it. If you have any questions or concerns about this privacy notice or our practices with regards to your personal information, please contact us at [bPatel@calmi2.org](mailto:bPatel@calmi2.org).
 
+Last revised date: 12/11/2020
+
 ## 1. Why do we collect information?
 
 Tracking is implemented as part of our agreement with the SPARC program to report usage statistics for SODA. Tracking is also used to spot errors and subsequently improve user experience
