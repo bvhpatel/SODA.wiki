@@ -42,8 +42,6 @@
 
  [Organize dataset](Organize-dataset)
 
- [Generate dataset](Generate-dataset)
-
 ### Disseminate Dataset
 
  [Share with Curation Team](Share-curation-team)
