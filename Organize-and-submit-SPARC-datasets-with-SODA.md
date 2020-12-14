@@ -2,26 +2,28 @@
 
 This is the suggested workflow for preparing and submitting your SPARC datasets with SODA. It may differ if you are completing some of the steps without SODA for any reasons (SODA has required flexibility to accommodate that). All steps are mandatory (unless marked otherwise) if you wish to satisfy all SPARC requirements. 
 
-### A. Prepare Dataset on Blackfynn
+### Preliminary steps (only required once)
+- [ ] 1. Download and install the [Blackfynn agent](https://developer.blackfynn.io/agent/index.html) required to upload files through SODA
+- [ ] 2. [Connect your Blackfynn account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Blackfynn-account#how-to)
+- [ ] 3. [Connect your Airtable account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-Airtable#how-to). 
+- [ ] 4. [Provide information about your award](https://github.com/bvhpatel/SODA/wiki/Provide-award-information#how-to) 
 
-- [ ] A1. [Connect your Blackfynn account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Blackfynn-account#how-to) (note: this is only required once)
-- [ ] A2. [Create dataset on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Handle-datasets#to-create-a-new-empty-dataset-on-blackfynn) 
-- [ ] A3. Add metadata to dataset
+### A. Prepare Dataset on Blackfynn
+- [ ] A1. [Create dataset on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Handle-datasets#to-create-a-new-empty-dataset-on-blackfynn) 
+- [ ] A2. Add metadata to dataset
      - [ ] [Add a subtitle](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset#addedit-subtitle)
      - [ ] [Add a description](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset#addedit-description)
      - [ ] [Upload a banner image](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset#upload-a-banner-image)
      - [ ] [Assign a license](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset#assign-a-license)
-- [ ] A4. Manage dataset permissions:
+- [ ] A3. Manage dataset permissions:
      - [ ] [Make PI of the SPARC award the owner of the dataset](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#make-pi-owner-of-dataset)
      - [ ] [Give access to other members/teams who may need to contribute to the dataset](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#addedit-permissions-for-members-or-teams) (note: optional)
 
 ### B. Prepare Metadata Files
-- [ ] B1. [Connect your Airtable account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-Airtable#how-to) (note: this is only required once)
-- [ ] B2. [Provide information about your award](https://github.com/bvhpatel/SODA/wiki/Provide-award-information#how-to) 
-- [ ] B3. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-submission-file#how-to)
-- [ ] B4. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-dataset-description-file#how-to)
-- [ ] B5. Prepare subjects file (available in SODA soon)
-- [ ] B6. Prepare samples file (available in SODA soon, note: required only if your study includes samples)
+- [ ] B1. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-submission-file#how-to)
+- [ ] B2. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-dataset-description-file#how-to)
+- [ ] B3. Prepare subjects file (available in SODA soon)
+- [ ] B4. Prepare samples file (available in SODA soon, note: required only if your study includes samples)
 
 ### C. Prepare Dataset
 - [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
