@@ -23,8 +23,8 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 - [ ] B1. Prepare protocol on protocols.io following the [instructions provided here](https://github.com/bvhpatel/SODA/releases/tag/untagged-af6be0a1922057801e9f)
 - [ ] B2. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-submission-file#how-to)
 - [ ] B3. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-dataset-description-file#how-to)
-- [ ] B4. Prepare subjects file (available in SODA soon)
-- [ ] B5. Prepare samples file (available in SODA soon, note: required only if your study includes samples)
+- [ ] B4. Prepare subjects file (download template in SODA, more support available in SODA soon)
+- [ ] B5. Prepare samples file (download template in SODA, more support available in SODA soon - note: required only if your study includes samples)
 
 ### C. Prepare Dataset
 - [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
