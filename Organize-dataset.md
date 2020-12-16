@@ -44,6 +44,10 @@ Virtually structure your dataset using this interface as if your were organizing
 
 Click on the applicable panel to include the high-level metadata files of your choice. Note that submission, dataset_description, and subjects files are mandatory for all datasets while the others are optional. 
 
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/high-level-metadata.gif" width="650">
+</p>
+
 ### Step 5: Request manifest files
 
 To generate and include manifest files automatically, simply toggle the option to "Yes". Then, when you generate the dataset (Step 6), a "manifest.xlsx" file will be added to each high-level SPARC folder with the "filename", "timestamp", and "file type" fields automatically populated in the correct format while the "description" and "Additional Metadata" fields will be filled when specified during Step 3. Note that any existing manifest files at the target location for generating the dataset will be replaced.
@@ -56,12 +60,25 @@ If you select to generate your dataset locally, it will be generated at the desi
 1. Select desired destination to generate the dataset on your computer. <br>
 2. Enter the name of the new dataset (a folder with this name will be created at the selected destination). <br>
 3. Click "Generate" to create your dataset.
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-locally.gif" width="650">
+</p>
 
 If you select to generate your dataset directly on Blackfynn, it will be generated on Blackfynn dataset with the specified structure. No modifications will be made to the original files/folders specified during the previous step.<br>
 1. Select desired Blackfynn account from the drop-down list. <br>
 2. Select to generate on a new Blackfynn dataset or to use an existing one. <br>
-3. If you select to generate on a new Blackfynn dataset, specify a name for it. It you select to generate on an existing Blackfynn dataset, select one from the drop-down list, and tell SODA how to handle any existing files/folders specified in your dataset that may already existing on the selected Blackfynn dataset. <br>
+3.
+a. If you select to generate on a new Blackfynn dataset, specify a name for it. 
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-new-ds.gif" width="650">
+</p>
+b. If you select to generate on an existing Blackfynn dataset, select one from the drop-down list, and tell SODA how to handle any existing files/folders specified in your dataset that may already existing on the selected Blackfynn dataset. 
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-existing.gif" width="650">
+</p>
+<br>
 4. Click "Generate" to create your dataset.
+
 
 Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
 
