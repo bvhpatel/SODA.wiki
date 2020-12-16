@@ -18,6 +18,9 @@ Select between organizing a new dataset or continuing to work on a previously st
 ### Step 2: Specify high-level folders
 
 Select the high-level folder(s) to be included in your dataset. Refer to the description provided in the figure above about the content of each folder to determine which folder you need for your dataset. Note that a primary folder is mandatory, while all other folders are optional based on your dataset content. A high-level folder can only be included from Step 2 while it can only be removed from Step 3. You can always come back to this step to include more folders. 
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/high-level-folders.gif" width="650">
+</p>
 
 ### Step 3: Structure dataset files
 
@@ -28,8 +31,14 @@ Virtually structure your dataset using this interface as if your were organizing
 * Create a new folder using the "New folder" button located in the upper right corner. Note that this is only possible inside a high-level SPARC folder. To create a new high-level SPARC folder, go back to Step 2.
 * Rename files/folders using the right-click menu option "Rename".
 * Remove files/folders using the right-click menu option "Delete".
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-folders.gif" width="650">
+</p>
 * Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
 * Use the arrow located in the upper left corner to move up a folder. The current location in the dataset is indicated right next to the arrow.
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-files.gif" width="650">
+</p>
                 
 ### Step 4: Specify high-level metadata files
 
