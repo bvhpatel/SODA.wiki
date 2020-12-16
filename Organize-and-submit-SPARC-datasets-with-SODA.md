@@ -20,7 +20,7 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
      - [ ] [Give access to other members/teams who may need to contribute to the dataset](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#addedit-permissions-for-members-or-teams) (note: optional)
 
 ### B. Prepare Metadata Files
-- [ ] B1. Prepare protocol on protocols.io following the [instructions provided here](https://github.com/bvhpatel/SODA/releases/tag/untagged-af6be0a1922057801e9f)
+- [ ] B1. Prepare protocol on protocols.io following the [instructions provided here](https://sparc.science/help/1slXZSS2XtTYQsdY6mEJi5)
 - [ ] B2. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-submission-file#how-to)
 - [ ] B3. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/Prepare-your-dataset-description-file#how-to)
 - [ ] B4. Prepare subjects file (download template in SODA, more support available in SODA soon)
