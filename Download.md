@@ -2,7 +2,7 @@
 To use SODA, **first download and install the** [**Blackfynn agent**](https://developer.blackfynn.io/agent/index.html). Then, follow the instructions below for your specific platform:
 
 ### **Windows** (developed and tested on Windows 10)
-1. Download the [Windows installer](https://github.com/bvhpatel/SODA/releases/download/v2.0.1/SODA-v2.0.1-Windows.exe).
+1. Download the [Windows installer](https://github.com/bvhpatel/SODA/releases/download/v3.0.1/SODA-Setup-3.0.1.exe).
 2. Double click on the installer (.exe file), it will start the installation process (if there is a permission issue try 
  right click and select "Run as administrator").
 3. Follow the installation instructions
@@ -11,15 +11,15 @@ To use SODA, **first download and install the** [**Blackfynn agent**](https://de
 
 The downloaded installer file could be deleted since it is not necessary to run SODA. The SODA app can be uninstalled from the Program manager (under Control Panel) as any other app on Windows.
 
-### **Mac OS** (developed and tested on Mojave 10.14)
-1. Download the [MacOS installer](https://github.com/bvhpatel/SODA/releases/download/v2.0.1/SODA-v2.0.1-MAC.dmg).
+### **macOS** (developed and tested on macOS Catalina 10.15)
+1. Download the [MacOS installer](https://github.com/bvhpatel/SODA/releases/download/v3.0.1/SODA-3.0.1.dmg).
 2. Double-click on the installer (.dmg file) and, in the installation window, drag the SODA icon into the "Applications" folder. Security preferences may need to be changed (System Preferences>Security & Privacy>General Tab>"Open anyway").
 3. To stop the application, click on the red circle/button in the top left corner.
 
 The downloaded installer could be deleted since it is not necessary to run SODA. To uninstall the SODA app, simply delete it from your computer’s "Applications" folder.
 
 ### **Ubuntu** (developed and tested on Ubuntu 18.04.2 LTS)
-1. Download [Ubuntu installer](https://github.com/bvhpatel/SODA/releases/download/v2.0.1/SODA-v2.0.1-Ubuntu.deb).
+1. Download [Ubuntu installer](https://github.com/bvhpatel/SODA/releases/download/v3.0.1/SODA-3.0.1.AppImage).
 2. Run the installer (.deb file) by double-clicking on it.
 3. Click on ’Install’ in the ’Ubuntu Software’ window.
 4. Enter your password (if prompted).
