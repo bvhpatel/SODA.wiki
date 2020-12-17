@@ -56,8 +56,6 @@
 
  [Packaging](Packaging)
 
- [Distributing](Distributing)
-
 ### "How to" SPARC series
 
  [How to structure the submission metadata file](How-to-structure-the-submission-metadata-file)
