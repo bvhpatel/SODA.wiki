@@ -4,4 +4,3 @@ If you want to contribute, modify SODA to better suit your needs, or compile it 
 ## Table of contents
 * [Using the source code](https://github.com/bvhpatel/SODA/wiki/Using-the-Source-Code)
 * [Packaging](https://github.com/bvhpatel/SODA/wiki/Packaging)
-* [Distributing](https://github.com/bvhpatel/SODA/wiki/Distributing)
