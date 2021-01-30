@@ -14,6 +14,9 @@ All SPARC datasets must follow the top level SPARC folder structure imposed by t
 ### Step 1: Getting started
 
 Select between the following 4 options to get started with your dataset curation process with SODA:
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/getting-started.PNG" width="650">
+<br/> 
 
 1. **Prepare a new dataset:** Select this option if you want to start organizing and curating a new empty dataset. SODA will take you step-by-step through the curation process to organize your dataset, adding your metadata files, and generating your dataset onto Blackfynn.
 1. **Continue with a previously initiated progress:** Select this option if you previously save your progress in SODA and would like to continue with your progress. 
