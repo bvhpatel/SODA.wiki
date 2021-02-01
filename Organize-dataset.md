@@ -85,9 +85,22 @@ b. If you select to generate on an existing Blackfynn dataset, select one from t
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-existing.gif" width="650">
 </p>
 <br>
-4. Click "Generate" to create your dataset.
+
+### Step 7: Preview dataset
+
+This step serves as a confirmation page before SODA generates your dataset. You can preview your dataset organization with specified SPARC metadata files, specified dataset generate options. This will be how your dataset looks once it is generated either on Blackfynn or locally on your computer.
+
+When you are ready to generate your dataset, click the Generate button.  
+
+_**Note: **_
+* If you need to edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the section for edits.
+* Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
+ 
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/getting-started.PNG" width="650">
+<br/> 
 
 
-Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
+
 
 
