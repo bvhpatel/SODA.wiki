@@ -46,6 +46,7 @@ Virtually structure your dataset using this interface as if your were organizing
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-folders.gif" width="650">
 </p>
+
 * Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
 * Use the arrow located in the upper left corner to move up a folder. The current location in the dataset is indicated right next to the arrow.
 
@@ -88,6 +89,7 @@ a. If you select to generate on a new Blackfynn dataset, specify a name for it.
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-new-ds.gif" width="650">
 </p>
+
 b. If you select to generate on an existing Blackfynn dataset, select one from the drop-down list, and tell SODA how to handle any existing files/folders specified in your dataset that may already existing on the selected Blackfynn dataset. 
 
 <p align="center">
