@@ -39,6 +39,9 @@ Virtually structure your dataset using this interface as if your were organizing
 * Create a new folder using the "New folder" button located in the upper right corner. Note that this is only possible inside a high-level SPARC folder. To create a new high-level SPARC folder, go back to Step 2.
 * Rename files/folders using the right-click menu option "Rename".
 * Remove files/folders using the right-click menu option "Delete".
+* Move files/folders using the right-click menu option "Move".
+* Multiple-select files/folders by either drag-selecting items or holding Ctrl and clicking items.
+
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-folders.gif" width="650">
 </p>
@@ -88,7 +91,7 @@ b. If you select to generate on an existing Blackfynn dataset, select one from t
 
 ### Step 7: Preview dataset
 
-This step serves as a confirmation page before SODA generates your dataset. You can preview your dataset organization with specified SPARC metadata files, specified dataset generate options. This will be how your dataset looks once it is generated either on Blackfynn or locally on your computer.
+This step serves as a confirmation page before SODA generates your dataset. You can preview your dataset organization with specified SPARC metadata files and specified dataset generate options. This is how your dataset will look once it is generated either on Blackfynn or locally on your computer.
 
 When you are ready to generate your dataset, click the Generate button.  
 
@@ -98,7 +101,7 @@ When you are ready to generate your dataset, click the Generate button.
 
 
 _Note:_
-* If you need to edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the section for edits.
+* To edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the section for edits.
 * Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
 
 
