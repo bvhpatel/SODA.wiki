@@ -59,7 +59,7 @@ Click on the applicable panel to include the high-level metadata files of your c
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/high-level-metadata.gif" width="650">
 </p>
 
-_**Note:** _ If you start with an existing local or Blackfynn dataset that has existing SPARC metadata files, these files will be automatically extracted and loaded here. Replace or remove these existing files by uploading a new file or simply remove it from this step.  
+_**Note:**_ If you start with an existing local or Blackfynn dataset that has existing SPARC metadata files, these files will be automatically extracted and loaded here. Replace or remove these existing files by uploading a new file or simply remove it from this step.  
 
 ### Step 5: Request manifest files
 
