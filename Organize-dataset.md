@@ -26,6 +26,7 @@ Select between the following 4 options to get started with your dataset curation
 ### Step 2: Specify high-level folders
 
 Select the high-level folder(s) to be included in your dataset. Refer to the description provided in the figure above about the content of each folder to determine which folder you need for your dataset. Note that a primary folder is mandatory, while all other folders are optional based on your dataset content. A high-level folder can only be included from Step 2 while it can only be removed from Step 3. You can always come back to this step to include more folders. 
+
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/high-level-folders.gif" width="650">
 </p>
@@ -47,6 +48,7 @@ Virtually structure your dataset using this interface as if your were organizing
 </p>
 * Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
 * Use the arrow located in the upper left corner to move up a folder. The current location in the dataset is indicated right next to the arrow.
+
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-files.gif" width="650">
 </p>
@@ -82,10 +84,12 @@ If you select to generate your dataset directly on Blackfynn, it will be generat
 2. Select to generate on a new Blackfynn dataset or to use an existing one. <br>
 3.
 a. If you select to generate on a new Blackfynn dataset, specify a name for it. 
+
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-new-ds.gif" width="650">
 </p>
 b. If you select to generate on an existing Blackfynn dataset, select one from the drop-down list, and tell SODA how to handle any existing files/folders specified in your dataset that may already existing on the selected Blackfynn dataset. 
+
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-existing.gif" width="650">
 </p>
