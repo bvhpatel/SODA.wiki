@@ -59,7 +59,7 @@ Click on the applicable panel to include the high-level metadata files of your c
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/high-level-metadata.gif" width="650">
 </p>
 
-_Note:_ If you start with an existing local or Blackfynn dataset that has existing SPARC metadata files, these files will be automatically extracted and loaded here. Replace or remove these existing files by uploading a new file or simply remove it from this step.  
+_**Note:** _ If you start with an existing local or Blackfynn dataset that has existing SPARC metadata files, these files will be automatically extracted and loaded here. Replace or remove these existing files by uploading a new file or simply remove it from this step.  
 
 ### Step 5: Request manifest files
 
@@ -102,7 +102,7 @@ When you are ready to generate your dataset, click the Generate button.
 <br/> 
 
 
-_Note:_
+_**Note:**_
 * To edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the section for edits.
 * Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
 
