@@ -92,14 +92,14 @@ This step serves as a confirmation page before SODA generates your dataset. You 
 
 When you are ready to generate your dataset, click the Generate button.  
 
-_**Note: **_
-* If you need to edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the section for edits.
-* Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
- 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/getting-started.PNG" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/preview.PNG" width="650">
 <br/> 
 
+
+_Note:_
+* If you need to edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the section for edits.
+* Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
 
 
 
