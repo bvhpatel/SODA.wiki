@@ -1,6 +1,6 @@
 ## Background
 
-The status of a dataset is used to allow easy communication between SPARC investigators and the SPARC Dataset Curation Team regarding the progress of a dataset through the curation process. There are 12 status options that each SPARC Dataset will go through one by one during the submission and curation process. Each status indicates which team is responsible for the step. The dataset status changes required from the investigators are done automatically in SODA when they execute the associate actions so investigators should not have to use this features in most cases.
+The status of a dataset is used to allow easy communication between SPARC investigators and the SPARC Dataset Curation Team regarding the progress of a dataset through the curation process. There are 12 status options that each SPARC Dataset will go through one by one during the submission and curation process. Each status indicates which team is responsible for the step. The dataset status changes required from the investigators are done automatically in SODA when they execute the associated actions so investigators should not have to use this features in most cases.
 
 ## How to
 
