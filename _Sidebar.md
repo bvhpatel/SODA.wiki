@@ -16,15 +16,23 @@
 
  [Connect to your Blackfynn account](Connect-to-your-Blackfynn-account)
 
- [Handle datasets](Handle-datasets)
+ [Rename an existing dataset](Rename an existing dataset)
 
- [Add metadata to dataset](Add-metadata-to-dataset)
+ [Make PI owner of dataset](Make PI owner of dataset)
 
- [Manage dataset permissions](Manage-dataset-permissions)
+ [Add edit permissions](Add edit permissions)
 
- [Upload local dataset](Upload-local-dataset)
+ [Add edit subtitle](Manage-dataset-permissions)
 
- [View and change dataset status](View-and-change-dataset-status)
+ [Add edit description](Add edit description)
+
+ [Upload a banner image](Manage-dataset-permissions)
+
+ [Assign a license](Assign a license)
+
+ [Upload a local dataset to Blackfynn](Upload-local-dataset)
+
+ [View and change status](View-and-change-status)
 
 ### Prepare Metadata
 
