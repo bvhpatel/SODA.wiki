@@ -3,7 +3,7 @@ The Curation Team has release templates for all the metadata files required in S
 
 ## How to
 
-Simply click on the name of the file and select the destination folder to download it to.
+Simply click on the name of the file and select the destination folder to download.
 
 <p align="center">
    <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/Prepare-metadata/Download-templates/download-templates.PNG" width="650">
