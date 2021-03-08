@@ -25,7 +25,7 @@ All SPARC datasets must follow the top level SPARC folder structure imposed by t
 
 [Step 7: Preview dataset](https://github.com/bvhpatel/SODA/wiki/Organize-dataset-Step-7:-Preview-dataset)
 
-
+Note that you can save your progress using the Save progress button available in the lower right corner starting from Step 3.
 
 
 
