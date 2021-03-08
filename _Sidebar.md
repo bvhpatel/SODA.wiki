@@ -22,11 +22,11 @@
 
  [Add edit permissions](Add edit permissions)
 
- [Add edit subtitle](Manage-dataset-permissions)
+ [Add edit subtitle](Manage-dataset-subtitle)
 
  [Add edit description](Add edit description)
 
- [Upload a banner image](Manage-dataset-permissions)
+ [Upload a banner image](Upload a banner image)
 
  [Assign a license](Assign a license)
 
