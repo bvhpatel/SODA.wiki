@@ -4,7 +4,7 @@ All SPARC datasets must have the following metadata on Blackfynn: subtitle, desc
 
 ## How to 
 
-1. Select dataset.
+1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Click on "Edit banner image" 
 3. Click on "Import image" in the new pop up window.
 4. Select the image file you want to use as banner image.
