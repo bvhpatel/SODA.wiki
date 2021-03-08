@@ -4,5 +4,5 @@ All SPARC datasets must have the following metadata: subtitle, description, bann
 
 ## How to 
 
-1. Select dataset.
+1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Click on "Assign Create Commons Attribution (CC-BY) license".
