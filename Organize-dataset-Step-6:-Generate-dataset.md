@@ -11,7 +11,7 @@ If you select to generate your dataset locally, it will be generated at the desi
 If you select to generate your dataset directly on Blackfynn, it will be generated on Blackfynn dataset with the specified structure. No modifications will be made to the original files/folders specified during the previous step.<br>
 1. Select desired Blackfynn account from the drop-down list. <br>
 2. Select to generate on a new Blackfynn dataset or to use an existing one. <br>
-3.
+
 a. If you select to generate on a new Blackfynn dataset, specify a name for it. 
 
 <p align="center">
