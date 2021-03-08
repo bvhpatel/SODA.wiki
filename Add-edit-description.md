@@ -5,4 +5,5 @@ All SPARC datasets must have the following metadata on Blackfynn: subtitle, desc
 ## How to 
 
 1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
-2. Provide a detailed description of your dataset. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
+2. In the textbox, provide a detailed description of your dataset. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
+3. Click on "Add description".
