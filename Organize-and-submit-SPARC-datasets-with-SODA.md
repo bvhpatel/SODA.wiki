@@ -26,8 +26,8 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 - [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
 
 ### D. Submit Dataset to the Curation Team for Review (under the Disseminate Datasets tab of the Free Form Mode)
-- [ ] [Share with the Curation Team to add your dataset to their queue for review](https://github.com/bvhpatel/SODA/wiki/Manage-dataset-permissions#share-with-curation-team) (it is highly suggested to not make any changes after this step until you are contacted by the Curation Team)
+- [ ] [Share with the Curation Team to add your dataset to their queue for review](https://github.com/bvhpatel/SODA/wiki/Share-with-curation-team) (it is highly suggested to not make any changes after this step until you are contacted by the Curation Team)
 
 ### E. Post-curation steps to be completed ONLY after dataset is approved by the Curation Team (under the Disseminate Datasets tab of the Free Form Mode)
-- [ ] E1. [Share dataset with the SPARC Consortium as Embargoed dataset](https://github.com/bvhpatel/SODA/wiki/Share-SPARC-Consortium)
+- [ ] E1. [Share dataset with the SPARC Consortium as Embargoed dataset](https://github.com/bvhpatel/SODA/wiki/Share-with-SPARC-Consortium)
 - [ ] E2. [Send dataset for pre-publishing review](https://github.com/bvhpatel/SODA/wiki/Submit-for-pre-publishing-review)
