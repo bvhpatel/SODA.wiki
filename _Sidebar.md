@@ -54,7 +54,7 @@
 
 ### Disseminate Dataset
 
- [Share with Curation Team](Share-curation-team)
+ [Share with Curation Team](Share-with-curation-team)
 
  [Share with SPARC Consortium](Share-SPARC-Consortium)
 
