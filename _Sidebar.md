@@ -32,7 +32,7 @@
 
  [Assign a license](Assign-a-license)
 
- [Upload a local dataset to Blackfynn](Upload-local-dataset)
+ [Upload a local dataset to Blackfynn](Upload-a-local-dataset-to-Blackfynn)
 
  [View and change status](View-and-change-status)
 
