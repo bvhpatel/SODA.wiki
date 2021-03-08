@@ -40,8 +40,6 @@
 
  [Connect your Airtable account with SODA](Connect-your-Airtable-account-with-SODA)
 
- [Import your Data Deliverable document in SODA](Import-your-Data-Deliverable-document-in-SODA)
-
  [Create submission.xlsx](Create-submission.xlsx)
 
  [Create dataset_description.xlsx](Create-dataset_description.xlsx)
