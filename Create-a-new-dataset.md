@@ -4,7 +4,7 @@ You can create a new dataset on Blackfynn through this feature of SODA. The name
 
 ## How to
 
-1. Select/confirm your Blackfynn account*.
+1. Select/confirm your Blackfynn account. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Enter the desired name for the dataset.
 3. Click "Create dataset".
 
@@ -12,4 +12,3 @@ You can create a new dataset on Blackfynn through this feature of SODA. The name
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Handle-datasets/create-new-dataset.gif" width="650">
 </p>
 
-*See [here](Connect-your-Blackfynn-account-with-SODA) how to connect your Blackfynn account with SODA.
