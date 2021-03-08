@@ -3,9 +3,9 @@
 Under this feature, SODA lets you quickly and accurately prepare the dataset_description metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Blackfynn and the SPARC Airtable sheet to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-dataset-description-metadata-file) if you would like to learn about it.
 
 ## How to
-First we suggest to add/edit your Airtable account and SPARC award(s) as instructed [here](Download) then confirm. 
+First we suggest to add/edit your Airtable account and SPARC award(s) as instructed [here](Connect-your-Airtable-account-with-SODA) then confirm. 
 
-The subsequent interface divides the dataset description file in five convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated:
+The subsequent interface divides the dataset description file in five convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated (mandatory fields are marked with a start in the interface):
 
 * Dataset Info (high-level information about your dataset):
  1. Name: Descriptive title for the dataset. Since this field should match exactly with your dataset on Blackfynn, SODA let you select it from your list of Blackfynn datasets (see ["Connect to your Blackfynn account"](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Blackfynn-account) section). 
