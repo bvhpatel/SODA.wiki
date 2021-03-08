@@ -16,6 +16,8 @@
 
  [Connect to your Blackfynn account](Connect-to-your-Blackfynn-account)
 
+ [Create a new dataset](Create-a-new-dataset)
+
  [Rename an existing dataset](Rename-an-existing-dataset)
 
  [Make PI owner of dataset](Make-PI-owner-of-dataset)
