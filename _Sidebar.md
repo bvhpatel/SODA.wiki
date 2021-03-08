@@ -14,7 +14,7 @@
 
 ### Manage Datasets
 
- [Connect your Blackfynn account](Connect-your-Blackfynn-account)
+ [Connect your Blackfynn account with SODA](Connect-your-Blackfynn-account-with-SODA)
 
  [Create a new dataset](Create-a-new-dataset)
 
