@@ -5,4 +5,5 @@ All SPARC datasets must have the following metadata on Blackfynn: subtitle, desc
 ## How to 
 
 1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
-2. Add two or three sentences (limit of 256 characters) that describe the content of your dataset such that it is possible to differentiate it from other datasets. 
+2. In the textbox, add two or three sentences (limit of 256 characters) that describe the content of your dataset such that it is possible to differentiate it from other datasets. 
+3. Click on "Add subtitle".
