@@ -2,9 +2,9 @@
 
 Under this feature, SODA lets you rapidly prepare the submission metadata file for your dataset. This feature is designed to avoid commonly found errors when preparing this file. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-submission-metadata-file) if you would like to learn about it.
 
-SODA make use of two resources to help you prepare the submission file rapidly and without errors:
+SODA makes use of two resources to help you prepare the submission file rapidly and without errors:
 1. The SPARC Airtable sheet as explained [here](Connect-your-Airtable-account-with-SODA).
-2. The Data Deliverables document associated with your award. This document list the milestones and associated datasets as agreed between awardees and SPARC. It is usually kept by the PI of the SPARC award or the award manager. In the submission metadata files, mandatory for all SPARC datasets, it is necessary to provide milestone and milestone completion date associated with your dataset exactly as specified in the Data Deliverables document. 
+2. The Data Deliverables document associated with your award. This document list the milestones and associated datasets as agreed between awardees and SPARC. In the submission metadata file, it is necessary to provide milestone and milestone completion date associated with your dataset exactly as specified in the Data Deliverables document. This document is usually kept by the PI of the SPARC award or the award manager. 
 
 ## How to
 
