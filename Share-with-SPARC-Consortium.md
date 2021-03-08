@@ -4,5 +4,5 @@ Once your dataset is approved by the Curation Team, it is ready to be shared wit
 
 ## How to 
 
-1. Select a dataset. 
+1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Click on ’Share now’ to share your dataset with the SPARC Consortium. 
