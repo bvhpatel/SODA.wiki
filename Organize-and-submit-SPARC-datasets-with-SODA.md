@@ -4,9 +4,7 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 
 ### Preliminary steps (only required once)
 - [ ] 1. Download and install the [Blackfynn agent](https://developer.blackfynn.io/agent/index.html) required to upload files through SODA
-- [ ] 2. [Connect your Blackfynn account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Blackfynn-account#how-to)
-- [ ] 3. [Connect your Airtable account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-to-Airtable#how-to). 
-- [ ] 4. [Provide information about your award](https://github.com/bvhpatel/SODA/wiki/Provide-award-information#how-to) 
+- [ ] 2. [Connect your Blackfynn account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-your-Blackfynn-account-with-SODA#how-to)
 
 ### A. Prepare Dataset on Blackfynn
 - [ ] A1. [Create dataset on Blackfynn](https://github.com/bvhpatel/SODA/wiki/Handle-datasets#to-create-a-new-empty-dataset-on-blackfynn) 
