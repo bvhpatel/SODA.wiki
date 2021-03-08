@@ -25,9 +25,6 @@ All SPARC datasets must follow the top level SPARC folder structure imposed by t
 
 [Step 7: Preview dataset](https://github.com/bvhpatel/SODA/wiki/Organize-dataset-Step-7:-Preview-dataset)
 
-_**Note:**_
-* To edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the section for edits.
-* Note that you must have "owner", "manager", or "editor" permissions on the Blackfynn dataset to generate your dataset directly there. You will automatically have "owner" permission if you decide to generate on a new dataset.
 
 
 
