@@ -16,6 +16,8 @@ We suggest to keep your group information up to date in the Airtable sheet, espe
 
 5. Click on "Connect".
 
+6. Click on the edit button next to "User award(s)" to add/edit your SPARC award(s) that will then be remembered by SODA to help you prepare your SPARC metadata files.
+
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Connect-to-Airtable/connect-to-airtable.gif" width="650">
 </p>
