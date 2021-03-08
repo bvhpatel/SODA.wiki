@@ -56,7 +56,7 @@
 
  [Share with Curation Team](Share-with-curation-team)
 
- [Share with SPARC Consortium](Share-SPARC-Consortium)
+ [Share with SPARC Consortium](Share-with-SPARC-Consortium)
 
  [Submit for pre-publishing review](Submit-for-pre-publishing-review)
 
