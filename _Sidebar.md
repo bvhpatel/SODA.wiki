@@ -46,11 +46,11 @@
 
  [Download templates](Download-templates)
 
-### Prepare Dataset
+### Prepare Datasets
 
  [Organize dataset](Organize-dataset)
 
-### Disseminate Dataset
+### Disseminate Datasets
 
  [Share with Curation Team](Share-with-curation-team)
 
