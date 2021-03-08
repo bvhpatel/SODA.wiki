@@ -4,5 +4,5 @@ Sharing your dataset with the Curation Team must be done only when your dataset 
 
 ## How to 
 
-1. Select a dataset. 
+1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Click on ’Share now’ to add your dataset to the Curation team's review queue. 
