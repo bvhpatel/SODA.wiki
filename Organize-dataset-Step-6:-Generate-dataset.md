@@ -1,6 +1,6 @@
 The dataset will be generated based on the information provided during the previous steps. It could be generated locally on your computer or directly on Blackfynn. 
 
-If you select to generate your dataset locally, it will be generated at the desired location on your computer. No modifications will be made to the original files/folders specified during the previous steps.<br>
+If you select to generate your dataset locally, it will be generated at the desired location on your computer. No modifications will be made to the original local files/folders specified during the previous steps.<br>
 1. Select desired destination to generate the dataset on your computer. <br>
 2. Enter the name of the new dataset (a folder with this name will be created at the selected destination). <br>
 3. Click "Generate" to create your dataset.
@@ -8,7 +8,7 @@ If you select to generate your dataset locally, it will be generated at the desi
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-locally.gif" width="650">
 </p>
 
-If you select to generate your dataset directly on Blackfynn, it will be generated on Blackfynn dataset with the specified structure. No modifications will be made to the original files/folders specified during the previous step.<br>
+If you select to generate your dataset directly on Blackfynn, it will be generated on Blackfynn dataset with the specified structure. No modifications will be made to the original local files/folders specified during the previous step.<br>
 1. Select desired Blackfynn account from the drop-down list. <br>
 2. Select to generate on a new Blackfynn dataset or to use an existing one. <br>
 
