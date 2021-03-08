@@ -42,9 +42,9 @@
 
  [Provide award information](Provide-award-information)
 
- [Prepare your submission file](Prepare-your-submission-file)
+ [Create submission.xlsx](Create-submission.xlsx)
 
- [Prepare dataset description file](Prepare-your-dataset-description-file)
+ [Create dataset_description.xlsx](Create-dataset_description.xlsx)
 
  [Download templates](Download-templates)
 
