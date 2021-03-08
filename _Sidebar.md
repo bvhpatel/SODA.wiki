@@ -38,9 +38,9 @@
 
 ### Prepare Metadata
 
- [Connect to Airtable](Connect-to-Airtable)
+ [Connect your Airtable account with SODA](Connect-your-Airtable-account-with-SODA)
 
- [Provide award information](Provide-award-information)
+ [Import your Data Deliverable document in SODA](Import-your-Data-Deliverable-document-in-SODA)
 
  [Create submission.xlsx](Create-submission.xlsx)
 
