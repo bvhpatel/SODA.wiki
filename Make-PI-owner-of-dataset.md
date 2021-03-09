@@ -9,7 +9,3 @@ When you create a dataset, you have 'owner' permissions on the dataset. As per S
 1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Select your SPARC award's PI's name in the drop-down list.
 3. Click on ’Make PI owner’ (you will automatically be assigned 'manager' permissions).
-
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/manage-permission-1.gif" width="650">
-</p>
