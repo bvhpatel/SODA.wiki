@@ -6,6 +6,12 @@ The status of a dataset is used to allow easy communication between SPARC invest
 
 1. Select/confirm your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Select the desired option from the list.
+<p align="center">
+  <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/Manage-datasets/View-change-status/view-change-status.PNG" width="650">
+  <br/> 
+  <i> A screenshot of our interface for viewing or changing the status of your datasets. </i>
+  </img>
+</p> 
 
 ## Notes
 
