@@ -1,6 +1,6 @@
 ## Checklist: prepare and submit SPARC datasets with SODA
 
-This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the Free Form Mode features. It may differ if you are completing some of the steps without SODA for any reasons (SODA has the flexibility to accommodate that). All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. 
+This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the Free Form Mode features. All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. 
 
 ### Preliminary steps (only required once)
 - [ ] 1. Download and install the [Blackfynn agent](https://developer.blackfynn.io/agent/index.html) required to upload files through SODA
