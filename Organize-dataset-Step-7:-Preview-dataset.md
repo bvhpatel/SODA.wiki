@@ -3,6 +3,7 @@ This step serves as a confirmation page before SODA generates your dataset. You 
 When you are ready to generate your dataset, click the Generate button.  
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/preview.PNG" width="650">
-<br/> 
+  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/preview-dataset.PNG" width="650">
+  </img>
+</p>
 
