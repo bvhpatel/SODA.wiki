@@ -3,9 +3,10 @@
 This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the Free Form Mode features. All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. 
 
 ### Preliminary steps (only required once)
-- [ ] 1. Download and install the [Blackfynn agent](https://developer.blackfynn.io/agent/index.html) required to upload files through SODA
-- [ ] 2. Create an account on [Blackfynn](https://app.blackfynn.io/).
-- [ ] 3. Request access to the SPARC Consortium organization on Blackfynn.
+- [ ] 1. Read about the [SPARC requirements for organizing and sharing all SPARC datasets](https://sparc.science/help/7k8nEPuw3FjOq2HuS8OVsd).
+- [ ] 2. Sign up to [Blackfynn](https://app.blackfynn.io/) and get access to the SPARC Consortium organization (contact [joost@blackfynn.com](joost@blackfynn.com) for help)
+- [ ] 3. Download and install the [Blackfynn agent](https://developer.blackfynn.io/agent/index.html) required to upload files through SODA
+
 
 ### A. Prepare Dataset on Blackfynn (under the Manage Datasets tab of the Free Form Mode)
 - [ ] A1. [Connect your Blackfynn account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-your-Blackfynn-account-with-SODA). This is only required the first time you use SODA.
