@@ -6,7 +6,3 @@ You can rename an existing dataset on Blackfynn through this feature of SODA. Th
 
 1. Select/confirm your Blackfynn account and the dataset that you wish to rename. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA).
 2. Enter a new name and click "Rename" 
-
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Handle-datasets/rename-datasets.gif" width="650">
-</p>
