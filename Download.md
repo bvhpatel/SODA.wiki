@@ -5,7 +5,7 @@ To use SODA, **first download and install the** [**Blackfynn agent**](https://de
 1. Download the [Windows installer](https://github.com/bvhpatel/SODA/releases/download/v3.0.1/SODA-Setup-3.0.1.exe).
 2. Double click on the installer (.exe file), it will start the installation process (if there is a permission issue try 
  right click and select "Run as administrator").
-3. Follow the installation instructions
+3. Follow the installation instructions.
 4. Once the application is installed, you can run the application by either running the desktop shortcut, searching for "SODA" on the start menu, or from the installation folder.
 5. To stop the application, simply click on the cross in the top right corner.
 
