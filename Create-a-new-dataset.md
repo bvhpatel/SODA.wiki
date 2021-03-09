@@ -8,7 +8,3 @@ You can create a new dataset on Blackfynn through this feature of SODA. The name
 2. Enter the desired name for the dataset.
 3. Click "Create dataset".
 
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Handle-datasets/create-new-dataset.gif" width="650">
-</p>
-
