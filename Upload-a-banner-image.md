@@ -10,3 +10,8 @@ All SPARC datasets must have the following metadata on Blackfynn: subtitle, desc
 4. Select the image file you want to use as banner image.
 5. Crop the file as desired. Note that all banner image must be square, have a minimum display size of 512x512 px (1024x1024 px preferred), and have a maximum file size of 5 MB.
 6. Click on "Save changes".
+
+<p align="center">
+  <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/Manage-datasets/View-change-status/view-change-status.PNG" width="650">
+  </img>
+</p> 
