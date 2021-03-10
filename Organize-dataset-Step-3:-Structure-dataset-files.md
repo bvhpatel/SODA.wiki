@@ -9,12 +9,12 @@ Virtually structure your dataset using this interface as if your were organizing
 * Multiple-select files/folders by either drag-selecting items or holding Ctrl and clicking items.
 
 <p align="center">
- <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-folders.gif" width="650">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part1.gif" width="650">
 </p>
 
 * Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
 * Use the arrow located in the upper left corner to move up a folder. The current location in the dataset is indicated right next to the arrow.
 
 <p align="center">
- <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-files.gif" width="650">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part2-files.gif" width="650">
 </p>
