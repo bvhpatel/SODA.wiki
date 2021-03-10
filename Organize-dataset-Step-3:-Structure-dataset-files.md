@@ -1,4 +1,4 @@
-Virtually structure your dataset using this interface as if your were organizing it on your computer but without actually modifying any local files. All your requested actions (files to be included, folders to be created, metadata information to be added, etc.) will be registered by SODA and only implemented when the dataset is generated during Step 6. 
+Virtually structure your dataset using this interface as if you were organizing it on your computer but without actually modifying any local files. All your requested actions (files to be included, folders to be created, metadata information to be added, etc.) will be registered by SODA and only implemented when the dataset is generated during Step 6. 
 
 * Go inside a folder by double-clicking on it.
 * Import files/folders inside a folder using drag-and-drop or the "Import" menu located in the upper right corner.
