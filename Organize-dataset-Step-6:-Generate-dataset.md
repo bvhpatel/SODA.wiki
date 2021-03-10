@@ -15,12 +15,12 @@ If you select to generate your dataset directly on Blackfynn, it will be generat
 a. If you select to generate on a new Blackfynn dataset, specify a name for it. 
 
 <p align="center">
- <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-new-ds.gif" width="650">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-21.gif" width="650">
 </p>
 
 b. If you select to generate on an existing Blackfynn dataset, select one from the drop-down list, and tell SODA how to handle any existing files/folders specified in your dataset that may already existing on the selected Blackfynn dataset. 
 
 <p align="center">
- <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-existing.gif" width="650">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-3.gif" width="650">
 </p>
 <br>
