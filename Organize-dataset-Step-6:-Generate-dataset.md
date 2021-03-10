@@ -5,7 +5,7 @@ If you select to generate your dataset locally, it will be generated at the desi
 2. Enter the name of the new dataset (a folder with this name will be created at the selected destination). <br>
 3. Click "Generate" to create your dataset.
 <p align="center">
- <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-locally.gif" width="650">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-1.gif" width="650">
 </p>
 
 If you select to generate your dataset directly on Blackfynn, it will be generated on Blackfynn dataset with the specified structure. No modifications will be made to the original local files/folders specified during the previous step.<br>
