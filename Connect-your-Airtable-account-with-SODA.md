@@ -2,7 +2,7 @@
 
 SODA make use of the <a href="https://airtable.com/tblFGEvUoTbbG6tJy/viwWBpydzfYQsvNFz?blocks=hide"> SPARC Airtable sheet</a> to automatically get award numbers and contributors information such that you don't have to enter them manually in your metadata file. To enable this, you have to connect your Airtable account with SODA. You will only have to do that one time, SODA will then automatically connect to your Airtable account during subsequent uses.
 
-We suggest to keep your group information up to date in the Airtable sheet, especially contributors' name, email, affiliation, and ORCID to help SODA help you!
+We suggest keeping your group information up to date in the Airtable sheet, especially contributors' names, email, affiliations, and ORCID to help SODA help you!
 
 ## How to
 
