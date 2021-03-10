@@ -7,7 +7,7 @@ SPARC uses the [Blackfynn](https://www.blackfynn.com/) platform to store data an
 1. Click on any features (e.g. Create a new dataset) under Manage Datasets.
 2. Click on the edit symbol next to "Current account".
 3. In the new pop up window click on "Add new account".
-4. Enter your key name, API key, and API secret in the corresponding fields then click on "Add". Follow the instructions on the [Blackfynn help page](https://help.blackfynn.com/en/articles/1488536-creating-an-api-key-for-the-blackfynn-clients) to get a key name, API key, and API secret. Make sure your are under the "SPARC Consortium" organization on Blackfynn when you generate the API key and secret. If added successfully, the account key name will appear in the account drop down list.
+4. Enter your key name, API key, and API secret in the corresponding fields then click on "Add". Follow the instructions on the [Blackfynn help page](https://help.blackfynn.com/en/articles/1488536-creating-an-api-key-for-the-blackfynn-clients) to get a key name, API key and API secret. Make sure you are under the "SPARC Consortium" organization on Blackfynn when you generate the API key and secret. If added successfully, the account key name will appear in the account drop-down list.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Connect-to-BF/connect-to-blackfynn.gif" width="650">
