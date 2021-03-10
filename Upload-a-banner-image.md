@@ -12,6 +12,6 @@ All SPARC datasets must have the following metadata on Blackfynn: subtitle, desc
 6. Click on "Save changes".
 
 <p align="center">
-  <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/Manage-datasets/View-change-status/view-change-status.PNG" width="650">
+  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Add-metadata/banner-image.gif" width="650">
   </img>
 </p> 
