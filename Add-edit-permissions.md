@@ -31,7 +31,7 @@ Start by selecting/confirming your Blackfynn account and dataset. If you have no
 ### Add/edit permissions for team members or teams
 
 1. Click on "Add/edit user permissions".
-2. Select user from dropdown list.
+2. Select the user from the dropdown list.
 3. Select a role from the dropdown list.
 4. Click on "Add permission for user".
 
@@ -42,6 +42,6 @@ Start by selecting/confirming your Blackfynn account and dataset. If you have no
 ### Add/edit permissions for teams
 
 1. Click on "Add/edit team permissions".
-2. Select team from dropdown list.
+2. Select the team from the dropdown list.
 3. Select a role from the dropdown list.
 4. Click on "Add permission for team".
