@@ -36,7 +36,7 @@ Start by selecting/confirming your Blackfynn account and dataset. If you have no
 4. Click on "Add permission for user".
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/manage-permission-2.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/add-permissions.gif" width="650">
 </p>
 
 ### Add/edit permissions for teams
