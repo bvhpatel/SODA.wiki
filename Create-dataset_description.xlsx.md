@@ -24,6 +24,10 @@ The subsequent interface divides the dataset description file in five convenient
 2. Other funding sources: Specify other funding sources, if any. Hit 'Enter' on your keyboard after typing each. Leave empty if none.
 3. Acknowledgments: Specify any acknowledgments beyond funding and contributors. Leave empty if none.
 
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/award-info.gif" width="650">
+</p>
+
 * Contributor Info (information about the contributors to your dataset):
 
    * Provide information about any contributor to the dataset. Note that the "Contributor" list is compiled from the SPARC Airtable sheet based on the SPARC award selected. Select one Contributor to get the ORCID ID, Contributor Affiliation, and Contributor Role populated automatically (if specified in the SPARC Airtable Sheet). Select "Other contributors" in the "Contributors" dropdown list if you'd like to enter a Contributor name manually (although we suggest to enter them directly in the SPARC Airtable - restart SODA to see them in the list). 
@@ -31,7 +35,7 @@ The subsequent interface divides the dataset description file in five convenient
    * Click "Add" to add the contributor to SODA's contributor table. Each contributor added to the table will be added to the dataset description file when it is generated.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/contributor-info-1.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/contributor-info-1-1.gif" width="650">
 </p>
 
 * Article(s) and protocol(s) (information about article(s) and protocol(s) related to this dataset):
@@ -45,7 +49,7 @@ The subsequent interface divides the dataset description file in five convenient
  4. Click on "Add" to register specified link to SODA's link table. All links and descriptions added to the table will be included in your dataset description file when it is generated.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/link-info.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/link-info-1.gif" width="650">
 </p>
 
 * Completeness Info (information about potential relation with other dataset(s)):
@@ -55,7 +59,7 @@ The subsequent interface divides the dataset description file in five convenient
  3. Title for complete dataset: Give a provisional title for the entire dataset. Leave empty if not applicable.
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/completeness-info.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/completeness-info-1.gif" width="650">
 </p>
 
 * After you complete all steps, click on "Generate" to generate your dataset description file. A warning message may show up if any mandatory fields are missing. You may decide to go back and address the issues or generate the file anyway (and address the issues later). 
@@ -63,7 +67,3 @@ The subsequent interface divides the dataset description file in five convenient
 ## Notes
 
 * In the contributors table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove one with the delete button.
-
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/contributor-info-2.gif" width="650">
-</p>
