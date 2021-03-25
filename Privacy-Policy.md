@@ -86,12 +86,26 @@ All the information that is tracked within SODA is anonymized with privacy in mi
 * When you add/edit a dataset's description:
   * Success/Errors with the change in the description
   * The name of the dataset
+* When you import a banner image from Blackfynn:
+  * Success/Errors with the import
+  * The name of the dataset
 * When you upload a banner image for the dataset:
   * Success/Errors with the upload
   * The name of the dataset
 * When you assign a license to the dataset:
   * Success/Errors with the assignment
   * The name of the dataset
+* When you create submission.xlsx metadata file:
+  * Success/Errors with the creation
+  * The name of the dataset
+* When you create dataset_description.xlsx metadata file:
+  * Success/Errors with the creation
+  * The name of the dataset
+* When you create manifest files with SODA:
+  * The name of the dataset
 * When you share a dataset with the Curation Team:
+  * Success/Errors with the submission
+  * The name of the dataset
+* When you share a dataset with the SPARC Consortium:
   * Success/Errors with the submission
   * The name of the dataset
