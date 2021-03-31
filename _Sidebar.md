@@ -58,6 +58,12 @@
 
  [Submit for pre-publishing review](Submit-for-pre-publishing-review)
 
+### Common errors and their solutions
+
+[Blackfynn Agent is already running](Using-the-source-code)
+
+[Issues regarding Blackfynn account login](Using-the-source-code)
+
 ### Developer guidelines
 
  [Using the source code](Using-the-source-code)
