@@ -11,7 +11,7 @@ Types of log files:
 **1. Server-side log files (Python)**
 
 * Windows: `C:\Users\your_username\SODA\python-log`
-* MAC: `/home/_your_username_/SODA/python-log`
+* MAC: `~/_your_username_/SODA/python-log`
 * Ubuntu: `/home/_your_username_/SODA/python-log`
 
 **2. Client-side log files (Renderer)**
