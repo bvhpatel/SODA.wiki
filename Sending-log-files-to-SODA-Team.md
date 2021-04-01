@@ -24,7 +24,7 @@ Types of log files:
 
 **1. Unable to find the `AppData` or `.config` folder**
 
-**Solution**: It is very likely that either the `AppData` or `.config` is hidden on your computer. To learn about how to show hidden folders, please visit the according link for your Operating system below:
+**Solution**: It is very likely that either the `AppData` or `.config` is hidden on your computer. To learn about how to show hidden files and folders, please visit the according link below for your Operating system:
 
 * [Windows users](https://support.microsoft.com/en-us/windows/view-hidden-files-and-folders-in-windows-10-97fbc472-c603-9d90-91d0-1166d1d9f4b5#:~:text=Open%20File%20Explorer%20from%20the,folders%2C%20and%20drives%20and%20OK.).
 
