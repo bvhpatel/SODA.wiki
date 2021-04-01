@@ -4,7 +4,7 @@ The milestones and associated datasets as agreed between awardees and SPARC are 
 
 ## How to
 
-To obtain the Data Deliverables document associated with your award, simply ask your PI or grant manager. Click [here]() to download a template of the Data Deliverables document to see the expected format.  A screenshot of a sample Dataset Deliverables document is provided below. Most importantly, it should be in the docx format and at least one table should be included with these exact three headers: 'Related milestone, aim, or task', 'Description of data', 'Expected date of completion'." If any of these headers have been modified, make sure to edit before importing the file in SODA. 
+To obtain the Data Deliverables document associated with your award, simply ask your PI or grant manager. Click [here](https://github.com/bvhpatel/SODA/raw/master/src/file_templates/DataDeliverablesDocument-template.docx) to download a template of the Data Deliverables document to see the expected format.  A screenshot of a sample Dataset Deliverables document is provided below. Most importantly, it should be in the docx format and at least one table should be included with these exact three headers: 'Related milestone, aim, or task', 'Description of data', 'Expected date of completion'." If any of these headers have been modified, make sure to edit them before importing the file in SODA. 
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/How%20to/submission/data-deliverables-doc-example.PNG" width="350">
