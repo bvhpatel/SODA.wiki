@@ -62,6 +62,8 @@
 
 [Blackfynn Agent is already running](The-Blackfynn-agent-is-already-running)
 
+[Sending log files to SODA Team](The-Blackfynn-agent-is-already-running)
+
 ### Developer guidelines
 
  [Using the source code](Using-the-source-code)
