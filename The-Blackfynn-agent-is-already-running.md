@@ -11,7 +11,7 @@ A general solution for this issue is to end the blackfynn_agent.exe process that
 * [Ubuntu](https://www.cyberciti.biz/faq/stop-process-ubuntu-linux-command/)
 
 <p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Manage-permissions/add-permissions.gif" width="650">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Common-errors/blackfynn-agent-running-error.gif" width="650">
 <br/> 
   <i> A GIF illustrating how to kill a process in Windows. </i>
 </img>
