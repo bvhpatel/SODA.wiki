@@ -60,9 +60,7 @@
 
 ### Common errors and their solutions
 
-[Blackfynn Agent is already running](Using-the-source-code)
-
-[Issues regarding Blackfynn account login](Using-the-source-code)
+[Blackfynn Agent is already running](The-Blackfynn-agent-is-already-running)
 
 ### Developer guidelines
 
