@@ -22,7 +22,7 @@ Types of log files:
 
 ## Common issues regarding the log files
 
-1. Unable to find the _AppData _folder
+**1. Unable to find the `AppData` folder**
 
 **Solution**:
 
