@@ -1,20 +1,19 @@
 ## Background
 
-In order to solve user issues, the SODA Team usually needs to take a look at user log files. Currently, there are two types of log files detailed below that SODA will ask from users when we receive an issue report.
+The SODA app logs all error in several files in your computer. In order to solve user issues, the SODA Team usually needs to take a look at those log files. Currently, there are two types of log files that we ask from users when we receive an issue report:
 
-Types of log files: 
-1. Server-side log files (Python)
-2. Client-side log files (Renderer)
+1. Server-side log files (Python log files)
+2. Client-side log files (Renderer log files)
 
 ## How to obtain the log files 
 
-**1. Server-side log files (Python)**
+**1. Python log files: send us all the files located here**
 
 * Windows: `C:\Users\your_username\SODA\python-log`
 * MAC: `~/_your_username_/SODA/python-log`
 * Ubuntu: `/home/_your_username_/SODA/python-log`
 
-**2. Client-side log files (Renderer)**
+**2. Renderer log files: send us all the files located here**
 
 * Windows: `C:\Users\_your_username_\AppData\Roaming\SODA\logs`
 * MAC: `~/_your_username_/Library/Logs/SODA`
@@ -24,7 +23,7 @@ Types of log files:
 
 **1. Unable to find the `AppData` (Windows), `.config` (Ubuntu), or `Library` (MAC) folder**
 
-**Solution**: It is very likely that the folder is hidden on your computer. To learn about how to show hidden files and folders, please visit the according link below for your Operating system:
+**Solution**: It is very likely that the folder is hidden on your computer. To learn about how to show hidden files and folders, please visit the link below for your Operating system:
 
 * [Windows users](https://support.microsoft.com/en-us/windows/view-hidden-files-and-folders-in-windows-10-97fbc472-c603-9d90-91d0-1166d1d9f4b5#:~:text=Open%20File%20Explorer%20from%20the,folders%2C%20and%20drives%20and%20OK.)
 
