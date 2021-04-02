@@ -1,6 +1,6 @@
 ## Background
 
-The SODA app logs all error in several files in your computer. In order to solve user issues, the SODA Team usually needs to take a look at those log files. Currently, there are two types of log files that we ask from users when we receive an issue report:
+The SODA app saves all errors in several log files on your computer. In order to solve user issues, the SODA Team usually needs to take a look at those log files. Currently, there are two types of log files that we ask from users when we receive an issue report:
 
 1. Server-side log files (Python log files)
 2. Client-side log files (Renderer log files)
