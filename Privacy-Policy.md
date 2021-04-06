@@ -1,6 +1,6 @@
 In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it, and what rights you have in relation to it. If you have any questions or concerns about this privacy notice or our practices with regards to your personal information, please contact us at [bPatel@calmi2.org](mailto:bPatel@calmi2.org).
 
-Last revised date: 12/11/2020
+Last revised date: 04/06/2021
 
 ## 1. Why do we collect information?
 
@@ -32,7 +32,7 @@ We will only keep collected usage data for as long as it is necessary for the pu
 
 ## 7. How do we keep the collected data safe?
 
-Collected information is completely anonymized. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security, and improperly collect, access, steal, or modify your information. Although we will do our best to protect your information, the transmission of personal information to and from our App is always a possible risk. You should only access the App within a secure environment.
+Collected information is completely anonymized. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cyber-criminals, or other unauthorized third parties will not be able to defeat our security, and improperly collect, access, steal, or modify your information. Although we will do our best to protect your information, the transmission of personal information to and from our App is always a possible risk. You should only access the App within a secure environment.
 
 ## 8. What are your privacy rights?
 
