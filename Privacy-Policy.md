@@ -80,6 +80,7 @@ All the information that is tracked within SODA is anonymized with privacy in mi
   * Success/Errors with the upload
   * The name of the dataset
   * The size of the dataset
+  * The number of files and folders in the dataset
 * When you add/edit a dataset's subtitle:
   * Success/Errors with the change in the subtitle
   * The name of the dataset
