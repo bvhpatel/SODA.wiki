@@ -4,7 +4,7 @@ SODA helps you generate the [manifest metadata files](https://github.com/bvhpate
 
 ## How to
 
-* Format: the manifest file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team. A screenshot of the file is provided below.
+* Format: the manifest file is accepted in either xlsx, csv, or json format. SODA generates it in the xlsx format based on the template provided by the Curation Team. A screenshot of a sample manifest file is provided below.
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/How%20to/manifest/manifest-example.PNG" width="650">
@@ -16,4 +16,4 @@ SODA helps you generate the [manifest metadata files](https://github.com/bvhpate
 
   * Filename: This should be path to the files relative to the high-level SPARC folder where the manifest file is located (with a forward slash independently of the OS). For e.g, it would be "sub-1\ses-1\anat\anat-1-1.txt" for a manifest file located in the primary folder. Note that the extension of the file is included.
   * Timestamp: The last time the file was modified locally on the creator's computer, preferably in ISO format with UTC offset. For example, this would be "2019-07-13T02:43:14+05:30" for a file last modified on July 13th 2019 at 2:43 AM (14 seconds) in PST (thus +5:30 to show the offset from UTC). If this timestamp is not available, the Blackfynn's timestamp (which indicate the last time the file was modified on Blackfynn) could be used as an alternative.
-  * File type: Type of this file. Would be '.txt' or 'Text file' for the file anat-1-1.txt. 
+  * File type: Type of this file. Would be '.jpg' or 'Image file' for the file histology.jpg. 
