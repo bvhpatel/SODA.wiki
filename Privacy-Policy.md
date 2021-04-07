@@ -76,7 +76,12 @@ All the information that is tracked within SODA is anonymized with privacy in mi
 * When you rename an existing dataset:
   * Success/Errors with the renaming
   * The old and new names of the dataset
-* When you upload a local dataset:
+* When you upload a local dataset or organize and generate a dataset using SODA:
+  * Success/Errors with the upload
+  * The name of the dataset
+  * The size of the dataset
+  * The number of files and folders in the dataset
+* When you organize or generate or upload a dataset using SODA:
   * Success/Errors with the upload
   * The name of the dataset
   * The size of the dataset
