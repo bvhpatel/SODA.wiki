@@ -20,7 +20,7 @@ This information is to generate usage analytics (number of users, features being
 
 ## 4. Will the collected information be shared with anyone?
 
-Collected information will be shared with the SPARC management team. It may also be shared with other SPARC funded groups as well as displayed on our publicly accessible GitHub page.
+Collected information will be shared with the SPARC management team. It may also be shared with other SPARC-funded groups as well as displayed on our publicly accessible GitHub page.
 
 ## 5. Do we use cookies and other tracking technologies?
 
@@ -38,7 +38,7 @@ Collected information is completely anonymized. However, despite our safeguards 
 
 If you are a resident in the European Economic Area and you believe we are unlawfully processing your personal information, you also have the right to complain to your local data protection supervisory authority. You can find their contact details here: http://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm.
 
-If you are a resident in Switzerland, the contact details for the data protection authorities are available here: https://www.edoeb.admin.ch/edoeb/en/home.html.
+If you are a resident of Switzerland, the contact details for the data protection authorities are available here: https://www.edoeb.admin.ch/edoeb/en/home.html.
 
 ## 9. Controls for do-not-track features
 
@@ -50,7 +50,7 @@ _In Short:  Yes, if you are a resident of California, you are granted specific r
 
 California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us using the contact information provided below.
 
-If you are under 18 years of age, reside in California, and have a registered account with the App, you have the right to request the removal of unwanted data. To request removal of such data, please contact us using the contact information provided below, and include a statement that you reside in California. We will make sure the data is not tracked on the App, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
+If you are under 18 years of age, reside in California, and have a registered account with the App, you have the right to request the removal of unwanted data. To request the removal of such data, please contact us using the contact information provided below, and include a statement that you reside in California. We will make sure the data is not tracked on the App, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
 
 ## 11. Do we make updates to this notice?     
 
@@ -58,7 +58,7 @@ We may update this privacy notice from time to time. The updated version will be
 
 ## 12. How can you review, update, or delete the data we collect from you?     
 
-Based on the applicable laws of your country, you may have the right to request access to the information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please submit a request to [bPatel@calmi2.org](mailto:bPatel@calmi2.org). Alternatively, you can also use [our feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfyUw2_NI1-2tlAr8oB5_JcJ_yjTB-zUDt9skfGjNU9qjITwg/viewform?ts=5e433bea). We will respond to your request within 30 days.
+Based on your country's applicable laws, you may have the right to request access to the information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please submit a request to [bPatel@calmi2.org](mailto:bPatel@calmi2.org). Alternatively, you can also use [our feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfyUw2_NI1-2tlAr8oB5_JcJ_yjTB-zUDt9skfGjNU9qjITwg/viewform?ts=5e433bea). We will respond to your request within 30 days.
 
 ## What do we track?
 
