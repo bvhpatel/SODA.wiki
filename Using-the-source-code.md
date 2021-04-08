@@ -1,4 +1,4 @@
-The front-end (Graphical User Interface or GUI) of SODA is built with [Electron](https://www.electronjs.org/), an open-source framework developed and maintained by GitHub that conveniently combines Node.js, HTML, CSS, and Javascript, while the back-end is developed in Python (v3.6). The application is inspired by a [GitHub repository](https://github.com/fyears/electron-python-example) and a M[Medium blog](https://medium.com/@abulka/electron-python-4e8c807bfa5e). All source codes and files are shared with an open source license ([MIT](https://github.com/bvhpatel/SODA/wiki/LICENSE)) to permit user modification without restrictions. Folder structure for the source code is based on the Electron standards and similar to the [Electron Demo Application](https://github.com/electron/electron-api-demos).
+The front-end (Graphical User Interface or GUI) of SODA is built with [Electron](https://www.electronjs.org/), an open-source framework developed and maintained by GitHub that conveniently combines Node.js, HTML, CSS, and Javascript, while the back-end is developed in Python (v3.6). The application is inspired by a [GitHub repository](https://github.com/fyears/electron-python-example) and a [Medium blog](https://medium.com/@abulka/electron-python-4e8c807bfa5e). All source codes and files are shared with an open-source license ([MIT](https://github.com/bvhpatel/SODA/wiki/LICENSE)) to permit user modification without restrictions. The folder structure for the source code is based on the Electron standards and similar to the [Electron Demo Application](https://github.com/electron/electron-api-demos).
 
 _**Pre-requisites:**_ _[Anaconda (Python 3 version)](https://www.anaconda.com/products/individual), [Python 2](https://www.python.org/downloads/)_
 
@@ -44,5 +44,5 @@ npm install -g win-node-env
 
 
 Note: if electron-rebuild . gives an error, try deleting the .electron-gyp folder from your user profile and try again.
-* This should launch the application. You can now edit the code files in 'src' folder and run npm start to see / test your changes
+* This should launch the application. You can now edit the code files in 'src' folder and run npm start to see/test your changes
 
