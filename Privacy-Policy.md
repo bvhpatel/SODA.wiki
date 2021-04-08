@@ -128,6 +128,6 @@ All the information that is tracked within SODA is anonymized with privacy in mi
 * When you share a dataset with the SPARC Consortium:
   * Success/Errors with the submission
   * The name of the dataset
-* When you share a dataset for pre-publishing review:
+* When you share a dataset for Pre-Publishing Review:
   * Success/Errors with the submission
   * The name of the dataset
