@@ -1,6 +1,6 @@
 In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it, and what rights you have in relation to it. If you have any questions or concerns about this privacy notice or our practices with regards to your personal information, please contact us at [bPatel@calmi2.org](mailto:bPatel@calmi2.org).
 
-Last revised date: 04/07/2021
+Last revised date: 04/08/2021
 
 ## 1. Why do we collect information?
 
@@ -68,7 +68,7 @@ All the information that is tracked within SODA is anonymized with privacy in mi
   * Operating system version
   * App version
   * Success/Errors when connecting to the back-end system
-* When you connect to your Blackfynn account:
+* When you add/connect to your Blackfynn account:
   * Success/Errors with the connection
 * When you create an empty dataset:
   * Success/Errors with the creation
@@ -80,12 +80,19 @@ All the information that is tracked within SODA is anonymized with privacy in mi
   * Success/Errors with the upload
   * The name of the dataset
   * The size of the dataset
-  * The number of files and folders in the dataset
+  * The number of files in the dataset
 * When you organize or generate or upload a dataset using SODA:
   * Success/Errors with the upload
   * The name of the dataset
   * The size of the dataset
-  * The number of files and folders in the dataset
+  * The number of files in the dataset
+  * The destination of the dataset
+* When you make a PI the owner of your dataset:
+  * Success/Errors with the change in permission
+  * The name of the dataset
+* When you modify a user's or team's permissions to your dataset:
+  * Success/Errors with the change in permission
+  * The name of the dataset
 * When you add/edit a dataset's subtitle:
   * Success/Errors with the change in the subtitle
   * The name of the dataset
@@ -98,20 +105,29 @@ All the information that is tracked within SODA is anonymized with privacy in mi
 * When you upload a banner image for the dataset:
   * Success/Errors with the upload
   * The name of the dataset
+  * The file size of the banner image
 * When you assign a license to the dataset:
   * Success/Errors with the assignment
   * The name of the dataset
 * When you create submission.xlsx metadata file:
   * Success/Errors with the creation
   * The name of the dataset
+* When you import a Data Deliverable document:
+  * Success/Errors with the import process
 * When you create dataset_description.xlsx metadata file:
   * Success/Errors with the creation
   * The name of the dataset
+* When you download a metadata file template:
+  * Success/Errors with the download
+  * The name of the metadata file
 * When you create manifest files with SODA:
   * The name of the dataset
 * When you share a dataset with the Curation Team:
   * Success/Errors with the submission
   * The name of the dataset
 * When you share a dataset with the SPARC Consortium:
+  * Success/Errors with the submission
+  * The name of the dataset
+* When you share a dataset for pre-publishing review:
   * Success/Errors with the submission
   * The name of the dataset
