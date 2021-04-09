@@ -1,19 +1,11 @@
 ## Background
 
-The SODA app saves all errors in several log files on your computer. In order to solve user issues, the SODA Team usually needs to take a look at those log files. Currently, there are two types of log files that we ask from users when we receive an issue report:
-
-1. Server-side log files (Python log files)
-2. Client-side log files (Renderer log files)
+The SODA app saves all errors in several log files on your computer. In order to solve user issues, the SODA Team usually needs to take a look at those log files.
 
 ## How to obtain the log files 
 
-**1. Python log files: send us all the files located here**
 
-* Windows: `C:\Users\your_username\SODA\python-log`
-* MAC: `~/_your_username_/SODA/python-log`
-* Ubuntu: `/home/_your_username_/SODA/python-log`
-
-**2. Renderer log files: send us all the files located here**
+**Send us all the files located here (you can zip that logs folder and simply email/Slack it to us**
 
 * Windows: `C:\Users\_your_username_\AppData\Roaming\SODA\logs`
 * MAC: `~/_your_username_/Library/Logs/SODA`
