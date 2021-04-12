@@ -78,4 +78,4 @@
 
  [How to structure the manifest metadata file](How-to-structure-the-manifest-metadata-file)
 
- [How to structure get your Data Deliverables document](How-to-get-your-data-deliverables-document)
+ [How to get your Data Deliverables document](How-to-get-your-data-deliverables-document)
