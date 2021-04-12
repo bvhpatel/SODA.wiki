@@ -10,7 +10,7 @@ SODA helps you generate the [manifest metadata files](https://github.com/bvhpate
 <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/How%20to/manifest/manifest-example.PNG" width="650">
 </p>
 
-* Location in the dataset: a manifest file is required in either 1) each of the high-level SPARC folders or 2) in each of the dataset folders with at least one file. SODA follows the structure #1 when generating the manifest files automatically for you. We thus only talk about structure #1 below.
+* Location in the dataset: a manifest file is required in either 1) each of the high-level SPARC folders or 2) in each of the dataset folders with at least one file. SODA follows the structure #1 when generating the manifest files automatically for you. We thus only talk about structure #1 below. Should be 'None' if no extension (instead of blank).
 
 * Content: The "filename" and "timestamp" fields are mandatory and it is suggested to provide other fields as needed to understand each file. 
 
