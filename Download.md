@@ -1,5 +1,5 @@
 # Download and Open the Application
-To use SODA, **first download and install the** [**Blackfynn agent**](https://developer.blackfynn.io/agent/index.html). Then, follow the instructions below for your specific platform:
+To use SODA, **first download and install the** [**Pennsieve**](https://docs.pennsieve.io/docs/the-pennsieve-agent). Then, follow the instructions below for your specific platform:
 
 ### **Windows** (developed and tested on Windows 10)
 1. Download the [Windows installer](https://github.com/bvhpatel/SODA/releases/download/v4.1.0/SODA-Setup-4.1.0.exe).
