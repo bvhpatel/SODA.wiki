@@ -10,8 +10,8 @@ SODA helps you prepare the [dataset description metadata file](https://github.co
 
 * Content: The "Metadata element" and "Value" columns are mandatory as well as the "Definition" and "Example" columns, which should remain unchanged. Some of the "Metadata element" are mandatory (highlighted in bold below) for all datasets and must be provided at least one "Value". If more than one "Value" is to be provided (for instance multiple "Contributors") for a "Metadata Item", each subsequent value column must be named "Value 2", "Value 3", "Value 4", and so forth.
 
-  * **Name**: Descriptive title for the dataset. This field should match exactly with your dataset name on Blackfynn. 
-  * **Description**: Brief description of the study and the data set. Equivalent to the abstract of a scientific paper. This could match the subtitle provided on Blackfynn.
+  * **Name**: Descriptive title for the dataset. This field should match exactly with your dataset name on Pennsieve. 
+  * **Description**: Brief description of the study and the data set. Equivalent to the abstract of a scientific paper. This could match the subtitle provided on Pennsieve.
   * **Keywords**: A set of 3-5 keywords other than already mentioned in the above elements that will aid in search of your dataset once published on the SPARC portal. Each keyword must be provided in a separate column.
   * **Contributors**: Name of any contributors to the dataset. These individuals need not have been authors on any publications describing the data, but should be acknowledged for their role in producing and publishing the dataset.  If more than one, add each contributor in a new column. For each contributor it is mandatory at least one affiliation, at least one role, and role as contact person.
   * **Contributor ORCID ID**: This is the contributor's ORCID ID number. If you do not have one, you can sign up for one at [https://orcid.org](https://orcid.org). It must be in the format "ht<span>tps://</span>orcid.org/xxxx-xxxx-xxxx-xxxx". It is not mandatory but highly recommended.
@@ -27,8 +27,8 @@ SODA helps you prepare the [dataset description metadata file](https://github.co
   * **Number of subjects**: Number of unique subjects in this dataset, should match subjects metadata file.
   * **Number of samples**: Number of unique samples in this dataset, should match samples metadata file. Set to zero if there are no samples.
   * Completeness of data set: Is the data set as uploaded complete or is it part of an ongoing study?  Use "hasNext" to indicate that you expect more data on different subjects as a continuation of this study. Use “hasChildren” to indicate that you expect more data on the same subjects or samples derived from those subjects. Leave empty if none of these two apply.
-  * Parent dataset ID: If this is a part of a larger data set, or references subjects or samples from a parent dataset, provide the Blackfynn ID of the prior batch in the "N:dataset:c5c2f40f-76be-4979-bfc4-b9f9947231cf
-" format. You need only give us the Blackfynn ID of the last batch, not all batches. If samples and subjects are from multiple parent datasets please create a comma separated list of all parent Blackfynn IDs.
+  * Parent dataset ID: If this is a part of a larger data set, or references subjects or samples from a parent dataset, provide the Pennsieve ID of the prior batch in the "N:dataset:c5c2f40f-76be-4979-bfc4-b9f9947231cf
+" format. You need only give us the Pennsieve ID of the last batch, not all batches. If samples and subjects are from multiple parent datasets please create a comma separated list of all parent Pennsieve IDs.
   * Title for complete data set: Please give us a provisional title for the entire data set.
   * Metadata Version DO NOT CHANGE: The "Value" for this must not be changed
 
