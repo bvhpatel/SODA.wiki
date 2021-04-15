@@ -4,7 +4,7 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 
 ### Preliminary steps (only required once)
 - [ ] 1. Read about the [SPARC requirements for organizing and sharing all SPARC datasets](https://sparc.science/help/7k8nEPuw3FjOq2HuS8OVsd).
-- [ ] 2. Sign up to [Pennsieve](https://app.pennsieve.net/) and get access to the SPARC Consortium organization (contact [joost@blackfynn.com](joost@blackfynn.com) for help)
+- [ ] 2. Sign up to [Pennsieve](https://app.pennsieve.net/) and get access to the SPARC Consortium organization (contact [support@pennsieve.net](mailto:support@pennsieve.net) for help)
 - [ ] 3. Download and install the [Pennsieve agent](https://docs.pennsieve.io/docs/the-pennsieve-agent) required to upload files through SODA
 - [ ] 4. Open SODA and watch our quick video located under the Overview tab to familiarize yourself with the user interface of SODA.
 
