@@ -1,6 +1,6 @@
 ## Background 
 
-There are four roles available for a dataset: owner, manager, editor, and viewer. Each of them provides different permissions for making changes to a dataset. These permissions are summarized in the table below. You can find out more about permissions on the associated [Blackfynn help page](https://help.blackfynn.com/en/articles/2614125-dataset-permissions).
+There are four roles available for a dataset: owner, manager, editor, and viewer. Each of them provides different permissions for making changes to a dataset. These permissions are summarized in the table below. You can find out more about permissions on the associated [Pennsieve help page](https://docs.pennsieve.io/docs/dataset-permissions).
 
 When you create a dataset, it is private and accessible only to you (you have 'owner' permissions on the dataset). You can change who can access and modify your dataset by giving permissions to members or entire teams. 
 
@@ -26,7 +26,7 @@ When you create a dataset, it is private and accessible only to you (you have 'o
 
 ## How to 
 
-Start by selecting/confirming your Blackfynn account and dataset. If you have not connected your Blackfynn account with SODA yet, see [here](Connect-your-Blackfynn-account-with-SODA). The current permissions on the selected dataset will be displayed.
+Start by selecting/confirming your Pennsieve account and dataset. If you have not connected your Pennsieve account with SODA yet, see [here](Connect-your-Pennsieve-account-with-SODA). The current permissions on the selected dataset will be displayed.
 
 ### Add/edit permissions for team members or teams
 
