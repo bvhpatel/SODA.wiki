@@ -30,7 +30,7 @@ _Refer here for installing 'brew' if your Mac doesn't already have it – https:
 * Delete 'node_modules' folder and package-lock.json (if present)
 * Run the following commands:
 ```
-$ sudo npm install -g node-gyp
+$ npm install -g node-gyp
 $ npm config set python \path\to\python2.exe
 $ npm config set msvs_version 2017
 $ npm install
