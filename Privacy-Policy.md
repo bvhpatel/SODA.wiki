@@ -68,7 +68,7 @@ All the information that is tracked within SODA is anonymized with privacy in mi
   * Operating system version
   * App version
   * Success/Errors when connecting to the back-end system
-* When you add/connect to your Blackfynn account:
+* When you add/connect to your Pennsieve account:
   * Success/Errors with the connection
 * When you create an empty dataset:
   * Success/Errors with the creation
@@ -99,7 +99,7 @@ All the information that is tracked within SODA is anonymized with privacy in mi
 * When you add/edit a dataset's description:
   * Success/Errors with the change in the description
   * The name of the dataset
-* When you import a banner image from Blackfynn:
+* When you import a banner image from Pennsieve :
   * Success/Errors with the import
   * The name of the dataset
 * When you upload a banner image for the dataset:
