@@ -10,7 +10,7 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 
 
 ### A. Prepare Dataset on Pennsieve (under the Manage Datasets tab of the Free Form Mode)
-- [ ] A1. [Connect your Pennsieve account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-your-Blackfynn-account-with-SODA). This is only required the first time you use SODA.
+- [ ] A1. [Connect your Pennsieve account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-your-Pennsieve-account-with-SODA). This is only required the first time you use SODA.
 - [ ] A2. [Create a new dataset](https://github.com/bvhpatel/SODA/wiki/Create-a-new-dataset) 
 - [ ] A3. [Make PI of the SPARC award the owner of the dataset](https://github.com/bvhpatel/SODA/wiki/Make-pi-owner-of-dataset)
 - [ ] A4. [Give access to other members/teams who may need to contribute to the dataset](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions) (note: optional)
