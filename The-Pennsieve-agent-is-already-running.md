@@ -4,7 +4,7 @@
 
 ## Solution
 
-A general solution for this issue is to end the blackfynn_agent.exe process that is still running. Click the below to learn about how to end a task/process for your Operating system. 
+A general solution for this issue is to end the pennsieve.exe process that is still running. Click the below to learn about how to end a task/process for your Operating system. 
 
 * [Windows](https://winaero.com/kill-process-windows-10/)
 * [MAC](https://support.apple.com/guide/activity-monitor/quit-a-process-actmntr1002/mac)
