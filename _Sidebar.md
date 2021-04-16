@@ -14,7 +14,7 @@
 
 ### Manage Datasets
 
- [Connect your Blackfynn account with SODA](Connect-your-Blackfynn-account-with-SODA)
+ [Connect your Pennsieve account with SODA](Connect-your-Pennsieve-account-with-SODA)
 
  [Create a new dataset](Create-a-new-dataset)
 
@@ -32,7 +32,7 @@
 
  [Assign a license](Assign-a-license)
 
- [Upload a local dataset to Blackfynn](Upload-a-local-dataset-to-Blackfynn)
+ [Upload a local dataset to Pennsieve](Upload-a-local-dataset-to-Pennsieve)
 
  [View and change status](View-and-change-status)
 
@@ -60,7 +60,7 @@
 
 ### Common errors and their solutions
 
-[Blackfynn Agent is already running](The-Blackfynn-agent-is-already-running)
+[Pennsieve Agent is already running](The-Pennsieve-agent-is-already-running)
 
 [Sending log files to SODA Team](Sending-log-files-to-SODA-Team)
 
