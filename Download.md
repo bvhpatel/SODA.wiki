@@ -17,7 +17,7 @@ The downloaded installer file could be deleted since it is not necessary to run 
 
 The downloaded installer could be deleted since it is not necessary to run SODA. To uninstall the SODA app, simply delete it from your computer’s "Applications" folder.
 
-### **Ubuntu** (developed and tested on Ubuntu 18.04.5 LTS)
+### **Ubuntu** (developed and tested on Ubuntu 20.04.2 LTS)
 1. Download [Linux Appimage](https://github.com/bvhpatel/SODA/releases/download/v4.1.0/SODA-4.1.0.AppImage).
 2. Right-click on the downloaded file and go to the permissions tab.
 3. Click the 'Allow executing file as program' and make sure it has a checkmark.
