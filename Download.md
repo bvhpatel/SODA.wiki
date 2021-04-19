@@ -3,9 +3,9 @@ To use SODA, **first download and install the** [**Pennsieve**](https://docs.pen
 
 ### **Windows** (developed and tested on Windows 10)
 1. Download the [Windows installer](https://github.com/bvhpatel/SODA/releases/download/v4.1.0/SODA-Setup-4.1.0.exe).
-2. Double click on the installer (.exe file), it will start the installation process (if there is a permission issue try right-click and select "Run as administrator").
+2. Double click on the installer (.exe file), it will start the installation process (if there is a permission issue try to right-click and select "Run as administrator").
 3. Follow the installation instructions.
-4. Once the application is installed, you can run the application by either running the desktop shortcut, searching for "SODA" on the start menu or from the installation folder.
+4. Once the application is installed, you can run the application by either running the desktop shortcut, searching for "SODA" on the start menu, or from the installation folder.
 5. To stop the application, simply click on the cross in the top right corner.
 
 The downloaded installer file could be deleted since it is not necessary to run SODA. The SODA app can be uninstalled from the Program manager (under Control Panel) like any other app on Windows.
@@ -18,7 +18,7 @@ The downloaded installer file could be deleted since it is not necessary to run 
 The downloaded installer could be deleted since it is not necessary to run SODA. To uninstall the SODA app, simply delete it from your computer’s "Applications" folder.
 
 ### **Ubuntu** (developed and tested on Ubuntu 20.04.2 LTS)
-1. Download [Linux Appimage](https://github.com/bvhpatel/SODA/releases/download/v4.1.0/SODA-4.1.0.AppImage).
+1. Download [Linux AppImage](https://github.com/bvhpatel/SODA/releases/download/v4.1.0/SODA-4.1.0.AppImage).
 2. Right-click on the downloaded file and go to the permissions tab.
 3. Click the 'Allow executing file as program' and make sure it has a checkmark.
 3. Double click the downloaded SODA app icon and it should open the app.
