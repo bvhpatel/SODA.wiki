@@ -11,7 +11,7 @@ To use SODA, **first download and install the** [**Pennsieve**](https://docs.pen
 The downloaded installer file could be deleted since it is not necessary to run SODA. The SODA app can be uninstalled from the Program manager (under Control Panel) like any other app on Windows.
 
 ### **macOS** (developed and tested on macOS Catalina 10.15)
-1. Download the [MacOS installer](https://github.com/bvhpatel/SODA/releases/download/v4.1.0/SODA-4.1.0.dmg).
+1. Download the [macOS installer](https://github.com/bvhpatel/SODA/releases/download/v4.1.0/SODA-4.1.0.dmg).
 2. Double-click on the installer (.dmg file) and, in the installation window, drag the SODA icon into the "Applications" folder. Security preferences may need to be changed (System Preferences>Security & Privacy>General Tab>"Open anyway").
 3. To stop the application, click on the red circle/button in the top left corner.
 
