@@ -60,6 +60,8 @@
 
 ### Common errors and their solutions
 
+[Installing the Pennsieve Agent](Installing-the-Pennsieve-agent)
+
 [Pennsieve Agent is already running](The-Pennsieve-agent-is-already-running)
 
 [Sending log files to SODA Team](Sending-log-files-to-SODA-Team)
