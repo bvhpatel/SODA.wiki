@@ -1,6 +1,6 @@
 In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it, and what rights you have in relation to it. If you have any questions or concerns about this privacy notice or our practices with regards to your personal information, please contact us at [bPatel@calmi2.org](mailto:bPatel@calmi2.org).
 
-Last revised date: 04/15/2021
+Last revised date: 04/20/2021
 
 ## 1. Why do we collect information?
 
@@ -131,3 +131,6 @@ All the information that is tracked within SODA is anonymized with privacy in mi
 * When you share a dataset for Pre-Publishing Review:
   * Success/Errors with the submission
   * The name of the dataset
+* When you update SODA
+  * Operating system version
+  * App version
