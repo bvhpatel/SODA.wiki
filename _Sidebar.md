@@ -66,6 +66,8 @@
 
 [Sending log files to SODA Team](Sending-log-files-to-SODA-Team)
 
+[Issues regarding hidden files or folders](Issues-regarding-hidden-files-or-folders)
+
 ### Developer guidelines
 
  [Using the source code](Using-the-source-code)
