@@ -1,6 +1,6 @@
 In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it, and what rights you have in relation to it. If you have any questions or concerns about this privacy notice or our practices with regards to your personal information, please contact us at [bPatel@calmi2.org](mailto:bPatel@calmi2.org).
 
-#### Last revised date: 04/20/2021
+#### Last revised date: 05/03/2021
 
 ## 1. Why do we collect information?
 
@@ -8,11 +8,11 @@ Tracking is implemented as part of our agreement with the SPARC program to repor
 
 ## 2. What information do we collect?
 
-We automatically collect certain information when you launch, use, or navigate SODA (the App). This information is collected **anonymously** and does not reveal your specific identity (like your name or contact information) but may include device and usage information, operating system, information about how you use our App, and other technical information. 
+We automatically collect certain information when you launch, use, or navigate SODA (the App). This information is collected **anonymously** and does not reveal your specific identity (like your name or contact information) but may include device and usage information, operating system, information about how you use SODA, and other technical information. 
 
-For a detailed list regarding what information is tracked within the App please refer to [What do we track?](https://github.com/bvhpatel/SODA/wiki/Privacy-Policy#what-do-we-track).
+For a detailed list regarding what information is tracked within SODA please refer to [What do we track?](https://github.com/bvhpatel/SODA/wiki/Privacy-Policy#what-do-we-track).
 
-We employ the use of Google Analytics to track and log user events within the App. To learn more, please visit their [Terms of service](https://marketingplatform.google.com/about/analytics/terms/us/).
+We employ the use of Google Analytics to track and log user events within SODA. To learn more, please visit their [Terms of service](https://marketingplatform.google.com/about/analytics/terms/us/).
 
 ## 3. How do we use the collected information?
 
@@ -24,7 +24,7 @@ Collected information will be shared with the SPARC management team. It may also
 
 ## 5. Do we use cookies and other tracking technologies?
 
-We use Google's Universal Analytics program to track anonymized user interactions within the App. To learn more about the technologies used please refer to [Security and privacy in Universal Analytics](https://support.google.com/analytics/answer/2838718?hl=en).
+We use Google's Universal Analytics program to track anonymized user interactions within SODA. To learn more about the technologies used please refer to [Security and privacy in Universal Analytics](https://support.google.com/analytics/answer/2838718?hl=en).
 
 ## 6. How long do we keep the collected information?
 
@@ -32,7 +32,7 @@ We will only keep collected usage data for as long as it is necessary for the pu
 
 ## 7. How do we keep the collected data safe?
 
-Collected information is completely anonymized. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cyber-criminals, or other unauthorized third parties will not be able to defeat our security, and improperly collect, access, steal, or modify your information. Although we will do our best to protect your information, the transmission of personal information to and from our App is always a possible risk. You should only access the App within a secure environment.
+Collected information is completely anonymized. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cyber-criminals, or other unauthorized third parties will not be able to defeat our security, and improperly collect, access, steal, or modify your information. Although we will do our best to protect your information, the transmission of personal information to and from SODA is always a possible risk. You should only access SODA within a secure environment.
 
 ## 8. What are your privacy rights?
 
@@ -50,7 +50,7 @@ _In Short:  Yes, if you are a resident of California, you are granted specific r
 
 California Civil Code Section 1798.83, also known as the "Shine The Light" law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us using the contact information provided below.
 
-If you are under 18 years of age, reside in California, and have a registered account with the App, you have the right to request the removal of unwanted data. To request the removal of such data, please contact us using the contact information provided below, and include a statement that you reside in California. We will make sure the data is not tracked on the App, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
+If you are under 18 years of age, reside in California, you have the right to request the removal of unwanted data. To request the removal of such data, please contact us using the contact information provided below, and include a statement that you reside in California. We will make sure the data is not tracked by SODA, but please be aware that the data may not be completely or comprehensively removed from all our systems (e.g. backups, etc.).
 
 ## 11. Do we make updates to this notice?     
 
@@ -133,4 +133,4 @@ All the information that is tracked within SODA is anonymized with privacy in mi
   * The name of the dataset
 * When you update SODA
   * Operating system version
-  * App version
+  * SODA version
