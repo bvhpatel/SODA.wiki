@@ -8,7 +8,7 @@ SODA helps you prepare the [subjects metadata file](https://github.com/bvhpatel/
 
 * Location in the dataset: The subjects file is typically expected in the high-level dataset folder.
 
-* Content: The subject_id is mandatory (highlighted in bold and italic below) for all datasets and must be provided with one "Value". The other "experimental setup" elements (highlighted in bold-only below) are also mandatory when available. 
+* Content: The subject_id is mandatory (highlighted in bold and italic below) for all datasets and must be provided with one "Value". The other "experimental setup" elements (highlighted in bold-only below) are also mandatory when available. The remaining fields are either recommended or optional. Custom fields can also be added to the subjects.xlsx file.
 
   * _**subject_id**_: Lab-based schema for identifying each subject. This field should match the primary's sub-folder names. The subject_id must be unique.
   * **pool_id**: If data is collected on multiple subjects at the same time include the identifier of the pool where the data file will be found. If this is included it should be the name of the top level folder inside primary.
