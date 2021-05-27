@@ -9,7 +9,7 @@ SODA will not store your username and password anywhere on your system. You can 
 
 1. Click on any features (e.g. Create a new dataset) under Manage Datasets.
 2. Click on the edit symbol next to "Current account".
-3. Fill in your Pennsieve "Email Address" and "Password" and click "Connect"
+3. Fill in your Pennsieve "Email Address" and "Password" and click "Connect to Pennsieve"
 
 <p align="center">
 <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Connect-to-BF/connect-to-PS-SODA.png" width="650">
