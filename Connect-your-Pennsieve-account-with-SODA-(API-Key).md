@@ -6,7 +6,7 @@ SPARC uses the [Pennsieve](https://app.pennsieve.net/) platform to store data an
 
 1. Click on any features (e.g. Create a new dataset) under Manage Datasets.
 2. Click on the edit symbol next to "Current account".
-3. In the new pop up window click on "Add new account".
+3. In the new pop-up window click on "Add new account".
 4. Follow the instructions on the [Pennsieve help page](https://docs.pennsieve.io/docs/configuring-the-client-credentials) to get a key name, API key, and API secret from your Pennsieve account. Make sure you are under the "SPARC Consortium" organization on Pennsieve when you generate the API key and secret. 
 
 <p align="center">
@@ -23,4 +23,4 @@ SPARC uses the [Pennsieve](https://app.pennsieve.net/) platform to store data an
 
 * During subsequent uses, SODA will automatically connect to the Pennsieve account you were connected to the last time. 
 
-* The account key and secret for your Pennsieve account(s) will be stored on your computer only, so neither the SODA Team nor anyone else besides you will have access to your Pennsieve account(s).
+* The account key and secret for your Pennsieve account(s) will be stored on your computer only, so neither the SODA Team nor anyone else besides you will have access to your Pennsieve account.
