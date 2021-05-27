@@ -2,8 +2,8 @@
 
 SPARC uses the [Pennsieve](https://app.pennsieve.net/) platform to store data and metadata files as well as append additional metadata. All SPARC researchers must thus share their data on Pennsieve. When using SODA for the first time, you will have to connect your Pennsieve account with SODA to use Pennsieve related functionalities implemented in SODA.
 
-SODA will automatically check and see if you have an associated account with Pennsieve when you open the application. If we find an account on your system (i.e you have used SODA or the Pennsieve Agent previously) you should be all set. If an account is not found you can use your Pennsieve login details and allow SODA to retrieve the necessary information to connect to your Pennsieve account. 
-SODA will not store your username and password anywhere on your system. You can be assured that we will only need it to connect to Pennsieve once and you should be good to go from that point onwards.
+SODA will automatically check and see if you have an associated account with Pennsieve when you open the application. If we find an account on your system (i.e you have used SODA or the Pennsieve Agent previously) you should be all set. 
+If an account is not found you can use your Pennsieve login details and allow SODA to retrieve the necessary information to connect to your Pennsieve account. 
 
 ## How to
 
