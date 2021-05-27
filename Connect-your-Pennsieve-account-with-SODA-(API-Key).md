@@ -25,4 +25,4 @@ SODA supports connections to Pennsieve via your Pennsieve login details. If you 
 
 * During subsequent uses, SODA will automatically connect to the Pennsieve account you were connected to the last time. 
 
-* The account key and secret for your Pennsieve account(s) will be stored on your computer only, so neither the SODA Team nor anyone else besides you will have access to your Pennsieve account.
+* The account key and secret for your Pennsieve account will be stored on your computer only, so neither the SODA Team nor anyone else besides you will have access to your Pennsieve account.
