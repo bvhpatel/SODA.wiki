@@ -29,7 +29,10 @@ _Refer here for installing 'brew' if your Mac doesn't already have it – https:
 $ conda env create -f environment-<platform>.yml
 ```
 (If “pip returned an error”, then activate the half-completed conda environment and manually install libraries using --user argument in pip (eg.- “pip install zerorpc –user”)
-* Activate the conda environment (If you're on Windows, use 'Anaconda Prompt') and navigate to the 'src' folder
+* Activate the conda environment (If you're on Windows, use 'Anaconda Prompt') and navigate to the 'src' folder.
+```
+$ conda activate <created env name>
+```
 * Delete 'node_modules' folder and package-lock.json (if present)
 * Run the following commands:
 ```
