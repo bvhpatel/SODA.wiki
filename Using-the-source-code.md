@@ -24,7 +24,10 @@ _Refer here for installing 'brew' if your Mac doesn't already have it – https:
 * [Install GCC](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/) on Ubuntu
 
 ### Setting up the development environment
-* Create conda environment from YML file – [Managing conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+* Navigate to the tools/anaconda-env folder and create a conda environment from YML file – [Managing conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+```
+$ conda env create -f environment-<platform>.yml
+```
 (If “pip returned an error”, then activate the half-completed conda environment and manually install libraries using --user argument in pip (eg.- “pip install zerorpc –user”)
 * Activate the conda environment (If you're on Windows, use 'Anaconda Prompt') and navigate to the 'src' folder
 * Delete 'node_modules' folder and package-lock.json (if present)
@@ -44,5 +47,5 @@ npm install -g win-node-env
 
 
 Note: if electron-rebuild . gives an error, try deleting the .electron-gyp folder from your user profile and try again.
-* This should launch the application. You can now edit the code files in 'src' folder and run `npm start` to see/test your changes
+* This should launch the application. You can now edit the code files in the 'src' folder and run `npm start` to see/test your changes
 
