@@ -9,7 +9,7 @@ The subsequent interface divides the dataset description file into five convenie
 
 * Dataset Info (high-level information about your dataset):
  1. Name: Descriptive title for the dataset. Since this field should match exactly with your dataset on Pennsieve , SODA lets you select it from your list of Pennsieve datasets (see ["Connect to your Pennsieve account"](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Pennsieve-account) section). 
- 2. Description: Brief description of the study and the dataset. This is populated automatically from your dataset description on Pennsieve for your convenience (see ["Add metadata to dataset"](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset) feature for adding a description). 
+ 2. Description: Brief description of the study and the dataset. This is populated automatically from your dataset subtitle on Pennsieve for your convenience (see ["Add metadata to dataset"](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset) feature for adding a description). 
  3. Keywords: A set of 3-5 keywords (other than those used in the name and description) that will help in searching your dataset once published
  4. Number of subjects: The number of unique subjects in this dataset, should match the subjects metadata file. Must be greater or equal to 1. 
  5. Number of samples: The number of unique samples in this dataset, should match the samples metadata file. Set to zero if there are no samples.
