@@ -9,19 +9,32 @@ Either download the zip folder from the GitHub repository or run the following c
 git clone https://github.com/bvhpatel/SODA.git
 ```
 
-### Installing C++ development libraries – https://www.npmjs.com/package/node-gyp
+### Installing [C++ development libraries](https://www.npmjs.com/package/node-gyp) and [Emacs](https://www.gnu.org/software/emacs/)
 
 _**Windows**_
 * Download [Visual Studio 2017](https://download.visualstudio.microsoft.com/download/pr/dfb60031-5f2b-4236-a36b-25a0197459bc/789aa74d8838804c37e2d0ea484e5d9a4958bc5cc5d2f6132542f2b637b9c17d/vs_Community.exe), run the executable file
 * In the installer, select “Desktop development with C++” and check “VC++ 2015.3 v14.00”
+* Install [Chocolatey](https://chocolatey.org/install) and [Emacs](https://www.gnu.org/software/emacs/) with the Windows PowerShell in Administrator mode.
+```
+$ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+$ choco install emacs
+```
 
 _**Mac**_
 * Install [Xcode](https://developer.apple.com/download/)
-* Run: `brew install gcc`
-_Refer here for installing 'brew' if your Mac doesn't already have it – https://docs.brew.sh/Installation_
+* Refer here for installing ['brew'](https://docs.brew.sh/Installation) if your Mac doesn't already have it.
+```
+$ brew install gcc
+$ brew cask install emacs
+```
 
 **_Linux_**
-* [Install GCC](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/) on Ubuntu
+* [Install GCC](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/) and [Emacs](https://www.gnu.org/software/emacs/) on Ubuntu
+```
+$ sudo apt update
+$ sudo apt install build-essential
+$ sudo apt-get install emacs
+```
 
 ### Setting up the development environment
 * Navigate to the tools/anaconda-env folder and create a conda environment from YML file – [Managing conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
@@ -47,8 +60,6 @@ $ npm start
 ```
 npm install -g win-node-env
 ```
-
-
 Note: if electron-rebuild . gives an error, try deleting the .electron-gyp folder from your user profile and try again.
 * This should launch the application. You can now edit the code files in the 'src' folder and run `npm start` to see/test your changes
 
