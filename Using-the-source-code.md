@@ -56,7 +56,7 @@ $ npm install
 $ "./node_modules/.bin/"electron-rebuild .
 $ npm start
 ```
-**Note:** For Windows, you also need to run this command right after you npm install: 
+**Note:** For Windows, you also need the `win-node-env` package. This should automatically have been installed as an optional dependency from the package.json but if it doesn't you can use the following command to add it to your project: 
 ```
 npm install -g win-node-env
 ```
