@@ -14,8 +14,8 @@ SODA helps you prepare the [subjects metadata file](https://github.com/bvhpatel/
   * **pool_id**: If data is collected on multiple subjects at the same time include the identifier of the pool where the data file will be found. If this is included it should be the name of the top level folder inside primary.
   * **experimental group**: This field refers to the experimental group that a subject is assigned to in the research project.
 
-  * Age: Age of the subject (e.g., hours, days, weeks, years old) or if unknown fill in with “Unknown”. For your convenience, SODA separates this entry into 2 fields: A number field (e.g: 1, 2, 3) and a unit field (e.g: hours, days, weeks, etc). If an ISO format is expected for this entry, enter the ISO-formatted text in the number field, and select "N/A" for the unit field.
-  * Sex: This is the sex of the subject, or if unknown fill in with “Unknown”. 
+  * Age: Age of the subject (e.g., hours, days, weeks, years old) or if unknown, leave it empty. For your convenience, SODA separates this entry into 2 fields: A number field (e.g: 1, 2, 3) and a unit field (e.g: hours, days, weeks, etc). If an ISO format is expected for this entry, enter the ISO-formatted text in the number field, and select "N/A" for the unit field.
+  * Sex: This is the sex of the subject, or if unknown, leave it empty. 
   * Species: This is the species of the subject. When users start typing to search for a species, SODA provides species suggestions based on the NCBI taxonomy.
   * Strain: This is the organism strain of the subject. 
   * RRID for strain: This is the Research Resource Identifier Identification (RRID) for the strain of the subject. SODA utilizes [Scicrunch](https://scicrunch.org/resources/Organisms/search) to identify the RRID of the strain users provide.  
