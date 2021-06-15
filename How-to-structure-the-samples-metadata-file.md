@@ -19,12 +19,12 @@ SODA helps you prepare the [samples metadata file](https://github.com/bvhpatel/S
 
   * Specimen type: This refers to the physical type of the specimen from which the data were extracted.
   * Specimen anatomical location: This is the organ, or sub-region of organ from which the data were extracted.
-  * Sex: This is the sex of the subject, or if unknown fill in with “Unknown”. 
+  * Sex: This is the sex of the subject, or if unknown, leave it empty. 
   * Species: This is the species of the subject. When users start typing to search for a species, SODA provides species suggestions based on the NCBI taxonomy.
   * Strain: This is the organism strain of the subject. 
   * RRID for strain: This is the Research Resource Identifier Identification (RRID) for the strain of the subject. SODA utilizes [Scicrunch](https://scicrunch.org/resources/Organisms/search) to identify the RRID of the strain users provide.  
   * Additional Fields (e.g. MINDS): Provide any additional fields that you would like to include in your subjects.xlsx file.
-  * Age: Age of the subject (e.g., hours, days, weeks, years old) or if unknown fill in with “Unknown”. For your convenience, SODA separates this entry into 2 fields: A number field (e.g: 1, 2, 3) and a unit field (e.g: hours, days, weeks, etc). If an ISO format is expected for this entry, enter the ISO-formatted text in the number field, and select "N/A" for the unit field.
+  * Age: Age of the subject (e.g., hours, days, weeks, years old) or if unknown, leave it empty. For your convenience, SODA separates this entry into 2 fields: A number field (e.g: 1, 2, 3) and a unit field (e.g: hours, days, weeks, etc). If an ISO format is expected for this entry, enter the ISO-formatted text in the number field, and select "N/A" for the unit field.
   * Age category: The age category that the subject belongs to. An search field with suggestions based on list derived from [UBERON life cycle stage](http://www.ontobee.org/ontology/catalog/UBERON?iri=http://purl.obolibrary.org/obo/UBERON_0000105) is provided in the interface for your convenience.
   * Age range (min): This is the minimal age (youngest) of the research subjects. The format for this field is numerical value + space + unit (spelled out).
   * Age range (max): This is the maximal age (oldest) of the research subjects. The format for this field is numerical value + space + unit (spelled out).
