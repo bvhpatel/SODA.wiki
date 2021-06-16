@@ -44,6 +44,10 @@
 
  [Create dataset_description.xlsx](Create-dataset_description.xlsx)
 
+ [Create subjects.xlsx](Create-subjects.xlsx)
+
+ [Create samples.xlsx](Create-samples.xlsx)
+
  [Download templates](Download-templates)
 
 ### Prepare Datasets
