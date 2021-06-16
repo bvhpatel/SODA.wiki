@@ -3,67 +3,60 @@
 Under this feature, SODA lets you quickly and accurately prepare the subjects metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve, NCBI Taxonomy, Scicrunch, and protocols.io to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-subjects-metadata-file) if you would like to learn about it.
 
 ## How to
-First, we suggest to add/edit your Airtable account and SPARC award(s) as instructed [here](Connect-your-Airtable-account-with-SODA) then confirm. 
+First, you will be asked a couple of preliminary questions about your subjects. Currently, there are 2 ways to start creating your subjects.xlsx file:
 
-The subsequent interface divides the dataset description file into five convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated (mandatory fields are marked with a start in the interface):
+**1. Start from scratch with SODA**
 
-* Dataset Info (high-level information about your dataset):
- 1. Name: Descriptive title for the dataset. Since this field should match exactly with your dataset on Pennsieve , SODA lets you select it from your list of Pennsieve datasets (see ["Connect to your Pennsieve account"](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Pennsieve-account) section). 
- 2. Description: Brief description of the study and the dataset. This is populated automatically from your dataset subtitle on Pennsieve for your convenience (see ["Add metadata to dataset"](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset) feature for adding a description). 
- 3. Keywords: A set of 3-5 keywords (other than those used in the name and description) that will help in searching your dataset once published
- 4. Number of subjects: The number of unique subjects in this dataset, should match the subjects metadata file. Must be greater or equal to 1. 
- 5. Number of samples: The number of unique samples in this dataset, should match the samples metadata file. Set to zero if there are no samples.
+**2. Continue working on an existing, locally-stored subjects.xlsx file**
 
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/dataset-info.gif" width="650">
-</p>
+If you start with:
 
-* Award Info (information about the contributors to your dataset)
+**(1)**: SODA will ask if you have a properly structured SPARC primary folder to import. This _primary_ folder should have all the subjects listed as sub-folders. You have the option to skip this step if you do not have a primary folder ready.
 
-1. SPARC Award: Select the SPARC award associated with your dataset
-2. Other funding sources: Specify other funding sources, if any. Hit 'Enter' on your keyboard after typing each. Leave empty if none.
-3. Acknowledgments: Specify any acknowledgments beyond funding and contributors. Leave empty if none.
+**OR**
 
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/award-info.gif" width="650">
-</p>
+**(2)**: You will be able to specify the location of the existing subjects file. Clicking "Confirm" after specifying the file path will load the information from the file onto SODA.
 
-* Contributor Info (information about the contributors to your dataset):
+After you answer all of the preliminary questions above, you will be able to add new subjects or edit/delete existing subjects (if any). If at least 1 subject is added, a table of subjects will be provided with each row containing a subject and the tasks associated with it (Edit/Delete). 
 
-   * Provide information about any contributor to the dataset. Note that the "Contributor" list is compiled from the SPARC Airtable sheet based on the SPARC award selected. Select one Contributor to get the ORCID ID, Contributor Affiliation, and Contributor Role populated automatically (if specified in the SPARC Airtable Sheet). Select "Other contributors" in the "Contributors" dropdown list if you'd like to enter a Contributor name manually (although we suggest entering them directly in the SPARC Airtable - restart SODA to see them in the list). 
-   * Check "Is Contact person?" if the contributor is a contact person for the dataset. At least one and only one of the contributors should be the contact person.
-   * Click "Add" to add the contributor to SODA's contributor table. Each contributor added to the table will be added to the dataset description file when it is generated.
+Clicking on "_Add a subject_" will prompt you to a form where you can add a new subject by entering information about it. The form contains the below fields with mandatory fields written in bold. 
 
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/contributor-info-1-1.gif" width="650">
-</p>
+* **subject id**: Lab-based schema for identifying each subject. This field should match the primary's sub-folder names. The subject_id must be unique.
 
-* Article(s) and protocol(s) (information about article(s) and protocol(s) related to this dataset):
+* Experimental Setup (Mandatory if available):
+ 1. pool id: If data is collected on multiple subjects at the same time include the identifier of the pool where the data file will be found. If this is included it should be the name of the top level folder inside primary. E.g: pool 1.
+ 2. experimental group: Experimental group subject is assigned to in research project. E.g: control. 
 
- 1. Link type: Select the nature of the link among 
-    * Protocol URL or DOI: URLs (if still private) / DOIs (if public) of protocols from protocols.io related to this dataset
-    * Originating Article DOI: DOIs of published articles that were generated from this dataset
-    * Additional links: URLs of additional resources used by this dataset (e.g., a link to a code repository)
- 2. Link: Enter the link
- 3. Link description: Optionally provide a short description of the link.
- 4. Click on "Add" to register a specified link to SODA's link table. All links and descriptions added to the table will be included in your dataset description file when it is generated.
+* Species Information (Mandatory if available):
+ 1. Sex: This is the sex of the subject, or if unknown, leave it empty. E.g: Female. 
+ 2. Species: This is the species of the subject. When users start typing to search for a species, SODA provides species suggestions based on the NCBI taxonomy. E.g: Rattus
+ 3. Strain: This is the organism strain of the subject. When users start typing to search for a strain, SODA provides strain suggestions based on the common strains observed from SPARC datasets. Once a strain is specified, the Research Resource Identifier Identification (RRID) of the strain will be automatically pulled out from [Scicrunch](https://scicrunch.org/resources/Organisms/search) by SODA.
+ 4. Exact age at the start of experiment: Age of the subject (e.g., hours, days, weeks, years old) or if unknown, leave it empty. For your convenience, SODA separates this entry into 2 fields: A number field (e.g: 1, 2, 3) and a unit field (e.g: hours, days, weeks, etc). If an ISO format is expected for this entry, enter the ISO-formatted text in the number field, and select "N/A" for the unit field.
 
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/link-info-1.gif" width="650">
-</p>
+**Optional details:** 
 
-* Completeness Info (information about potential relation with other dataset(s)):
+ 5. _Age category:_ The age category that the subject belongs to. An search field with suggestions based on list derived from [UBERON life cycle stage](http://www.ontobee.org/ontology/catalog/UBERON?iri=http://purl.obolibrary.org/obo/UBERON_0000105) is provided in the interface for your convenience.
+ 6. _Age range_: This is the minimal age (youngest) and the maximum age (oldest) of the research subjects. The format for these 2 fields is numerical value + space + unit (spelled out).
 
- 1. Completeness of dataset: Is the data set as uploaded complete or is it part of an ongoing study? Select "hasNext" to indicate that you expect more data on different subjects as a continuation of this study. Select “hasChildren” to indicate that you expect more data on the same subjects or samples derived from those subjects. Leave empty if none.
- 2. Parent dataset(s): If this is a part of a larger dataset, or references subjects or samples from a parent dataset, select the prior dataset. You need only the last dataset, not all datasets. If samples and subjects are from multiple parent datasets please select them all. Leave empty if none.
- 3. Title for a complete dataset: Give a provisional title for the entire dataset. Leave empty if not applicable.
+* Protocol Information (Optional):
 
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/completeness-info-1.gif" width="650">
-</p>
+ 1. _Protocol title on protocols.io_: This field refers to the title of the protocol within Protocols.io once the research protocol is uploaded to Protocols.io. In SODA, users can connect to their protocols.io account by clicking on "Help me with my protocol information" under the Protocol Information tab. An login interface will instruct users to sign in their account in the browser at [protocols.io](https://www.protocols.io/developers). An access token is required for automatic extraction of the protocol titles and links and can be easily obtained from the provided website once they are signed in. Once users successfully connect their account with with SODA, they can search in the input field for their protocol titles. 
 
-* After you complete all steps, click on "Generate" to generate your dataset description file. A warning message may show up if any mandatory fields are missing. You may decide to go back and address the issues or generate the file anyway (and address the issues later). 
+ 2. _Protocol.io links_: This refers to the Protocol.io URL for the protocol title. In SODA, when users select a protocol title in the previous field (Protocol title), the protocol location or link will be automatically filled out for this field.
+
+* Additional fields (Optional):
+
+ 1. _Handedness_: This refers to the preference of the subject to use the right or left hand, whenever applicable. 
+ 2. _Genotype_: This refers to the genetic makeup of genetically modified alleles in transgenic animals belonging to the same subject group. Note: Ignore this field if the RRID is already provided.
+ 3. _Reference atlas_: Enter here the reference atlas and organ.
+ 4. _Experimental log file name_: This is a file containing experimental records for each sample, whenever applicable.
+
+* Custom fields (Optional): 
+
+ Click "Add custom field" button to start adding a header for a field that is not a SPARC-standard subjects.xlsx field. You will have the option to add value for this field after it is created. Click on the "trash can" icon next to a field to delete a custom field.
 
 ## Notes
 
-* In the contributors' table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove one with the delete button.
+* In the subject table, click on the "pen" symbol next to a subject to edit information about an existing subject. 
+
+* If you wish to import information from an existing subject to a new subject, you have the option to do that by clicking "Add a subject", and specify an existing subject to copy information from.
