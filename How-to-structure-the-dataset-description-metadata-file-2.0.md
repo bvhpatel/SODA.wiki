@@ -17,10 +17,17 @@ SODA helps you prepare the [dataset description metadata file](https://github.co
   * **Funding**: Specify the number of your SPARC award (mandatory in the OT2OD0XXXXX format if you are a SPARC researcher) and other funding award if applicable (optional). If multiple award numbers are specified, each award number must be specified in a separate column. 
   * Acknowledgements: Acknowledgements beyond funding and contributors
   * **Number of subjects**: Number of unique subjects in this dataset, should match subjects metadata file.
+  * **Study purpose**: A description of the study purpose. This should be identical to the relevant section from your dataset's description on Pennsieve.
+  * **Study data collection**: A description of the study purpose. This should be identical to the relevant section from your dataset's description on Pennsieve.
+  * **Study primary conclusion**: A description of the study purpose. This should be identical to the relevant section from your dataset's description on Pennsieve.
+  * Study collection title: This is the collection your dataset will be a part of as selected on Pennsieve.
   * **Number of samples**: Number of unique samples in this dataset, should match samples metadata file. Set to zero if there are no samples.
   * **Contributors**: Name of any contributors to the dataset. These individuals need not have been authors on any publications describing the data, but should be acknowledged for their role in producing and publishing the dataset.  If more than one, add each contributor in a new column. For each contributor it is mandatory at least one affiliation, at least one role, and role as contact person.
   * **Contributor ORCID ID**: This is the contributor's ORCID ID number. If you do not have one, you can sign up for one at [https://orcid.org](https://orcid.org). It must be in the format "ht<span>tps://</span>orcid.org/xxxx-xxxx-xxxx-xxxx". It is not mandatory but highly recommended.
   * **Contributor Affiliation**: Institutional affiliation for contributors. A [ror ID](https://ror.org) in the "ht<span>tps://</span>ror.org/xxxxxxxxx" format could be provided if available. If multiple affiliations, each must be semi-colon separated in a single cell.
   * **Contributor Role**: Role(s) of the contributor. It must one of the following roles provided by the Data Cite schema: PrincipleInvestigator, Creator, CoInvestigator, CorrespondingAuthor, DataCollector, DataCurator, DataManager, Distributor, Editor, Producer, ProjectLeader, ProjectManager, ProjectMember, RelatedPerson, Researcher, ResearchGroup, Sponsor, Supervisor, WorkPackageLeader, Other. The definition of each of these roles is provided in the [document here](https://schema.datacite.org/meta/kernel-4.3/). The role "CorrespondingAuthor" must be provided for the person marked as "Yes" for the person who will serve as the primary contact of the dataset (this is done automatically in SODA). If more than one role is to be specified for a contributor, each must be comma-separated in a single cell.
-
+  * **Identifier description**: A short description of an related identifier. Multiple identifiers must be split into individual columns. 
+  * **Relation type**: A prespecified list of relations for common identifiers used in SPARC datasets. The value in this field must be read as the 'relationship that this dataset has to the specified identifier'
+  * **Identifier**: Specify your actual identifier. This can be web links to repositories, protocols or papers(DOI).
+  * **Identifier type**: This will state whether your identifier is a 'URL' or 'DOI' item. Use one of those two items to reference the type of identifier
   
