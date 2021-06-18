@@ -8,7 +8,7 @@ SODA helps you prepare the [dataset description metadata file](https://github.co
 
 * Location in the dataset: The dataset_description file must be included in the high-level dataset folder.
 
-* Content: The "Metadata element" and "Value" columns are mandatory as well as the "Definition" and "Example" columns, which should remain unchanged. Some of the "Metadata element" are mandatory (highlighted in bold below) for all datasets and must be provided at least one "Value". If more than one "Value" is to be provided (for instance multiple "Contributors") for a "Metadata Item", each subsequent value column must be named "Value 2", "Value 3", "Value 4", and so forth.
+* Content: The "Metadata element" and "Value" columns are mandatory as well as the "Definition" and "Example" columns, which should remain unchanged. Some of the "Metadata element" are mandatory (highlighted in bold below) for all datasets and must be provided at least one "Value". The mandatory items in the dataset_description file are marked in green while the optional items are marked in yellow. If more than one "Value" is to be provided (for instance multiple "Contributors") for a "Metadata Item", each subsequent value column must be named "Value 2", "Value 3", "Value 4", and so forth.
 
   * **Type**: The type of data present in this dataset. This should be either 'experimental' or 'computational' depending on your study. 
   * **Name**: Descriptive title for the dataset. This field should match exactly with your dataset name on Pennsieve. 
