@@ -24,37 +24,37 @@ If you start with:
 
 You will be able to add new subjects or edit/delete existing subjects (if any). If at least 1 subject is added, a table of subjects will be provided with each row containing a subject and the tasks associated with it (Edit/Delete). 
 
-Clicking on "_Add a subject_" will prompt you to a form where you can add a new subject by entering information about it. The form contains the below fields with mandatory fields written in bold. 
+Clicking on "_Add a subject_" will prompt you to a form where you can add a new subject by entering information about it. The form contains the below fields with mandatory fields written in bold and optional fields in italic. 
 
 * **subject id**: Lab-based schema for identifying each subject. This field should match the primary's sub-folder names. The subject_id must be unique.
 
 * Experimental Setup (Mandatory if available):
- > 1. pool id: If data is collected on multiple subjects at the same time include the identifier of the pool where the data file will be found. If this is included it should be the name of the top level folder inside primary. E.g: pool 1.
->  2. experimental group: Experimental group subject is assigned to in research project. E.g: control. 
+  * pool id: If data is collected on multiple subjects at the same time include the identifier of the pool where the data file will be found. If this is included it should be the name of the top level folder inside primary. E.g: pool 1.
+  * experimental group: Experimental group subject is assigned to in research project. E.g: control. 
 
 * Species Information (Mandatory if available):
- > 1. Sex: This is the sex of the subject, or if unknown, leave it empty. E.g: Female. 
->  2. Species: This is the species of the subject. When users start typing to search for a species, SODA provides species suggestions based on the NCBI taxonomy. E.g: Rattus
->  3. Strain: This is the organism strain of the subject. When users start typing to search for a strain, SODA provides strain suggestions based on the common strains observed from SPARC datasets. Once a strain is specified, the Research Resource Identifier Identification (RRID) of the strain will be automatically pulled out from [Scicrunch](https://scicrunch.org/resources/Organisms/search) by SODA.
->  4. Exact age at the start of experiment: Age of the subject (e.g., hours, days, weeks, years old) or if unknown, leave it empty. For your convenience, SODA separates this entry into 2 fields: A number field (e.g: 1, 2, 3) and a unit field (e.g: hours, days, weeks, etc). If an ISO format is expected for this entry, enter the ISO-formatted text in the number field, and select "N/A" for the unit field.
+  * Sex: This is the sex of the subject, or if unknown, leave it empty. E.g: Female. 
+  * Species: This is the species of the subject. When users start typing to search for a species, SODA provides species suggestions based on the NCBI taxonomy. E.g: Rattus
+  * Strain: This is the organism strain of the subject. When users start typing to search for a strain, SODA provides strain suggestions based on the common strains observed from SPARC datasets. Once a strain is specified, the Research Resource Identifier Identification (RRID) of the strain will be automatically pulled out from [Scicrunch](https://scicrunch.org/resources/Organisms/search) by SODA.
+  * Exact age at the start of experiment: Age of the subject (e.g., hours, days, weeks, years old) or if unknown, leave it empty. For your convenience, SODA separates this entry into 2 fields: A number field (e.g: 1, 2, 3) and a unit field (e.g: hours, days, weeks, etc). If an ISO format is expected for this entry, enter the ISO-formatted text in the number field, and select "N/A" for the unit field.
 
-**Optional details:** 
+* Optional details:
 
->  5. _Age category:_ The age category that the subject belongs to. An search field with suggestions based on list derived from [UBERON life cycle stage](http://www.ontobee.org/ontology/catalog/UBERON?iri=http://purl.obolibrary.org/obo/UBERON_0000105) is provided in the interface for your convenience.
->  6. _Age range_: This is the minimal age (youngest) and the maximum age (oldest) of the research subjects. The format for these 2 fields is numerical value + space + unit (spelled out).
+  * _Age category:_ The age category that the subject belongs to. An search field with suggestions based on list derived from [UBERON life cycle stage](http://www.ontobee.org/ontology/catalog/UBERON?iri=http://purl.obolibrary.org/obo/UBERON_0000105) is provided in the interface for your convenience.
+  * _Age range_: This is the minimal age (youngest) and the maximum age (oldest) of the research subjects. The format for these 2 fields is numerical value + space + unit (spelled out).
 
 * Protocol Information (Optional):
 
- > 1. _Protocol title on protocols.io_: This field refers to the title of the protocol within Protocols.io once the research protocol is uploaded to Protocols.io. In SODA, users can connect to their protocols.io account by clicking on "Help me with my protocol information" under the Protocol Information tab. An login interface will instruct users to sign in their account in the browser at [protocols.io](https://www.protocols.io/developers). An access token is required for automatic extraction of the protocol titles and links and can be easily obtained from the provided website once they are signed in. Once users successfully connect their account with with SODA, they can search in the input field for their protocol titles. 
+  * _Protocol title on protocols.io_: This field refers to the title of the protocol within Protocols.io once the research protocol is uploaded to Protocols.io. In SODA, users can connect to their protocols.io account by clicking on "Help me with my protocol information" under the Protocol Information tab. An login interface will instruct users to sign in their account in the browser at [protocols.io](https://www.protocols.io/developers). An access token is required for automatic extraction of the protocol titles and links and can be easily obtained from the provided website once they are signed in. Once users successfully connect their account with with SODA, they can search in the input field for their protocol titles. 
 
->  2. _Protocol.io links_: This refers to the Protocol.io URL for the protocol title. In SODA, when users select a protocol title in the previous field (Protocol title), the protocol location or link will be automatically filled out for this field.
+  * _Protocol.io links_: This refers to the Protocol.io URL for the protocol title. In SODA, when users select a protocol title in the previous field (Protocol title), the protocol location or link will be automatically filled out for this field.
 
 * Additional fields (Optional):
 
- > 1. _Handedness_: This refers to the preference of the subject to use the right or left hand, whenever applicable. 
->  2. _Genotype_: This refers to the genetic makeup of genetically modified alleles in transgenic animals belonging to the same subject group. Note: Ignore this field if the RRID is already provided.
->  3. _Reference atlas_: Enter here the reference atlas and organ.
->  4. _Experimental log file name_: This is a file containing experimental records for each sample, whenever applicable.
+  * _Handedness_: This refers to the preference of the subject to use the right or left hand, whenever applicable. 
+  * _Genotype_: This refers to the genetic makeup of genetically modified alleles in transgenic animals belonging to the same subject group. Note: Ignore this field if the RRID is already provided.
+  * _Reference atlas_: Enter here the reference atlas and organ.
+  * _Experimental log file name_: This is a file containing experimental records for each sample, whenever applicable.
 
 * Custom fields (Optional): 
 
@@ -62,7 +62,7 @@ Clicking on "_Add a subject_" will prompt you to a form where you can add a new 
 
 ## Notes
 
-* SODA will ask if you have a properly structured SPARC primary folder to import. This _primary_ folder should have all the subjects listed as sub-folders. You have the option to skip this step if you do not have a primary folder ready.
+* If you have a properly structured SPARC _primary_ folder to import, you can choose to import it specified under the table of subjects after you enter Step 2. 
 
 * In the subject table, click on the "pen" symbol next to a subject to edit information about an existing subject. 
 
