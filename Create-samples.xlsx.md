@@ -65,7 +65,7 @@ Clicking on "_Add a sample_" will prompt you to a form where you can add a new s
 
 ## Notes
 
-* If you have a properly structured SPARC _primary_ folder to import, you can choose to import it specified under the table of samples after you enter Step 2.  
+* If you have a properly structured SPARC _primary_ folder to import, you can choose to import it specified under the table of samples after you enter Step 2. SODA will extract the subject ID(s) and sample ID(s) onto the table of samples for your edits. 
 
 * In the sample table, click on the "pen" symbol next to a sample to edit information about an existing sample. 
 
