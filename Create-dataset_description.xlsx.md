@@ -8,7 +8,7 @@ First, we suggest to add/edit your Airtable account and SPARC award(s) as instru
 The subsequent interface divides the dataset description file into five convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated (mandatory fields are marked with a start in the interface):
 
 * Dataset Info (high-level information about your dataset):
- 1. Name: Descriptive title for the dataset. Since this field should match exactly with your dataset on Pennsieve , SODA lets you select it from your list of Pennsieve datasets (see ["Connect to your Pennsieve account"](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Pennsieve-account) section). 
+ 1. Name: Descriptive title for the dataset. Since this field should match exactly with your dataset on Pennsieve, SODA lets you select it from your list of Pennsieve datasets (see ["Connect to your Pennsieve account"](https://github.com/bvhpatel/SODA/wiki/Connect-to-your-Pennsieve-account-with-SODA) section). 
  2. Description: Brief description of the study and the dataset. This is populated automatically from your dataset subtitle on Pennsieve for your convenience (see ["Add metadata to dataset"](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset) feature for adding a description). 
  3. Keywords: A set of 3-5 keywords (other than those used in the name and description) that will help in searching your dataset once published
  4. Number of subjects: The number of unique subjects in this dataset, should match the subjects metadata file. Must be greater or equal to 1. 
