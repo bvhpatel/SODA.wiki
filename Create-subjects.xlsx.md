@@ -22,7 +22,7 @@ If you start with:
 
 **Step 2:** 
 
-You will be able to add new subjects or edit/delete existing subjects (if any). If at least 1 subject is added, a table of subjects will be provided with each row containing a subject and the tasks associated with it (Edit/Delete). 
+You will be able to add new subjects or edit/delete existing subjects (if any). If at least 1 subject is added, a table of subjects will be provided with each row containing a subject and the tasks associated with it (Edit/Copy/Delete). You can copy information from a subject to another subject by clicking on the "Copy" icon and provide a new subject id.
 
 Clicking on "_Add a subject_" will prompt you to a form where you can add a new subject by entering information about it. The form contains the below fields with mandatory fields written in bold and optional fields in italic. 
 
