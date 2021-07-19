@@ -26,15 +26,11 @@ The subsequent interface divides the dataset description file into six convenien
  1. Name: Descriptive title for the dataset. This field should match exactly with your dataset on Pennsieve. To select a dataset from Pennsieve, click on the "Help me select my dataset from Pennsieve" and you can select it from your list of Pennsieve datasets (to create a new Pennsieve dataset, see ["Create a new dataset"](https://github.com/bvhpatel/SODA/wiki/Create-a-new-dataset) section). 
  2. Description: Brief description of the study and the dataset. If you select a dataset from Pennsieve, this will be populated automatically from your dataset subtitle on Pennsieve for your convenience (see ["Add metadata to dataset"](https://github.com/bvhpatel/SODA/wiki/Add-metadata-to-dataset) feature for adding a description). 
 
-* **StudyInformation** (high-level information about the study of your dataset):
+* **Study Information** (high-level information about the study of your dataset):
 
  1. Keywords: A set of 3-5 keywords (other than those used in the name and description) that will help in searching your dataset once published
  2. Number of subjects: The number of unique subjects in this dataset, should match the subjects metadata file. Must be greater or equal to 1. 
  3. Number of samples: The number of unique samples in this dataset, should match the samples metadata file. Set to zero if there are no samples.
-
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/dataset-info.gif" width="650">
-</p>
 
 * **Award and Contributor Information** (information about your SPARC award and the contributors to your dataset)
 
@@ -42,14 +38,10 @@ The subsequent interface divides the dataset description file into six convenien
 
 2. Contributor Information (information about the contributors to your dataset): Click "Add a contributor" to start adding contributors to your dataset description file.  
 
-   * Provide information about any contributor to the dataset. Note that the "Contributor" list is compiled from the SPARC Airtable sheet based on the SPARC award selected. Select one Contributor to get the ORCID ID, Contributor Affiliation, and Contributor Role populated automatically (if specified in the SPARC Airtable Sheet). Select "I want to add a contributor not listed above" in the footer of the popup if you'd like to enter a Contributor name manually (although we suggest entering them directly in the SPARC Airtable - restart SODA to see them in the list). 
+   * Provide information about any contributor to the dataset. Note that the "Contributor" list is compiled from the SPARC Airtable sheet based on the SPARC award selected. Select one Contributor to get the ORCID ID, Contributor Affiliation, and Contributor Role populated automatically (if specified in the SPARC Airtable Sheet). Select "I want to add a contributor not listed above" in the footer of the popup if you'd like to enter a Contributor name manually (although we suggest entering them directly in the SPARC Airtable). 
+
    * Check "Is Contact person?" if the contributor is a contact person for the dataset. At least one and only one of the contributors should be the contact person.
    * Click "Add" to add the contributor to SODA's contributor table. Each contributor added to the table will be added to the dataset description file when it is generated.
-
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/contributor-info-1-1.gif" width="650">
-</p>
-
 
 * **Protocol Information** (information about protocol(s) related to this dataset)
 
@@ -65,10 +57,6 @@ Click on "Add a protocol" to start adding protocol information related to your d
  2. Parent dataset(s): If this is a part of a larger dataset, or references subjects or samples from a parent dataset, select the prior dataset. You need only the last dataset, not all datasets. If samples and subjects are from multiple parent datasets please select them all. Leave empty if none.
  3. Title for a complete dataset: Give a provisional title for the entire dataset. Leave empty if not applicable.
 
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/completeness-info-1.gif" width="650">
-</p>
-
 * _Additional Information_
 
 1. Other funding sources: Specify other funding sources, if any. Hit 'Enter' on your keyboard after typing each. Leave empty if none.
@@ -83,10 +71,6 @@ Click on "Add a protocol" to start adding protocol information related to your d
     2. Link: Enter the link
     3. Link description: Optionally provide a short description of the link.
     4. Click on "Add" to register a specified link to SODA's link table. All links and descriptions added to the table will be included in your dataset description file when it is generated.
-
-<p align="center">
-<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-metadata/Dataset_description/link-info-1.gif" width="650">
-</p>
 
 * After you complete all steps, click on "Generate" to generate your dataset description file. A warning message may show up if any mandatory fields are missing. You may decide to go back and address the issues or generate the file anyway (and address the issues later). 
 
