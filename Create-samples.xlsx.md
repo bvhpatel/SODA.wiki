@@ -21,7 +21,7 @@ If you start with:
 
 **Step 2:** 
 
-You will be able to add new samples or edit/delete existing samples (if any). If at least 1 sample is added, a table of samples will be provided with each row containing a subject, its sample, and the tasks associated with it (Edit/Delete). 
+You will be able to add new samples or edit/delete existing samples (if any). If at least 1 sample is added, a table of samples will be provided with each row containing a subject, its sample, and the tasks associated with it (Edit/Copy/Delete). You can copy information from a sample to another sample by clicking on the "Copy" icon and provide a new sample ID and the subject ID it belongs to.
 
 Clicking on "_Add a sample_" will prompt you to a form where you can add a new sample by entering information about it. The form contains the below fields with mandatory fields written in bold. 
 
