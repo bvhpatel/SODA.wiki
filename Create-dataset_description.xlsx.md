@@ -51,13 +51,13 @@ Click on "Add a protocol" to start adding protocol information related to your d
 
 2. Protocol description: Optionally provide a short description of the protocol link.
 
-* _Completeness Information_ (information about potential relation with other dataset(s))
+* _Completeness Information (Optional) (information about potential relation with other dataset(s))_
 
 1. Completeness of dataset: Is the data set as uploaded complete or is it part of an ongoing study? Select "hasNext" to indicate that you expect more data on different subjects as a continuation of this study. Select “hasChildren” to indicate that you expect more data on the same subjects or samples derived from those subjects. Leave empty if none.
  2. Parent dataset(s): If this is a part of a larger dataset, or references subjects or samples from a parent dataset, select the prior dataset. You need only the last dataset, not all datasets. If samples and subjects are from multiple parent datasets please select them all. Leave empty if none.
  3. Title for a complete dataset: Give a provisional title for the entire dataset. Leave empty if not applicable.
 
-* _Additional Information_
+* _Additional Information (Optional)_ 
 
 1. Other funding sources: Specify other funding sources, if any. Hit 'Enter' on your keyboard after typing each. Leave empty if none.
 
