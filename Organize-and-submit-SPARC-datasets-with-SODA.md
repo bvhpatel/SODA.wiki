@@ -23,8 +23,8 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 - [ ] B1. Prepare protocol on protocols.io following the [instructions provided here](https://sparc.science/help/1slXZSS2XtTYQsdY6mEJi5)
 - [ ] B2. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/create-submission.xlsx)
 - [ ] B3. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/create-dataset_description.xlsx)
-- [ ] B4. Prepare subjects file ([download template](https://github.com/bvhpatel/SODA/wiki/Download-templates) in SODA, more support will be available in SODA soon - note: required only if your study includes subjects)
-- [ ] B5. Prepare samples file ([download template](https://github.com/bvhpatel/SODA/wiki/Download-templates), more support will be available in SODA soon - note: required only if your study includes samples)
+- [ ] B4. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
+- [ ] B5. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
 
 ### C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
 - [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Pennsieve](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
