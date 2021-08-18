@@ -42,7 +42,7 @@ Your dataset may require additional people or teams to be given permission to ac
 
 #### A5. [Add a subtitle](https://github.com/bvhpatel/SODA/wiki/add-edit-subtitle)
 
-All SPARC datasets must have the following metadata on Pennsieve: subtitle, description, banner image, and license. This interface allows you to easily add a subtitle to your dataset. This subtitle will become the short description visible immediately under the title of your dataset once it is published.
+The subtitle will become the short description visible immediately under the title of your dataset once it is published.
 
 You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. In the textbox, add two or three sentences (limit of 256 characters) that describe the content of your dataset such that it is possible to differentiate it from other datasets.
 
@@ -50,8 +50,29 @@ You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to a
   <img src="https://i.ibb.co/JFtVTDP/image.png" width="70%" >
 </p>
 
-- [ ] A6. [Add a description](https://github.com/bvhpatel/SODA/wiki/add-edit-description)
-- [ ] A7. [Upload a banner image](https://github.com/bvhpatel/SODA/wiki/Upload-a-banner-image)
+#### A6. [Add a description](https://github.com/bvhpatel/SODA/wiki/add-edit-description)
+
+You can use the feature `Add/edit description` under the `Manage Datasets` tab to accomplish add a description to your dataset. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. In the textbox, provide a detailed description of your dataset. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
+
+<p align="center">
+  <img src="https://i.ibb.co/3SYsQcK/image.png" width="70%" >
+</p>
+
+*** A7. [Upload a banner image](https://github.com/bvhpatel/SODA/wiki/Upload-a-banner-image)
+
+You can use the feature `Upload a banner image` under the `Manage Datasets` tab to accomplish add a banner image to your dataset. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. 
+
+1. Click on "Edit banner image"
+2. Click on "Import image" in the new pop-up window.
+3. Select the image file you want to use as a banner image.
+4. Crop the file as desired. Note that all banner images must be square, have a minimum display size of 512x512 px (1024x1024 px preferred), and have a maximum file size of 5 MB.
+5. Click on "Save changes".
+
+<p align="center">
+  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Manage-datasets/Add-metadata/banner-image.gif" width="650">
+  </img>
+</p> 
+
 - [ ] A8.  [Assign a license](https://github.com/bvhpatel/SODA/wiki/Assign-a-license)
 
 ### B. Prepare SPARC Metadata Files (under the Prepare Metadata tab of the Free Form Mode)
