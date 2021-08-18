@@ -3,13 +3,53 @@
 This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the Free Form Mode features. All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. The list below contains exact instructions on what you need to do in the SODA UI to complete all of the above tasks.
 
 ### A. Prepare Dataset on Pennsieve (under the Manage Datasets tab of the Free Form Mode)
-- A1. [Connect your Pennsieve account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-your-Pennsieve-account-with-SODA). This is only required the first time you use SODA. This step will be automatically requested from you when you start SODA for the first time. You can also trigger this step manually by clicking the edit button at the `current account` step in SODA. 
-  
-  * text here
-- [ ] A2. [Create a new dataset](https://github.com/bvhpatel/SODA/wiki/Create-a-new-dataset) 
-- [ ] A3. [Make PI of the SPARC award the owner of the dataset](https://github.com/bvhpatel/SODA/wiki/Make-pi-owner-of-dataset)
-- [ ] A4. [Give access to other members/teams who may need to contribute to the dataset](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions) (note: optional)
-- [ ] A5. [Add a subtitle](https://github.com/bvhpatel/SODA/wiki/add-edit-subtitle)
+
+#### A1. [Connect your Pennsieve account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-your-Pennsieve-account-with-SODA). 
+
+This is only required the first time you use SODA. This step will be automatically requested from you when you start SODA for the first time. You can also trigger this step manually by clicking the edit (pencil icon) button at the `current account` field in SODA. 
+<p align="center">
+  <img src="https://i.ibb.co/NCHPt4z/image.png" >
+</p>
+
+#### A2. [Create a new dataset](https://github.com/bvhpatel/SODA/wiki/Create-a-new-dataset) 
+
+To create a new dataset on Pennsieve, use the `Create a new dataset` option under `Free Form Mode > Manage Datasets`.
+<p align="center">
+  <img src="https://i.ibb.co/BgV8Lvv/image.png" width="70%" >
+</p>
+
+You can then confirm your details in the account step and type out the name of the dataset you want to create on Pennsieve. 
+
+<p align="center">
+  <img src="https://i.ibb.co/GsTQqPh/image.png" width="70%" >
+</p>
+
+#### A3. [Make PI of the SPARC award the owner of the dataset](https://github.com/bvhpatel/SODA/wiki/Make-pi-owner-of-dataset)
+
+Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`
+
+<p align="center">
+  <img src="https://i.ibb.co/tCGrjVG/image.png" width="70%" >
+</p>
+
+#### A4. [Give access to other members/teams who may need to contribute to the dataset](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions) (note: optional)
+
+Your dataset may require additional people or teams to be given permission to access the dataset. You can use the feature `Add/edit permissions` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. To learn more about the types of permissions and their restrictions, click [here](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions).
+
+<p align="center">
+  <img src="https://i.ibb.co/0J1nC1t/image.png" width="70%" >
+</p>
+
+#### A5. [Add a subtitle](https://github.com/bvhpatel/SODA/wiki/add-edit-subtitle)
+
+All SPARC datasets must have the following metadata on Pennsieve: subtitle, description, banner image, and license. This interface allows you to easily add a subtitle to your dataset. This subtitle will become the short description visible immediately under the title of your dataset once it is published.
+
+You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. In the textbox, add two or three sentences (limit of 256 characters) that describe the content of your dataset such that it is possible to differentiate it from other datasets.
+
+<p align="center">
+  <img src="https://i.ibb.co/JFtVTDP/image.png" width="70%" >
+</p>
+
 - [ ] A6. [Add a description](https://github.com/bvhpatel/SODA/wiki/add-edit-description)
 - [ ] A7. [Upload a banner image](https://github.com/bvhpatel/SODA/wiki/Upload-a-banner-image)
 - [ ] A8.  [Assign a license](https://github.com/bvhpatel/SODA/wiki/Assign-a-license)
