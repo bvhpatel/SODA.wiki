@@ -1,15 +1,15 @@
 This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the Free Form Mode features. All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. The list below contains exact instructions on what you need to do in the SODA UI to complete all of the above tasks.
 
-### A. Prepare Dataset on Pennsieve (under the Manage Datasets tab of the Free Form Mode)
+## A. Prepare Dataset on Pennsieve (under the Manage Datasets tab of the Free Form Mode)
 
-#### A1. [Connect your Pennsieve account with SODA](https://github.com/bvhpatel/SODA/wiki/Connect-your-Pennsieve-account-with-SODA). 
+### A1. Connect your Pennsieve account with SODA
 
 This is only required the first time you use SODA. This step will be automatically requested from you when you start SODA for the first time. You can also trigger this step manually by clicking the edit (pencil icon) button at the `current account` field in SODA. 
 <p align="center">
   <img src="https://i.ibb.co/NCHPt4z/image.png" >
 </p>
 
-#### A2. [Create a new dataset](https://github.com/bvhpatel/SODA/wiki/Create-a-new-dataset) 
+### A2. Create a new dataset
 
 To create a new dataset on Pennsieve, use the `Create a new dataset` option under `Free Form Mode > Manage Datasets`.
 <p align="center">
@@ -22,7 +22,7 @@ You can then confirm your details in the account step and type out the name of t
   <img src="https://i.ibb.co/GsTQqPh/image.png" width="70%" >
 </p>
 
-#### A3. [Make PI of the SPARC award the owner of the dataset](https://github.com/bvhpatel/SODA/wiki/Make-pi-owner-of-dataset)
+### A3. Make PI of the SPARC award the owner of the dataset
 
 Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`
 
@@ -30,7 +30,7 @@ Your dataset will require the PI of your award to be the owner of the dataset. Y
   <img src="https://i.ibb.co/tCGrjVG/image.png" width="70%" >
 </p>
 
-#### A4. [Give access to other members/teams who may need to contribute to the dataset](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions) (note: optional)
+### A4. Give access to other members/teams who may need to contribute to the dataset
 
 Your dataset may require additional people or teams to be given permission to access the dataset. You can use the feature `Add/edit permissions` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. To learn more about the types of permissions and their restrictions, click [here](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions).
 
@@ -38,7 +38,7 @@ Your dataset may require additional people or teams to be given permission to ac
   <img src="https://i.ibb.co/0J1nC1t/image.png" width="70%" >
 </p>
 
-#### A5. [Add a subtitle](https://github.com/bvhpatel/SODA/wiki/add-edit-subtitle)
+### A5. Add a subtitle
 
 The subtitle will become the short description visible immediately under the title of your dataset once it is published.
 
@@ -48,7 +48,7 @@ You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to a
   <img src="https://i.ibb.co/JFtVTDP/image.png" width="70%" >
 </p>
 
-#### A6. [Add a description](https://github.com/bvhpatel/SODA/wiki/add-edit-description)
+### A6. Add a description
 
 You can use the feature `Add/edit description` under the `Manage Datasets` tab to accomplish add a description to your dataset. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. In the textbox, provide a detailed description of your dataset. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
 
@@ -56,7 +56,7 @@ You can use the feature `Add/edit description` under the `Manage Datasets` tab t
   <img src="https://i.ibb.co/3SYsQcK/image.png" width="70%" >
 </p>
 
-#### A7. [Upload a banner image](https://github.com/bvhpatel/SODA/wiki/Upload-a-banner-image)
+### A7. Upload a banner image
 
 You can use the feature `Upload a banner image` under the `Manage Datasets` tab to accomplish add a banner image to your dataset. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. 
 
@@ -71,7 +71,7 @@ You can use the feature `Upload a banner image` under the `Manage Datasets` tab 
   </img>
 </p> 
 
-#### A8.  [Assign a license](https://github.com/bvhpatel/SODA/wiki/Assign-a-license)
+### A8. Assign a license
 
 You will need to assign the Creative Commons Attribution (CC-BY) License to your dataset, which is mandatory for all SPARC datasets. 
 
@@ -82,9 +82,9 @@ You can use the feature `Assign a license` under the `Manage Datasets` tab to ac
   </img>
 </p> 
 
-### B. Prepare SPARC Metadata Files (under the Prepare Metadata tab of the Free Form Mode)
+## B. Prepare SPARC Metadata Files (under the Prepare Metadata tab of the Free Form Mode)
 
-#### B1. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/create-submission.xlsx)
+### B1. Prepare submission file
 
 You can use the feature `Create submission.xlsx` under the `Prepare Metadata` tab to accomplish this task. 
 
@@ -131,7 +131,7 @@ You can then select the `milestone(s)` and `completion date` you wish to include
 
 Click on the `Generate` button and select where you want to store the submission.xlsx file on your computer. You may include this file when organizing your dataset in the later steps.
 
-#### B2. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/create-dataset_description.xlsx)
+### B2. Prepare dataset description file
 
 You can find this feature under `Create dataset_description.xlsx` under the `Prepare Metadata` tab. 
 
@@ -162,7 +162,7 @@ After the loading process is complete, you can click on `Add a contributor` and 
 
 You can then fill out the other fields in this interface and click on the `Generate` button to create the dataset_description.xlsx file on your computer.
 
-#### B3. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
+### B3. Prepare subjects file
 
 You can find this feature under `Create subjects.xlsx` under the `Prepare Metadata` tab. 
 
@@ -199,7 +199,7 @@ In the subject table, click on the "pen" <img src="https://i.ibb.co/RzDL343/imag
 
 You can then click on the `Generate` button to create the subjects.xlsx file on your computer.
 
-#### B4. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
+### B4. Prepare samples file
 
 You can find this feature under `Create samples.xlsx` under the `Prepare Metadata` tab. 
 
@@ -215,9 +215,9 @@ You can copy information from a sample to another sample by clicking on the "Cop
 
 In the samples table, click on the "pen" <img src="https://i.ibb.co/RzDL343/image.png" alt="image" border="0"> symbol next to a sample to edit information about an existing sample.
 
-### C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
+## C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
 
-#### Background
+### Background
 
 All SPARC datasets must follow the top-level SPARC folder structure imposed by the [SPARC Dataset Structure](https://docs.google.com/presentation/d/1EQPn1FmANpPsFt3CguU-JOQVMMlJsNXluQAK_gb2qVg/edit#slide=id.p1). This top-level folder structure is shown in the figure below. If your data organization doesn't follow this structure inherently, you can create it virtually with SODA and then generate it directly on Pennsieve. 
 
@@ -235,11 +235,11 @@ You can use the feature `Organize dataset` under the `Prepare Datasets` tab to a
   </img>
 </p>
 
-#### Step 1: Getting Started
+### Step 1: Getting Started
 
 Click on `Prepare a new dataset`. This option is used to start organizing and curating a new dataset. SODA will take you step-by-step through the curation process to organize your dataset, adding your metadata files, and generating your dataset onto Pennsieve.
 
-#### Step 2: Specify high level folders
+### Step 2: Specify high level folders
 
 Select the high-level folder(s) to be included in your dataset. Refer to the description provided in the figure here about the content of each folder to determine which folder you need for your dataset. A high-level folder can only be included from Step 2 and removed from Step 3. You can always come back to this step to include more folders. 
 
@@ -247,7 +247,7 @@ Select the high-level folder(s) to be included in your dataset. Refer to the des
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/high-level-folders-1.gif" width="650">
 </p>
 
-#### Step 3: Structure dataset files
+### Step 3: Structure dataset files
 
 Virtually structure your dataset using this interface as if you were organizing it on your computer but without actually modifying any local files. All your requested actions (files to be included, folders to be created, metadata information to be added, etc.) will be registered by SODA and only implemented when the dataset is generated during Step 6. 
 
@@ -270,7 +270,7 @@ Virtually structure your dataset using this interface as if you were organizing 
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part2-files.gif" width="650">
 </p>
 
-#### Step 4: Specify high level metadata files
+### Step 4: Specify high level metadata files
 
 Click on the applicable panel to include the high-level metadata files of your choice. Note that submission, dataset_description, and subjects files are mandatory for all datasets while the others are optional. 
 
@@ -278,7 +278,7 @@ Click on the applicable panel to include the high-level metadata files of your c
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step4-metadata-files.gif" width="650">
 </p>
 
-#### Step 5: Request manifest files
+### Step 5: Request manifest files
 
 To generate and include the mandatory manifest files automatically, simply toggle the option to "Yes". Note that any existing manifest files at the target location for generating the dataset will be replaced.
 
@@ -287,7 +287,7 @@ To generate and include the mandatory manifest files automatically, simply toggl
   </img>
 </p>
 
-#### Step 6: Generate dataset
+### Step 6: Generate dataset
 
 Click on the `Generate directly on Pennsieve option` and confirm your account.
 
@@ -304,7 +304,7 @@ Select `I want to generate on an existing dataset`. In the next field, click on 
 
 Let SODA know how to handle any existing files/folders specified in your dataset that may already exist on the selected Pennsieve dataset. You can use the `Replace` option for both since it is an empty dataset.
 
-#### Step 7: Preview dataset
+### Step 7: Preview dataset
 
 This step serves as a confirmation page before SODA generates your dataset. You can preview your dataset organization with specified SPARC metadata files and specified dataset generate options. This is how your dataset will look once it is generated either on Pennsieve or locally on your computer. To edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the associated section for edits.
 
