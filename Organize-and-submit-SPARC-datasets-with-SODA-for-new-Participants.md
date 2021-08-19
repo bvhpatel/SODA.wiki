@@ -58,7 +58,7 @@ You can use the feature `Add/edit description` under the `Manage Datasets` tab t
   <img src="https://i.ibb.co/3SYsQcK/image.png" width="70%" >
 </p>
 
-*** A7. [Upload a banner image](https://github.com/bvhpatel/SODA/wiki/Upload-a-banner-image)
+#### A7. [Upload a banner image](https://github.com/bvhpatel/SODA/wiki/Upload-a-banner-image)
 
 You can use the feature `Upload a banner image` under the `Manage Datasets` tab to accomplish add a banner image to your dataset. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. 
 
@@ -73,11 +73,57 @@ You can use the feature `Upload a banner image` under the `Manage Datasets` tab 
   </img>
 </p> 
 
-- [ ] A8.  [Assign a license](https://github.com/bvhpatel/SODA/wiki/Assign-a-license)
+#### A8.  [Assign a license](https://github.com/bvhpatel/SODA/wiki/Assign-a-license)
+
+You will need to assign the Creative Commons Attribution (CC-BY) License to your dataset, which is mandatory for all SPARC datasets. 
+
+You can use the feature `Assign a license` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`
+
+<p align="center">
+  <img src="https://i.ibb.co/Y01pYmp/image.png" width="70%">
+  </img>
+</p> 
 
 ### B. Prepare SPARC Metadata Files (under the Prepare Metadata tab of the Free Form Mode)
-- [ ] B1. Prepare protocol on protocols.io following the [instructions provided here](https://sparc.science/help/1slXZSS2XtTYQsdY6mEJi5)
-- [ ] B2. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/create-submission.xlsx)
+
+#### B1. [Prepare submission file](https://github.com/bvhpatel/SODA/wiki/create-submission.xlsx)
+
+You can use the feature `Create submission.xlsx` under the `Prepare Metadata` tab to accomplish this task. 
+
+SODA makes use of two resources to help you prepare the submission file rapidly and without errors:
+1. The SPARC Airtable sheet as explained [here](Connect-your-Airtable-account-with-SODA).
+2. The Data Deliverables document associated with your award. This document list the milestones and associated datasets as agreed between awardees and SPARC. In the submission metadata file, it is necessary to provide milestone and milestone completion dates associated with your dataset exactly as specified in the Data Deliverables document. This document is usually kept by the PI of the SPARC award or the award manager. Click [here](https://github.com/bvhpatel/SODA/wiki/How-to-get-your-data-deliverables-document) to find out more about it.
+
+Add your Airtable account by clicking on the `Help me select my SPARC award from Airtable`
+
+<p align="center">
+  <img src="https://i.ibb.co/D9fX4Ns/image.png" width="70%">
+  </img>
+</p> 
+
+Click `Yes` on the pop-up for adding an Airtable account connection. To find your Airtable key, please visit [your account](https://airtable.com/account) and click the `Generate API Key` button. If you see a `Regenerate API key option` you may click on the box with the dots to reveal your API key. 
+
+<p align="center">
+  <img src="https://i.ibb.co/nfsQMFv/image.png" width="70%">
+  </img>
+</p> 
+
+You may then click on your requested SPARC award from the dropdown and click the 'Confirm' button
+
+<p align="center">
+  <img src="https://i.ibb.co/yPQXM3F/image.png" width="70%">
+  </img>
+</p>
+
+To get your milestone information, please import your `DataDeliverables.docx` document into SODA. To import the document into SODA, click on the `Import milestones from my Data Deliverables Document`
+
+<p align="center">
+  <img src="https://i.ibb.co/FbzFPSq/image.png" width="70%">
+  </img>
+</p>
+
+You can now click on the `Yes, Let's import it` button and then click on the `Browse here` field to select the path of your DataDeliverables.docx file. This will import all the relevant milestones and submission dates associated with that milestone
+
 - [ ] B3. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/create-dataset_description.xlsx)
 - [ ] B4. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
 - [ ] B5. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
