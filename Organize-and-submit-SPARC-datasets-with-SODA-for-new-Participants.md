@@ -124,9 +124,34 @@ To get your milestone information, please import your `DataDeliverables.docx` do
 
 You can now click on the `Yes, Let's import it` button and then click on the `Browse here` field to select the path of your DataDeliverables.docx file. This will import all the relevant milestones and submission dates associated with that milestone
 
-- [ ] B3. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/create-dataset_description.xlsx)
-- [ ] B4. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
-- [ ] B5. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
+You can then select the `milestone(s)` and `completion date` you wish to include in the submission.xlsx file.
+
+<p align="center">
+  <img src="https://i.ibb.co/BnpK0J8/image.png" width="70%">
+  </img>
+</p>
+
+Click on the `Generate` button and select where you want to store the submission.xlsx file on your computer. You may include this file when organizing your dataset in the later steps.
+
+#### B2. [Prepare dataset description file](https://github.com/bvhpatel/SODA/wiki/create-dataset_description.xlsx)
+
+You can find this feature under `Create dataset_description.xlsx` under the `Prepare Metadata` tab. 
+
+SODA lets you quickly and accurately prepare the dataset_description metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve and the SPARC Airtable sheet to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-dataset-description-metadata-file) if you would like to learn about it.
+
+The subsequent interface divides the dataset description file into six convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated (Mandatory fields are indicated in the user interface):
+
+You may start by selecting the appropriate dataset from Pennsieve. Click on the `Help me select my Dataset from Pennsieve` option and select your dataset
+
+<p align="center">
+  <img src="https://i.ibb.co/BLcDLqn/image.png" width="70%">
+  </img>
+</p>
+
+This will populate the two fields in the Dataset Information tab. If you would like to do this manually, you can type in your Dataset Name (as per step A2) and your Dataset Subtitle (as per Step A5) into these fields
+
+- [ ] B3. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
+- [ ] B4. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
 
 ### C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
 - [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Pennsieve](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
