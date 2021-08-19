@@ -230,15 +230,89 @@ All SPARC datasets must follow the top-level SPARC folder structure imposed by t
 </img>
 </p>
 
+You can use the feature `Organize dataset` under the `Prepare Datasets` tab to accomplish this task. 
+
+<p align="center">
+  <img src="https://i.ibb.co/chCyxjX/image.png" width="70%">
+  </img>
+</p>
+
 #### Step 1: Getting Started
 
 Click on `Prepare a new dataset`. This option is used to start organizing and curating a new dataset. SODA will take you step-by-step through the curation process to organize your dataset, adding your metadata files, and generating your dataset onto Pennsieve.
 
+#### Step 2: Specify high level folders
 
+Select the high-level folder(s) to be included in your dataset. Refer to the description provided in the figure here about the content of each folder to determine which folder you need for your dataset. A high-level folder can only be included from Step 2 and removed from Step 3. You can always come back to this step to include more folders. 
 
-### D. Submit Dataset to the Curation Team for Review (under the Disseminate Datasets tab of the Free Form Mode)
-- [ ] [Share with the Curation Team to add your dataset to their queue for review](https://github.com/bvhpatel/SODA/wiki/Share-with-curation-team) (it is highly suggested to not make any changes after this step until you are contacted by the Curation Team)
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/high-level-folders-1.gif" width="650">
+</p>
 
-### E. Post-curation steps to be completed ONLY after the dataset is approved by the Curation Team (under the Disseminate Datasets tab of the Free Form Mode)
-- [ ] E1. [Share dataset with the SPARC Consortium as Embargoed dataset](https://github.com/bvhpatel/SODA/wiki/Share-with-SPARC-Consortium)
-- [ ] E2. [Send dataset for pre-publishing review](https://github.com/bvhpatel/SODA/wiki/Submit-for-pre-publishing-review)
+#### Step 3: Structure dataset files
+
+Virtually structure your dataset using this interface as if you were organizing it on your computer but without actually modifying any local files. All your requested actions (files to be included, folders to be created, metadata information to be added, etc.) will be registered by SODA and only implemented when the dataset is generated during Step 6. 
+
+* Go inside a folder by double-clicking on it.
+* Import files/folders inside a folder using drag-and-drop or the "Import" menu located in the upper right corner.
+* Create a new folder using the "New folder" button located in the upper right corner. Note that this is only possible inside a high-level SPARC folder. To create a new high-level SPARC folder, go back to Step 2.
+* Rename files/folders using the right-click menu option "Rename".
+* Remove files/folders using the right-click menu option "Delete".
+* Move files/folders using the right-click menu option "Move".
+* Multiple-select files/folders by either drag-selecting items or holding Ctrl and clicking items.
+
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part1.gif" width="650">
+</p>
+
+* Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
+* Use the arrow located in the upper left corner to move up a folder. The current location in the dataset is indicated right next to the arrow.
+
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part2-files.gif" width="650">
+</p>
+
+#### Step 4: Specify high level metadata files
+
+Click on the applicable panel to include the high-level metadata files of your choice. Note that submission, dataset_description, and subjects files are mandatory for all datasets while the others are optional. 
+
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step4-metadata-files.gif" width="650">
+</p>
+
+#### Step 5: Request manifest files
+
+To generate and include the mandatory manifest files automatically, simply toggle the option to "Yes". Note that any existing manifest files at the target location for generating the dataset will be replaced.
+
+<p align="center">
+  <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/Organize-dataset/request-manifests.PNG" width="650">
+  </img>
+</p>
+
+#### Step 6: Generate dataset
+
+Click on the `Generate directly on Pennsieve option` and confirm your account.
+
+<p align="center">
+  <img src="https://i.ibb.co/yybwhBH/image.png" width="70%">
+  </img>
+</p>
+ 
+Select `I want to generate on an existing dataset`. In the next field, click on the `pencil` icon next to `Current dataset` and select the dataset that you created in [Step A2](#a2-create-a-new-dataset). 
+
+<p align="center">
+ <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-3.gif" width="650">
+</p>
+
+Let SODA know how to handle any existing files/folders specified in your dataset that may already exist on the selected Pennsieve dataset. You can use the `Replace` option for both since it is an empty dataset.
+
+#### Step 7: Preview dataset
+
+This step serves as a confirmation page before SODA generates your dataset. You can preview your dataset organization with specified SPARC metadata files and specified dataset generate options. This is how your dataset will look once it is generated either on Pennsieve or locally on your computer. To edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the associated section for edits.
+
+When you are ready to generate your dataset, click the Generate button.
+
+<p align="center">
+  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/preview-dataset.PNG" width="650">
+  </img>
+</p>
