@@ -1,5 +1,3 @@
-## Checklist: prepare and submit SPARC datasets with SODA
-
 This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the Free Form Mode features. All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. The list below contains exact instructions on what you need to do in the SODA UI to complete all of the above tasks.
 
 ### A. Prepare Dataset on Pennsieve (under the Manage Datasets tab of the Free Form Mode)
