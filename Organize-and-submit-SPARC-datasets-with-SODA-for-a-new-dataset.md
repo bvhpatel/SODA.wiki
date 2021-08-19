@@ -218,7 +218,23 @@ You can copy information from a sample to another sample by clicking on the "Cop
 In the samples table, click on the "pen" <img src="https://i.ibb.co/RzDL343/image.png" alt="image" border="0"> symbol next to a sample to edit information about an existing sample.
 
 ### C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
-- [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Pennsieve](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
+
+#### Background
+
+All SPARC datasets must follow the top-level SPARC folder structure imposed by the [SPARC Dataset Structure](https://docs.google.com/presentation/d/1EQPn1FmANpPsFt3CguU-JOQVMMlJsNXluQAK_gb2qVg/edit#slide=id.p1). This top-level folder structure is shown in the figure below. If your data organization doesn't follow this structure inherently, you can create it virtually with SODA and then generate it directly on Pennsieve. 
+
+<p align="center">
+<img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Prepare-dataset/Specify-files/SPARC-dataset-structure.PNG" width="650">
+<br/> 
+  <i> Overview of the top level folder structure required for all SPARC datasets (taken from the <a href="https://docs.google.com/presentation/d/1EQPn1FmANpPsFt3CguU-JOQVMMlJsNXluQAK_gb2qVg/edit#slide=id.p1">instructions</a> prepared by the SPARC Curation Team). </i>
+</img>
+</p>
+
+#### Step 1: Getting Started
+
+Click on `Prepare a new dataset`. This option is used to start organizing and curating a new dataset. SODA will take you step-by-step through the curation process to organize your dataset, adding your metadata files, and generating your dataset onto Pennsieve.
+
+
 
 ### D. Submit Dataset to the Curation Team for Review (under the Disseminate Datasets tab of the Free Form Mode)
 - [ ] [Share with the Curation Team to add your dataset to their queue for review](https://github.com/bvhpatel/SODA/wiki/Share-with-curation-team) (it is highly suggested to not make any changes after this step until you are contacted by the Curation Team)
