@@ -22,6 +22,12 @@ You can then confirm your details in the account step and type out the name of t
   <img src="https://i.ibb.co/GsTQqPh/image.png" width="70%" >
 </p>
 
+You can use the navigation buttons in the bottom right corner of the app to go through all the mandatory steps needed to curate a dataset. These buttons will follow the same steps as detailed in this guide.
+
+<p align="center">
+  <img src="https://i.ibb.co/TLNBPdp/image.png" width="70%" >
+</p>
+
 ### A3. Make PI of the SPARC award the owner of the dataset
 
 Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`
