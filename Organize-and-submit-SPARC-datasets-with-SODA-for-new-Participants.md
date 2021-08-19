@@ -148,7 +148,7 @@ You may start by selecting the appropriate dataset from Pennsieve. Click on the 
   </img>
 </p>
 
-This will populate the two fields in the Dataset Information tab. If you would like to do this manually, you can type in your Dataset Name (as per step A2) and your Dataset Subtitle (as per Step A5) into these fields
+This will populate the two fields in the Dataset Information tab. If you would like to do this manually, you can type in your Dataset Name (as per [Step A2](#a2-create-a-new-dataset)) and your Dataset Subtitle (as per [Step A5](#a5-add-a-subtitle)) into these fields
 
 - [ ] B3. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
 - [ ] B4. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
