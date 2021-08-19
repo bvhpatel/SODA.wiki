@@ -92,7 +92,7 @@ SODA makes use of two resources to help you prepare the submission file rapidly 
 1. The SPARC Airtable sheet as explained [here](Connect-your-Airtable-account-with-SODA).
 2. The Data Deliverables document associated with your award. This document list the milestones and associated datasets as agreed between awardees and SPARC. In the submission metadata file, it is necessary to provide milestone and milestone completion dates associated with your dataset exactly as specified in the Data Deliverables document. This document is usually kept by the PI of the SPARC award or the award manager. Click [here](https://github.com/bvhpatel/SODA/wiki/How-to-get-your-data-deliverables-document) to find out more about it.
 
-Add your Airtable account by clicking on the `Help me select my SPARC award from Airtable`
+Add your Airtable account by clicking on `Click here to import my SPARC award from Airtable`
 
 <p align="center">
   <img src="https://i.ibb.co/D9fX4Ns/image.png" width="70%">
@@ -139,14 +139,14 @@ SODA lets you quickly and accurately prepare the dataset_description metadata fi
 
 The subsequent interface divides the dataset description file into six convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated (Mandatory fields are indicated in the user interface):
 
-You may start by selecting the appropriate dataset from Pennsieve. Click on the `Help me select my Dataset from Pennsieve` option and select your dataset
+You may start by selecting the appropriate dataset from Pennsieve. Click on the `Click here to select my dataset from Pennsieve` option and select your dataset.
 
 <p align="center">
   <img src="https://i.ibb.co/BLcDLqn/image.png" width="70%">
   </img>
 </p>
 
-You may also use the Airtable sheet to automatically pull contributor information via SODA. Click on the `Help me with my award number and contributor information` under the `Award and Contributor Information` subsection in the user interface. You should be able to select your Award information at this step. 
+You may also use the Airtable sheet to automatically pull contributor information via SODA. Click on the `Click here to select my award number and import contributor info` option under the `Award and Contributor Information` subsection in the user interface. You should be able to select your Award information at this step. 
 
 <p align="center">
   <img src="https://i.ibb.co/R73vntP/image.png" width="70%">
