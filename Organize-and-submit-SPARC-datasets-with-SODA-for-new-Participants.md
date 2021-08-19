@@ -148,10 +148,70 @@ You may start by selecting the appropriate dataset from Pennsieve. Click on the 
   </img>
 </p>
 
-This will populate the two fields in the Dataset Information tab. If you would like to do this manually, you can type in your Dataset Name (as per [Step A2](#a2-create-a-new-dataset)) and your Dataset Subtitle (as per [Step A5](#a5-add-a-subtitle)) into these fields
+You may also use the Airtable sheet to automatically pull contributor information via SODA. Click on the `Help me with my award number and contributor information` under the `Award and Contributor Information` subsection in the user interface. You should be able to select your Award information at this step. 
 
-- [ ] B3. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
-- [ ] B4. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
+<p align="center">
+  <img src="https://i.ibb.co/R73vntP/image.png" width="70%">
+  </img>
+</p>
+
+After the loading process is complete, you can click on `Add a contributor` and use the associated dropdown to fill the fields using information pulled from Airtable for the award. In the contributors' table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove/edit one with the respective delete/edit button.
+
+<p align="center">
+  <img src="https://i.ibb.co/5Y7kHR9/image.png" width="70%">
+  </img>
+</p>
+
+You can then fill out the other fields in this interface and click on the `Generate` button to create the dataset_description.xlsx file on your computer.
+
+#### B3. [Prepare subjects file](https://github.com/bvhpatel/SODA/wiki/Create-subjects.xlsx)
+
+You can find this feature under `Create subjects.xlsx` under the `Prepare Metadata` tab. 
+
+SODA lets you quickly and accurately prepare the subjects metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve, NCBI Taxonomy, Scicrunch, and protocols.io to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-subjects-metadata-file) if you would like to learn about it.
+
+Click on the `Add a subject button` to add a new item to the file. You can then add your `subject_id`, `pool_id`, and `experimental_group` if available.
+
+In the `Species Information` section, enter your `Species` name into the field. SODA will automatically suggest and fill the correct scientific name based on your input
+
+<p align="center">
+  <img src="https://i.ibb.co/dgMNT99/image.png" width="70%">
+  </img>
+</p>
+
+You may also type in your `Strain` name and SODA will automatically retrieve the correct RRID, required for the metadata file, in the background. 
+
+<p align="center">
+  <img src="https://i.ibb.co/mFGz3yt/image.png" width="70%">
+  </img>
+</p>
+
+If you have any additional protocol information or other additional details regarding your subjects, enter those details in their relevant sections and click on the `Add subject` button. 
+
+<p align="center">
+  <img src="https://i.ibb.co/yVvSN5v/image.png" width="70%">
+  </img>
+</p>
+
+You will be able to add new subjects or edit/delete existing subjects (if any). If at least 1 subject is added, a table of subjects will be provided with each row containing a subject and the tasks associated with it (Edit/Copy/Delete). 
+
+You can copy information from a subject to another subject by clicking on the "Copy" <img src="https://i.ibb.co/cgxhGTX/image.png" alt="image" border="0"> icon and provide a new subject id.
+
+In the subject table, click on the "pen" <img src="https://i.ibb.co/RzDL343/image.png" alt="image" border="0"> symbol next to a subject to edit information about an existing subject.
+
+You can then click on the `Generate` button to create the subjects.xlsx file on your computer.
+
+#### B4. [Prepare samples file](https://github.com/bvhpatel/SODA/wiki/Create-samples.xlsx)
+
+You can find this feature under `Create samples.xlsx` under the `Prepare Metadata` tab. 
+
+SODA lets you quickly and accurately prepare the dataset_description metadata file which is recommended for SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve, NCBI Taxonomy, Scicrunch, and protocols.io to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-samples-metadata-file) if you would like to learn about it.
+
+Click on the `Add a sample button` to add a new item to the file. You can then add your `subject_id`, `sample_id`, `pool_id`, and `experimental_group` if available.
+
+The fields in this section are similar to the [subjects.xlsx](#) file generation feature and 
+
+
 
 ### C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
 - [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Pennsieve](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
