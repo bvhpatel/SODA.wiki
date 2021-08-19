@@ -205,13 +205,17 @@ You can then click on the `Generate` button to create the subjects.xlsx file on 
 
 You can find this feature under `Create samples.xlsx` under the `Prepare Metadata` tab. 
 
-SODA lets you quickly and accurately prepare the dataset_description metadata file which is recommended for SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve, NCBI Taxonomy, Scicrunch, and protocols.io to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-samples-metadata-file) if you would like to learn about it.
+SODA lets you quickly and accurately prepare the samples metadata file which is recommended for SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve, NCBI Taxonomy, Scicrunch, and protocols.io to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-samples-metadata-file) if you would like to learn about it.
 
-Click on the `Add a sample button` to add a new item to the file. You can then add your `subject_id`, `sample_id`, `pool_id`, and `experimental_group` if available.
+Click on the `Add a sample button` to add a new item to the file. You can then add your `subject_id`, `sample_id`, `pool_id`, and `experimental_group` if available. 
 
-The fields in this section are similar to the [subjects.xlsx](#) file generation feature and 
+The fields in this section are similar to the [subjects.xlsx](#b3-prepare-subjects-file) file generation feature for `species` and `strain` information.
 
+You will be able to add new samples or edit/delete existing samples(if any). If at least 1 sample is added, a table of samples will be provided with each row containing a sample and the tasks associated with it (Edit/Copy/Delete). 
 
+You can copy information from a sample to another sample by clicking on the "Copy" <img src="https://i.ibb.co/cgxhGTX/image.png" alt="image" border="0"> icon and provide a new sample_id.
+
+In the samples table, click on the "pen" <img src="https://i.ibb.co/RzDL343/image.png" alt="image" border="0"> symbol next to a sample to edit information about an existing sample.
 
 ### C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
 - [ ] [Specify files and metadata files to be included in your dataset and generate dataset directly on Pennsieve](https://github.com/bvhpatel/SODA/wiki/Organize-dataset) 
