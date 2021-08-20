@@ -92,50 +92,49 @@ You can use the feature `Assign a license` under the `Manage Datasets` to assign
 
 ### B1. Prepare submission file
 
-You can use the feature `Create submission.xlsx` under the `Prepare Metadata` tab to accomplish this task. 
+You can use the feature `Create submission.xlsx` under the `Prepare Metadata` tab to accomplish this task. Select `I want to prepare a new submission.xlsx file`, then fill out the three required fields for this metadata file.
 
-SODA makes use of two resources to help you prepare the submission file rapidly and without errors:
-1. The SPARC Airtable sheet as explained [here](Connect-your-Airtable-account-with-SODA).
-2. The Data Deliverables document associated with your award. This document list the milestones and associated datasets as agreed between awardees and SPARC. In the submission metadata file, it is necessary to provide milestone and milestone completion dates associated with your dataset exactly as specified in the Data Deliverables document. This document is usually kept by the PI of the SPARC award or the award manager. Click [here](https://github.com/bvhpatel/SODA/wiki/How-to-get-your-data-deliverables-document) to find out more about it.
-
-Add your Airtable account by clicking on `Click here to import my SPARC award from Airtable`
+1. Enter you award number. We recommend to connect your Airtable account with SODA so you can import your award number automatically and without error from the SPARC Airtable sheet (this will also come handy later on when adding contributors to the dataset_description metadata file). To so that:
+  a. Click on `Click here to import my SPARC award from Airtable`
 
 <p align="center">
   <img src="https://i.ibb.co/D9fX4Ns/image.png" width="70%">
   </img>
 </p> 
 
-Click `Yes` on the pop-up for adding an Airtable account connection. To find your Airtable key, please visit [your account](https://airtable.com/account) and click the `Generate API Key` button. If you see a `Regenerate API key option` you may click on the box with the dots to reveal your API key. 
+
+  b. Click `Yes` on the pop-up for adding an Airtable account connection. You need to enter your Airtable API key in SODA to connect your account. To find your Airtable key, please visit [your account](https://airtable.com/account) (login if necessary) and click the `Generate API Key` button. If you see a `Regenerate API key option` you may click on the box with the dots to reveal your API key. Copy it and paste it in the dedicated field in the SODA pop up box.
 
 <p align="center">
   <img src="https://i.ibb.co/nfsQMFv/image.png" width="70%">
   </img>
 </p> 
 
-You may then click on your requested SPARC award from the dropdown and click the 'Confirm' button
+c. Select your SPARC award from the dropdown and click the 'Confirm' button
 
 <p align="center">
   <img src="https://i.ibb.co/yPQXM3F/image.png" width="70%">
   </img>
 </p>
 
-To get your milestone information, please import your `DataDeliverables.docx` document into SODA. To import the document into SODA, click on the `Import milestones from my Data Deliverables Document`
+2. Enter the milestone associated with your dataset and the corresponding completion date. The milestone and date should be exactly as reported in the Data Deliverables document associated with your award (see [here]() to find out more). We recommend that you import your Data Deliverables document in SODA to automatically extract milestone information. To do so:
+  a. Click on `Import milestones from my Data Deliverables Document`
 
 <p align="center">
   <img src="https://i.ibb.co/FbzFPSq/image.png" width="70%">
   </img>
 </p>
 
-You can now click on the `Yes, Let's import it` button and then click on the `Browse here` field to select the path of your DataDeliverables.docx file. This will import all the relevant milestones and submission dates associated with that milestone
+  b. You can now click on the `Yes, Let's import it` button in the first pop up. In the second  pop up, click on the `Browse here` field to select the path of your Data Deliverable document. This will import all the relevant milestones and submission dates associated with that milestone
 
-You can then select the `milestone(s)` and `completion date` you wish to include in the submission.xlsx file.
+  c. You can then select the `milestone(s)` and `completion date` associated with your dataset.
 
 <p align="center">
   <img src="https://i.ibb.co/BnpK0J8/image.png" width="70%">
   </img>
 </p>
 
-Click on the `Generate` button and select where you want to store the submission.xlsx file on your computer. You may include this file when organizing your dataset in the later steps.
+Click on the `Generate` button and select where you want to store the submission.xlsx file on your computer. You will be ask to include this file when organizing your dataset in the later steps.
 
 ### B2. Prepare dataset description file
 
