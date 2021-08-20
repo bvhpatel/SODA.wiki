@@ -1,4 +1,4 @@
-This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the Free Form Mode features. All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. The list below contains exact instructions on what you need to do in the SODA UI to complete all of the above tasks.
+This is the suggested workflow for preparing and submitting your SPARC datasets with SODA using the **Free Form Mode** features (accessible from the sidebar). All these steps are mandatory (unless marked otherwise) if you wish to satisfy the SPARC requirements. Once you complete these steps, your datasets will be curated according to the SPARC guidelines and summited to the SPARC Curation Team for review.
 
 ## A. Prepare Dataset on Pennsieve (under the Manage Datasets tab of the Free Form Mode)
 
@@ -16,13 +16,13 @@ To create a new dataset on Pennsieve, use the `Create a new dataset` option unde
   <img src="https://i.ibb.co/BgV8Lvv/image.png" width="70%" >
 </p>
 
-You can then confirm your details in the account step and type out the name of the dataset you want to create on Pennsieve. 
+You can then confirm your details in the account step. Type out the name of the dataset you want to create on Pennsieve and click on `Create dataset`. 
 
 <p align="center">
   <img src="https://i.ibb.co/GsTQqPh/image.png" width="70%" >
 </p>
 
-You can use the navigation buttons in the bottom right corner of the app to go through all the mandatory steps needed to curate a dataset. These buttons will follow the same steps as detailed in this guide.
+Note: You can use the navigation buttons in the bottom right corner of the app to go through all the mandatory steps needed to curate a dataset. These buttons will follow the same steps as detailed in this guide.
 
 <p align="center">
   <img src="https://i.ibb.co/TLNBPdp/image.png" width="70%" >
@@ -30,7 +30,7 @@ You can use the navigation buttons in the bottom right corner of the app to go t
 
 ### A3. Make PI of the SPARC award the owner of the dataset
 
-Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`
+Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply select your dataset PI from the dropdown list and click on `Make PI owner` (read and click `Yes` in the warning prompt).
 
 <p align="center">
   <img src="https://i.ibb.co/tCGrjVG/image.png" width="70%" >
@@ -38,25 +38,27 @@ Your dataset will require the PI of your award to be the owner of the dataset. Y
 
 ### A4. Give access to other members/teams who may need to contribute to the dataset
 
-Your dataset may require additional people or teams to be given permission to access the dataset. You can use the feature `Add/edit permissions` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. To learn more about the types of permissions and their restrictions, click [here](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions).
+Your dataset may require additional people or teams to be given permission to access the dataset. You can use the feature `Add/edit permissions` under the `Manage Datasets` tab to accomplish this task. Current permissions will be visible under `Current dataset`. To add additional permissions for team mates, click on `Add/edit user permissions`, select your team mate name from the first dropdown list, select their desired permission/role from the second dropdown list, and click on `Add permissions for user`. Repeat to add more team mates. 
 
 <p align="center">
   <img src="https://i.ibb.co/0J1nC1t/image.png" width="70%" >
 </p>
 
+If you need to learn more about the types of permissions and their restrictions, click [here](https://github.com/bvhpatel/SODA/wiki/add-edit-permissions).
+
 ### A5. Add a subtitle
 
-The subtitle will become the short description visible immediately under the title of your dataset once it is published.
-
-You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. In the textbox, add two or three sentences (limit of 256 characters) that describe the content of your dataset such that it is possible to differentiate it from other datasets.
+You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to add a subtitle to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). In the textbox, add two or three sentences (limit of 256 characters) that describe the content of your dataset and click on `Add subtitle`.
 
 <p align="center">
   <img src="https://i.ibb.co/JFtVTDP/image.png" width="70%" >
 </p>
 
+
+
 ### A6. Add a description
 
-You can use the feature `Add/edit description` under the `Manage Datasets` tab to accomplish add a description to your dataset. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. In the textbox, provide a detailed description of your dataset. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
+You can use the feature `Add/edit description` under the `Manage Datasets` tab add a description to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). In the textbox, provide a detailed description of your dataset and click on `Add description`. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
 
 <p align="center">
   <img src="https://i.ibb.co/3SYsQcK/image.png" width="70%" >
@@ -64,7 +66,7 @@ You can use the feature `Add/edit description` under the `Manage Datasets` tab t
 
 ### A7. Upload a banner image
 
-You can use the feature `Upload a banner image` under the `Manage Datasets` tab to accomplish add a banner image to your dataset. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`. 
+You can use the feature `Upload a banner image` under the `Manage Datasets` tab to add a banner image to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). 
 
 1. Click on "Edit banner image"
 2. Click on "Import image" in the new pop-up window.
@@ -79,9 +81,7 @@ You can use the feature `Upload a banner image` under the `Manage Datasets` tab 
 
 ### A8. Assign a license
 
-You will need to assign the Creative Commons Attribution (CC-BY) License to your dataset, which is mandatory for all SPARC datasets. 
-
-You can use the feature `Assign a license` under the `Manage Datasets` tab to accomplish this task. You will need to select the dataset that you want to change this status on by clicking on the pencil symbol next to `Current dataset`
+You can use the feature `Assign a license` under the `Manage Datasets` to assign the SPARC mandated Creative Commons Attribution (CC-BY) license to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply click on `Assign Creative Commons Attribution (CC-BY) license` to assign the license. 
 
 <p align="center">
   <img src="https://i.ibb.co/Y01pYmp/image.png" width="70%">
