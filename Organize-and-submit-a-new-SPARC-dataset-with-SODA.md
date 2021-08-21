@@ -30,7 +30,7 @@ Note: You can use the navigation buttons in the bottom right corner of the app t
 
 ### A3. Make PI of the SPARC award the owner of the dataset
 
-Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply select your dataset PI from the dropdown list and click on `Make PI owner` (read and click `Yes` in the warning prompt).
+Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply select your dataset PI from the dropdown list and click on `Make PI owner` (read and click `Yes` in the warning prompt).
 
 <p align="center">
   <img src="https://i.ibb.co/tCGrjVG/image.png" width="70%" >
@@ -48,7 +48,7 @@ If you need to learn more about the types of permissions and their restrictions,
 
 ### A5. Add a subtitle
 
-You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to add a subtitle to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). In the textbox, add two or three sentences (limit of 256 characters) that describe the content of your dataset and click on `Add subtitle`.
+You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to add a subtitle to your dataset. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). In the textbox, add two or three sentences (limit of 256 characters) that describe the content of your dataset and click on `Add subtitle`.
 
 <p align="center">
   <img src="https://i.ibb.co/JFtVTDP/image.png" width="70%" >
@@ -58,7 +58,7 @@ You can use the feature `Add/edit subtitle` under the `Manage Datasets` tab to a
 
 ### A6. Add a description
 
-You can use the feature `Add/edit description` under the `Manage Datasets` tab add a description to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). In the textbox, provide a detailed description of your dataset and click on `Add description`. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
+You can use the feature `Add/edit description` under the `Manage Datasets` tab add a description to your dataset. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). In the textbox, provide a detailed description of your dataset and click on `Add description`. It is typically recommended to include three sections: Study Purpose, Data Collected, and Primary Conclusion. You can see published datasets on [sparc.science](https://sparc.science/) for inspiration.
 
 <p align="center">
   <img src="https://i.ibb.co/3SYsQcK/image.png" width="70%" >
@@ -66,7 +66,7 @@ You can use the feature `Add/edit description` under the `Manage Datasets` tab a
 
 ### A7. Upload a banner image
 
-You can use the feature `Upload a banner image` under the `Manage Datasets` tab to add a banner image to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). 
+You can use the feature `Upload a banner image` under the `Manage Datasets` tab to add a banner image to your dataset. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). 
 
 1. Click on "Edit banner image"
 2. Click on "Import image" in the new pop-up window.
@@ -81,7 +81,7 @@ You can use the feature `Upload a banner image` under the `Manage Datasets` tab 
 
 ### A8. Assign a license
 
-You can use the feature `Assign a license` under the `Manage Datasets` to assign the SPARC mandated Creative Commons Attribution (CC-BY) license to your dataset. The dataset you created during step A1 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply click on `Assign Creative Commons Attribution (CC-BY) license` to assign the license. 
+You can use the feature `Assign a license` under the `Manage Datasets` to assign the SPARC mandated Creative Commons Attribution (CC-BY) license to your dataset. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply click on `Assign Creative Commons Attribution (CC-BY) license` to assign the license. 
 
 <p align="center">
   <img src="https://i.ibb.co/Y01pYmp/image.png" width="70%">
@@ -95,7 +95,8 @@ You can use the feature `Assign a license` under the `Manage Datasets` to assign
 You can use the feature `Create submission.xlsx` under the `Prepare Metadata` tab to accomplish this task. Select `I want to prepare a new submission.xlsx file`, then fill out the three required fields for this metadata file.
 
 1. Enter you award number. We recommend to connect your Airtable account with SODA so you can import your award number automatically and without error from the SPARC Airtable sheet (this will also come handy later on when adding contributors to the dataset_description metadata file). To so that:
-  a. Click on `Click here to import my SPARC award from Airtable`
+ 
+  * a. Click on `Click here to import my SPARC award from Airtable`
 
 <p align="center">
   <img src="https://i.ibb.co/D9fX4Ns/image.png" width="70%">
@@ -103,14 +104,14 @@ You can use the feature `Create submission.xlsx` under the `Prepare Metadata` ta
 </p> 
 
 
-  b. Click `Yes` on the pop-up for adding an Airtable account connection. You need to enter your Airtable API key in SODA to connect your account. To find your Airtable key, please visit [your account](https://airtable.com/account) (login if necessary) and click the `Generate API Key` button. If you see a `Regenerate API key option` you may click on the box with the dots to reveal your API key. Copy it and paste it in the dedicated field in the SODA pop up box.
+  * b. Click `Yes` on the pop-up for adding an Airtable account connection. You need to enter your Airtable API key in SODA to connect your account. To find your Airtable key, please visit [your account](https://airtable.com/account) (login if necessary) and click the `Generate API Key` button. If you see a `Regenerate API key option` you may click on the box with the dots to reveal your API key. Copy it and paste it in the dedicated field in the SODA pop up box (click `Yes` if a warning prompt shows up).
 
 <p align="center">
   <img src="https://i.ibb.co/nfsQMFv/image.png" width="70%">
   </img>
 </p> 
 
-c. Select your SPARC award from the dropdown and click the 'Confirm' button
+  * c. Select your SPARC award from the dropdown and click the 'Confirm' button
 
 <p align="center">
   <img src="https://i.ibb.co/yPQXM3F/image.png" width="70%">
@@ -118,16 +119,16 @@ c. Select your SPARC award from the dropdown and click the 'Confirm' button
 </p>
 
 2. Enter the milestone associated with your dataset and the corresponding completion date. The milestone and date should be exactly as reported in the Data Deliverables document associated with your award (see [here]() to find out more). We recommend that you import your Data Deliverables document in SODA to automatically extract milestone information. To do so:
-  a. Click on `Import milestones from my Data Deliverables Document`
+  * a. Click on `Import milestones from my Data Deliverables Document`
 
 <p align="center">
   <img src="https://i.ibb.co/FbzFPSq/image.png" width="70%">
   </img>
 </p>
 
-  b. You can now click on the `Yes, Let's import it` button in the first pop up. In the second  pop up, click on the `Browse here` field to select the path of your Data Deliverable document. This will import all the relevant milestones and submission dates associated with that milestone
+  * b. You can now click on the `Yes, Let's import it` button in the first pop up. In the second  pop up, click on the `Browse here` field to select the path of your Data Deliverable document. This will import all the relevant milestones and submission dates associated with that milestone
 
-  c. You can then select the `milestone(s)` and `completion date` associated with your dataset.
+  * c. You can then select the `milestone(s)` and `completion date` associated with your dataset.
 
 <p align="center">
   <img src="https://i.ibb.co/BnpK0J8/image.png" width="70%">
@@ -136,89 +137,105 @@ c. Select your SPARC award from the dropdown and click the 'Confirm' button
 
 Click on the `Generate` button and select where you want to store the submission.xlsx file on your computer. You will be ask to include this file when organizing your dataset in the later steps.
 
+The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-submission-file) if you would like to learn about it.
+
 ### B2. Prepare dataset description file
 
-You can find this feature under `Create dataset_description.xlsx` under the `Prepare Metadata` tab. 
+You can find this feature under `Create dataset_description.xlsx` under the `Prepare Metadata` tab. Select `I want to prepare a new dataset_description.xlsx file`. The subsequent interface divides the dataset description file into six convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated (Mandatory fields are indicated):
 
-SODA lets you quickly and accurately prepare the dataset_description metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve and the SPARC Airtable sheet to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-dataset-description-metadata-file) if you would like to learn about it.
+1. Dataset information
 
-The subsequent interface divides the dataset description file into six convenient sections to facilitate your task. Go through them successively and populate the various fields as indicated (Mandatory fields are indicated in the user interface):
-
-You may start by selecting the appropriate dataset from Pennsieve. Click on the `Click here to select my dataset from Pennsieve` option and select your dataset.
+  * Dataset name: The name of the dataset you created during step A2 should be automatically listed. If not, click on the `Click here to select my dataset from Pennsieve` option and select your dataset.
 
 <p align="center">
   <img src="https://i.ibb.co/BLcDLqn/image.png" width="70%">
   </img>
 </p>
 
-You may also use the Airtable sheet to automatically pull contributor information via SODA. Click on the `Click here to select my award number and import contributor info` option under the `Award and Contributor Information` subsection in the user interface. You should be able to select your Award information at this step. 
+  * Brief description/subtitle of your dataset: This field should be populated automatically with the subtitle of your dataset. It is not required to change it.
 
-<p align="center">
-  <img src="https://i.ibb.co/R73vntP/image.png" width="70%">
-  </img>
-</p>
+2. Study information
 
-After the loading process is complete, you can click on `Add a contributor` and use the associated dropdown to fill the fields using information pulled from Airtable for the award. In the contributors' table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove/edit one with the respective delete/edit button.
+  * Keywords: Provide at least three keywords (press `Enter` on your keyboard after each).
+
+  * Provide the number of subjects and samples in your dataset (numerical value). 
+
+3. Award and contributor information
+
+You should have already connected your Airtable account with SODA during step B1. If not click on the `Click here to select my award number and import contributor info` and follow the instructions under step B1.
+
+  * Award number: Should be automatically populated based on your input during step B1. 
+  
+  * Contributor Information: Click on Add contributor. In the new pop up box, select the contributor from the list automatically pulled from the SPARC Airtable sheet. All the information should be automatically populated if it is available in the Airtable sheet. You only need to specific if the contributor is the contact person. Click on `Add contributor`. Repeat to add more contributors. In the contributors' table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove/edit one with the respective delete/edit buttons.
 
 <p align="center">
   <img src="https://i.ibb.co/5Y7kHR9/image.png" width="70%">
   </img>
 </p>
 
-You can then fill out the other fields in this interface and click on the `Generate` button to create the dataset_description.xlsx file on your computer.
+4. Protocol Information
+
+Click on `Add a protocol` and enter the URL to your protocol on protocols.io. 
+
+All other information is optional.
+
+When done, click on the `Generate` button to create the dataset_description.xlsx file on your computer. You will be ask to include this file when organizing your dataset in the later steps.
+
+The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-dataset-description-file) if you would like to learn about it.
 
 ### B3. Prepare subjects file
 
-You can find this feature under `Create subjects.xlsx` under the `Prepare Metadata` tab. 
+You can find this feature under `Create subjects.xlsx` under the `Prepare Metadata` tab. Click on `I want to start a new subjects file`, then click on `Add a subject`. In the new interface, enter first the unique subject ID for this subject. 
 
-SODA lets you quickly and accurately prepare the subjects metadata file which is mandatory for all SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve, NCBI Taxonomy, Scicrunch, and protocols.io to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-subjects-metadata-file) if you would like to learn about it.
+1. Experimental setup
+Add the `pool_id` and `experimental_group` if applicable/available.
 
-Click on the `Add a subject button` to add a new item to the file. You can then add your `subject_id`, `pool_id`, and `experimental_group` if available.
+2. Species information
 
-In the `Species Information` section, enter your `Species` name into the field. SODA will automatically suggest and fill the correct scientific name based on your input
+  * Sex: Select one
+  * Species: Type and select the applicable option from the suggestions in the dropdown list. SODA will automatically fill with the correct scientific name defined NCBI Taxonomy in the as per the SPARC requirements. If not pre-registered in SODA, click on the `Find the scientific name for xxx` dropdown option to look for the standard terminology of your species from the NCBI Taxonomy.  
 
 <p align="center">
   <img src="https://i.ibb.co/dgMNT99/image.png" width="70%">
   </img>
 </p>
 
-You may also type in your `Strain` name and SODA will automatically retrieve the correct RRID, required for the metadata file, in the background. 
+ * Strain: Similarly to the species, type and select applicable option from the suggestions in the dropdown list. If not pre-registered in SODA, click on the `Click here to check xxx` dropdown option to look for the standard strain on [Scicrunch](https://scicrunch.org/resources) as per the SPARC requirements. SODA will automatically pull out the RRID and include it in your subjects file when it is generated.
 
 <p align="center">
   <img src="https://i.ibb.co/mFGz3yt/image.png" width="70%">
   </img>
 </p>
 
-If you have any additional protocol information or other additional details regarding your subjects, enter those details in their relevant sections and click on the `Add subject` button. 
+* Exact age: enter numerical value in the text field and select the unit from the dropdown list.
 
-<p align="center">
-  <img src="https://i.ibb.co/yVvSN5v/image.png" width="70%">
-  </img>
-</p>
+All other information is optional. When done, click on the `Add subject` button. The added subject will be included in a table of subjects. You can edit/delete/copy existing subjects from the table using the buttons in the last column.
 
-You will be able to add new subjects or edit/delete existing subjects (if any). If at least 1 subject is added, a table of subjects will be provided with each row containing a subject and the tasks associated with it (Edit/Copy/Delete). 
+If all the subjects in your dataset have the same characteristics, you can copy information from one subject to another by clicking on the "Copy" <img src="https://i.ibb.co/cgxhGTX/image.png" alt="image" border="0"> icon in the last column and providing the subject id for the new subject.
 
-You can copy information from a subject to another subject by clicking on the "Copy" <img src="https://i.ibb.co/cgxhGTX/image.png" alt="image" border="0"> icon and provide a new subject id.
+When all the subjects are added, click on the `Generate` button to create the subjects.xlsx file on your computer. You will be ask to include this file when organizing your dataset in the later steps.
 
-In the subject table, click on the "pen" <img src="https://i.ibb.co/RzDL343/image.png" alt="image" border="0"> symbol next to a subject to edit information about an existing subject.
-
-You can then click on the `Generate` button to create the subjects.xlsx file on your computer.
+The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-subjects-metadata-file) if you would like to learn about it.
 
 ### B4. Prepare samples file
 
-You can find this feature under `Create samples.xlsx` under the `Prepare Metadata` tab. 
+You can find this feature under `Create samples.xlsx` under the `Prepare Metadata` tab. The interface is very similar to the [subjects.xlsx](#b3-prepare-subjects-file) file feature. Click on `I want to start a new samples file`, then click on `Add a sample`. In the new interface, enter first the subject ID for this sample is derived from, then enter the unique samples ID for this sample. 
 
-SODA lets you quickly and accurately prepare the samples metadata file which is recommended for SPARC datasets. SODA provides a convenient interface, which is more intuitive than the Excel spreadsheet template. It also makes use of information from your dataset on Pennsieve, NCBI Taxonomy, Scicrunch, and protocols.io to help you populate some of the fields easily. The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-samples-metadata-file) if you would like to learn about it.
+1. Experimental setup
+Enter applicable/available information. 
 
-Click on the `Add a sample button` to add a new item to the file. You can then add your `subject_id`, `sample_id`, `pool_id`, and `experimental_group` if available. 
+2. Specimen Information
+  * Specimen type: Select one from the dropdown list
+  * Specimen anatomical location: Type the location
+  * Species/strain/age: Follow instructions from the [subjects.xlsx](#b3-prepare-subjects-file) file feature
 
-The fields in this section are similar to the [subjects.xlsx](#b3-prepare-subjects-file) file generation feature for `species` and `strain` information.
+All other information is optional. When done, click on the `Add sample` button. The added sample will be included in a table of samples. You can edit/delete/copy existing samples from the table using the buttons in the last column.
 
-You will be able to add new samples or edit/delete existing samples(if any). If at least 1 sample is added, a table of samples will be provided with each row containing a sample and the tasks associated with it (Edit/Copy/Delete). 
+If all the samples in your dataset have the same characteristics, you can copy information from one sample to another by clicking on the "Copy" <img src="https://i.ibb.co/cgxhGTX/image.png" alt="image" border="0"> icon in the last column and providing the subject and sample ids for the new sample.
 
-You can copy information from a sample to another sample by clicking on the "Copy" <img src="https://i.ibb.co/cgxhGTX/image.png" alt="image" border="0"> icon and provide a new sample_id.
+When all the samples are added, click on the `Generate` button to create the subjects.xlsx file on your computer. You will be ask to include this file when organizing your dataset in the later steps.
 
-In the samples table, click on the "pen" <img src="https://i.ibb.co/RzDL343/image.png" alt="image" border="0"> symbol next to a sample to edit information about an existing sample.
+The expected structure of this file, generated automatically by SODA, is explained in our corresponding ["How to" page](https://github.com/bvhpatel/SODA/wiki/How-to-structure-the-samples-metadata-file) if you would like to learn about it.
 
 ## C. Organize dataset according to the SPARC Dataset Structure (under the Prepare Datasets tab of the Free Form Mode)
 
@@ -269,15 +286,16 @@ Virtually structure your dataset using this interface as if you were organizing 
 </p>
 
 * Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
-* Use the arrow located in the upper left corner to move up a folder. The current location in the dataset is indicated right next to the arrow.
 
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part2-files.gif" width="650">
 </p>
 
+* Use the arrow located in the upper left corner to move up a folder. The current location in the dataset is indicated right next to the arrow.
+
 ### Step 4: Specify high level metadata files
 
-Click on the applicable panel to include the high-level metadata files of your choice. Note that submission, dataset_description, and subjects files are mandatory for all datasets while the others are optional. 
+Click on the applicable panel to include the high-level metadata files of your choice. Note that submission, dataset_description, and subjects files are mandatory for all datasets. The samples file is mandatory if applicable. The other files are optional. 
 
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step4-metadata-files.gif" width="650">
@@ -307,15 +325,21 @@ Select `I want to generate on an existing dataset`. In the next field, click on 
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-3.gif" width="650">
 </p>
 
-Let SODA know how to handle any existing files/folders specified in your dataset that may already exist on the selected Pennsieve dataset. You can use the `Replace` option for both since it is an empty dataset.
+Let SODA know how to handle any existing files/folders specified in your dataset that may already exist on the selected Pennsieve dataset. You can use the `Replace` option for both if your dataset is empty.
 
 ### Step 7: Preview dataset
 
-This step serves as a confirmation page before SODA generates your dataset. You can preview your dataset organization with specified SPARC metadata files and specified dataset generate options. This is how your dataset will look once it is generated either on Pennsieve or locally on your computer. To edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the associated section for edits.
+This step serves as a confirmation page before SODA generates your dataset. You can preview your dataset organization with specified SPARC metadata files and specified dataset generate options. This is how your dataset will look once it is generated either on Pennsieve. To edit any details from this step, simply click on the Edit icon next to a section. This will bring you back to the associated section for edits.
 
-When you are ready to generate your dataset, click the Generate button.
+When you are ready to generate your dataset, click the Generate button. Wait here until the dataset is generated.
 
 <p align="center">
   <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/preview-dataset.PNG" width="650">
   </img>
 </p>
+
+Once the dataset is generated, you will be prompted to share it with the Curation Team. Click on Yes
+
+## D. Share with Curation Team (under the Disseminate Datasets tab of the Free Form Mode)
+
+You can find this feature under `Share with Curation Team` under the `Disseminate Datasets` tab. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply click on `Share now` to share your dataset with the Curation Team for review. You are now done! Wait to hear back from the Curation Team.
