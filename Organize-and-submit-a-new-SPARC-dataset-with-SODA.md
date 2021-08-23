@@ -222,6 +222,7 @@ The expected structure of this file, generated automatically by SODA, is explain
 You can find this feature under `Create samples.xlsx` under the `Prepare Metadata` tab. The interface is very similar to the [subjects.xlsx](#b3-prepare-subjects-file) file feature. Click on `I want to start a new samples file`, then click on `Add a sample`. In the new interface, enter first the subject ID for this sample is derived from, then enter the unique samples ID for this sample. 
 
 1. Experimental setup
+
 Enter applicable/available information. 
 
 2. Specimen Information
