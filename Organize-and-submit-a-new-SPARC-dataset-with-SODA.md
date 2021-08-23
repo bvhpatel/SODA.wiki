@@ -38,7 +38,7 @@ By default, the creator of the dataset (you) is the owner. As per SPARC guidelin
 
 ### A4. Give access to other members/teams who may need to contribute to the dataset
 
-Your dataset may require additional people or teams to be given permission to access the dataset. You can use the feature `Add/edit permissions` under the `Manage Datasets` tab to accomplish this task. Current permissions will be visible under `Current permissions`. To add additional permissions for teammates, click on `Add/edit user permissions`, select your teammate's name from the first dropdown list, select their desired permission/role from the second dropdown list, and click on `Add permissions for user`. Repeat to add more teammates. 
+Your dataset may require additional people or teams to be given permission to access the dataset. You can use the feature `Add/edit permissions` under the `Manage Datasets` tab to accomplish this task. Currently given permissions will be visible under `Current permissions`. To add additional permissions for teammates, click on `Add/edit user permissions`, select your teammate's name from the first dropdown list, select their desired permission/role from the second dropdown list, and click on `Add permissions for user`. Repeat to add more teammates. 
 
 <p align="center">
   <img src="https://i.ibb.co/0J1nC1t/image.png" width="70%" >
