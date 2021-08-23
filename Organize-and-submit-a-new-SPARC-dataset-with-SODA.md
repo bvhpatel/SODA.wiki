@@ -30,7 +30,7 @@ Note: You can use the navigation buttons in the bottom right corner of the app t
 
 ### A3. Make PI of the SPARC award the owner of the dataset
 
-Your dataset will require the PI of your award to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). By default, the creator of the dataset is the owner. Simply select your dataset PI from the dropdown list and click on `Make PI owner` (read and click `Yes` in the warning prompt) to make them the owner.
+By default, the creator of the dataset (you) is the owner. As per SPARC guidelines, the PI of your award needs to be the owner of the dataset. You can use the feature `Make PI owner of dataset` under the `Manage Datasets` tab to accomplish this task. The dataset you created during step A2 should be automatically selected (you can select another one by clicking on the pencil symbol next to `Current dataset`). Simply select your dataset PI from the dropdown list and click on `Make PI owner` (read and click `Yes` in the warning prompt) to make them the owner.
 
 <p align="center">
   <img src="https://i.ibb.co/tCGrjVG/image.png" width="70%" >
