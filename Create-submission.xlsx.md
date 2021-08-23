@@ -28,7 +28,7 @@ SODA makes use of two resources to help you prepare the submission file rapidly 
 
 Note:
 
-* **If you need help with your SPARC Award number**: click on "Click here to import my SPARC award from Airtable". Connecting your Airtable account with SODA will help SODA retrieve your SPARC award and related contributor information for your convenience at generating the submission and dataset description files.
+* **If you need help with your SPARC Award number**: click on "Click here to import my SPARC award from Airtable". [Connecting your Airtable account](https://github.com/bvhpatel/SODA/wiki/Connect-your-Airtable-account-with-SODA/) with SODA will help SODA retrieve your SPARC award and related contributor information for your convenience at generating the submission and dataset description files.
 
 * **If you need help with your milestone information**: click on "Click here to import milestones from my Data Deliverables document". Import your Data Deliverable document. SODA will automatically extract milestones and associated information which will be used to help you prepare the submission metadata file. You will have to do this only once and it will be then remembered by SODA during subsequent uses. Note that the information from your Data Deliverables document will be saved locally on your computer so only visible to you.
 
