@@ -195,15 +195,26 @@ Add the `pool_id` and `experimental_group` if applicable/available.
   * Sex: Select one
   * Species: Type and select the applicable option from the suggestions in the dropdown list. SODA will automatically fill with the correct scientific name defined by NCBI Taxonomy as per the SPARC requirements. If not pre-registered in SODA, click on the `Find the scientific name for xxx` dropdown option to look for the standard terminology of your species from the NCBI Taxonomy.  
 
+You may just type the name of the animal and click on the dropdown option to get the correct species terminology.
+
 <p align="center">
-  <img src="https://i.ibb.co/dgMNT99/image.png" width="70%">
+  <img src="https://i.ibb.co/PrGfGtV/image.png" width="70%">
   </img>
 </p>
 
  * Strain: Similarly to the species, type and select the applicable options from the suggestions in the dropdown list. If not pre-registered in SODA, click on the `Click here to check xxx` dropdown option to look for the standard strain on [Scicrunch](https://scicrunch.org/resources) as per the SPARC requirements. SODA will automatically pull out the RRID and include it in your subjects file when it is generated.
 
+You may use the predetermined options to retrieve the correct RRID for your metadata file.
+
 <p align="center">
-  <img src="https://i.ibb.co/mFGz3yt/image.png" width="70%">
+  <img src="https://i.ibb.co/p3jCkyP/image.png" width="70%">
+  </img>
+</p>
+
+If SODA does not already have the strain within the suggestion, please click on the dropdown option to allow SODA to retrieve the appropriate RRIDs.
+
+<p align="center">
+  <img src="https://i.ibb.co/xhqNqM7/image.png" width="100%">
   </img>
 </p>
 
