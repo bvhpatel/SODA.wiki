@@ -162,9 +162,12 @@ You can find this feature under `Create dataset_description.xlsx` under the `Pre
 
 3. Award and contributor information
 
-You should have already connected your Airtable account with SODA during step B1. If not click on the `Click here to select my award number and import contributor info` and follow the instructions under step B1.
+  * Award number: Click on the `Click here to select my award number and import contributor info` and select your award.
 
-  * Award number: This should be automatically populated based on your input during step B1. 
+<p align="center">
+  <img src="https://i.ibb.co/pL7prLs/image.png" width="70%">
+  </img>
+</p>
   
   * Contributor Information: Click on Add contributor. In the new pop-up box, select the contributor from the list automatically pulled from the SPARC Airtable sheet. All the information should be automatically populated if it is available in the Airtable sheet. You only need to specify if the contributor is the contact person. Click on `Add contributor`. Repeat to add more contributors. In the contributors' table, you can drag and drop rows to organize contributors in the order that they should appear in the dataset_description file. You can also remove/edit one with the respective delete/edit buttons.
 
