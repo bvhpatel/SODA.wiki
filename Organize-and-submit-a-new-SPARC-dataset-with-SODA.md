@@ -324,7 +324,7 @@ Click on the applicable panel to include the high-level metadata files of your c
 To generate and include the mandatory manifest files automatically, simply toggle the option to "Yes". Note that any existing manifest files at the target location for generating the dataset will be replaced.
 
 <p align="center">
-  <img src="https://github.com/bvhpatel/SODA/blob/master/docs/documentation/Organize-dataset/request-manifests.PNG" width="650">
+  <img src="https://i.ibb.co/68hdsVL/manifest-screenshot.png" width="650">
   </img>
 </p>
 
@@ -337,7 +337,7 @@ Click on the `Generate directly on Pennsieve option` and confirm your account.
   </img>
 </p>
  
-Select `I want to generate on an existing dataset`. In the next field, click on the `pencil` icon next to `Current dataset` and select the dataset that you created in [Step A2](#a2-create-a-new-dataset). 
+Select `I want to generate on an existing dataset`. If your dataset is not already selected, click on the `pencil` <img src="https://i.ibb.co/W2HNCBh/image.png" alt="image" border="0"> icon next to `Current dataset` and select the dataset that you created in [Step A2](#a2-create-a-new-dataset). 
 
 <p align="center">
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/generate-3.gif" width="650">
