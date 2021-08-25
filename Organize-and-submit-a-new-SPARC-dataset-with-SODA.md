@@ -4,7 +4,8 @@ This is the suggested workflow for preparing and submitting your SPARC datasets 
 
 ### A1. Connect your Pennsieve account with SODA
 
-This is only required the first time you use SODA. This step will be automatically requested from you when you start SODA for the first time. You can also trigger this step manually by clicking the edit (pencil icon) button at the `Current account` field in SODA. 
+This is only required the first time you use SODA. This step will be automatically requested from you when you start SODA if you haven't connected to Pennsieve. You can also trigger this step manually by clicking the edit (pencil icon <img src="https://i.ibb.co/W2HNCBh/image.png" alt="image" border="0">) button at any of the `Current account` fields in SODA. We would suggest using the one found under the `Create a new dataset` option at `Free Form Mode > Manage Datasets`.
+
 <p align="center">
   <img src="https://i.ibb.co/NCHPt4z/image.png" >
 </p>
