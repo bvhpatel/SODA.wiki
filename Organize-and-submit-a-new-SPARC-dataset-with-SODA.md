@@ -301,6 +301,8 @@ Virtually structure your dataset using this interface as if you were organizing 
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part1.gif" width="650">
 </p>
 
+#### Adding file descriptions
+
 * Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
 
 <p align="center">
