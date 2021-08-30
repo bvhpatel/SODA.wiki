@@ -289,6 +289,7 @@ Select the high-level folder(s) to be included in your dataset. Refer to the des
 
 Virtually structure your dataset using this interface as if you were organizing it on your computer but without actually modifying any local files. All your requested actions (files to be included, folders to be created, metadata information to be added, etc.) will be registered by SODA and only implemented when the dataset is generated during Step 6. 
 
+These are some of the functions you can do while you are in this step.
 * Go inside a folder by double-clicking on it.
 * Import files/folders inside a folder using drag-and-drop or the "Import" menu located in the upper right corner.
 * Create a new folder using the "New folder" button located in the upper right corner. Note that this is only possible inside a high-level SPARC folder. To create a new high-level SPARC folder, go back to Step 2.
@@ -301,7 +302,7 @@ Virtually structure your dataset using this interface as if you were organizing 
  <img src="https://github.com/bvhpatel/SODA/raw/master/docs/documentation/Organize-dataset/organize-step3-part1.gif" width="650">
 </p>
 
-#### Adding file descriptions
+#### Adding file descriptions (optional)
 
 * Use the "Details" option from the right-click menu to see the actual path of the file and include metadata (description, Additional Metadata) which will be included in the manifest files if you request SODA to generate them automatically for you (Step 5).
 
