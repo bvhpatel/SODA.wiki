@@ -95,7 +95,7 @@ You can use the feature `Assign a license` under the `Manage Datasets` to assign
 
 You can use the feature `Create submission.xlsx` under the `Prepare Metadata` tab to accomplish this task. Select `I want to prepare a new submission.xlsx file`, then fill out the three required fields for this metadata file.
 
-1. Enter your award number. We recommend connecting your Airtable account with SODA so you can import your award number automatically and without error from the SPARC Airtable sheet (this will also come in handy later on when adding contributors to the dataset_description metadata file). To so that:
+1. Enter your award number. We recommend connecting your Airtable account with SODA so you can import your award number automatically and without error from the SPARC Airtable sheet (this will also come in handy later on when adding contributors to the dataset_description metadata file). To do that:
  
   * a. Click on `Click here to import my SPARC award from Airtable`
 
